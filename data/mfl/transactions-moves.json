@@ -1,6 +1,20 @@
 {
- "fetched": "2026-11-28T22:55:28+00:00",
+ "fetched": "2026-11-29T17:01:39+00:00",
  "transactions": [
+  {
+   "activated": "",
+   "deactivated": "14104,",
+   "franchise": "0002",
+   "timestamp": "1795956205",
+   "type": "IR"
+  },
+  {
+   "activated": "",
+   "deactivated": "17052,",
+   "franchise": "0003",
+   "timestamp": "1795922270",
+   "type": "IR"
+  },
   {
    "activated": "14842,",
    "deactivated": "14779,",

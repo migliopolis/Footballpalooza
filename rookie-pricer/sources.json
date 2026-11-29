@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "asOf": "2026-11-28",
+ "asOf": "2026-11-29",
  "mode": "projected",
  "settings": {
   "windowDays": 60,
@@ -331,7 +331,7 @@
  "nflSources": [
   {
    "name": "NFL Mock Draft Database consensus mock (1 week) and recent mocks",
-   "date": "2026-11-28",
+   "date": "2026-11-29",
    "url": "https://www.nflmockdraftdatabase.com/mock-drafts/2027/consensus-mock-draft-2027",
    "type": "mock",
    "weight": 3,
@@ -341,19 +341,18 @@
     "CJ Carr": 5,
     "Arch Manning": 6,
     "Darian Mensah": 7,
-    "Charlie Becker": 11,
+    "Charlie Becker": 9,
     "Nick Marsh": 15,
-    "Cam Coleman": 17,
-    "Austin Simmons": 17,
-    "Trey'Dez Green": 19,
+    "Austin Simmons": 18,
     "Trinidad Chambliss": 20,
     "LaNorris Sellers": 20,
     "Reed Harris": 21,
     "Jadan Baugh": 23,
     "Dante Moore": 26,
-    "Jamari Johnson": 28,
-    "KJ Duff": 29,
-    "Luke Reynolds": 29,
+    "KJ Duff": 27,
+    "Trey'Dez Green": 28,
+    "Jamari Johnson": 29,
+    "Cam Coleman": 32,
     "Ryan Coleman-Williams": 32
    },
    "note": "Round 1: the pick in the 1-week consensus mock. Others: median pick across mocks from the last 14 days (5+ mocks)."
