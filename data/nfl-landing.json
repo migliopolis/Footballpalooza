@@ -19,16 +19,16 @@
    "mostMocked": "JAX"
   },
   "Charlie Becker": {
-   "team": "ATL",
-   "pick": 9,
-   "basis": "consensus",
+   "team": "NYJ",
+   "pick": 10,
+   "basis": "recent",
    "mocks": 25,
    "mostMocked": "WSH"
   },
   "Drew Mestemaker": {
-   "team": "MIA",
+   "team": "LAC",
    "pick": 3,
-   "basis": "consensus",
+   "basis": "recent",
    "mocks": 25,
    "mostMocked": "MIA"
   },
@@ -40,7 +40,7 @@
    "mostMocked": "HOU"
   },
   "Darian Mensah": {
-   "team": "TB",
+   "team": "ARI",
    "pick": 7,
    "basis": "recent",
    "mocks": 24,
@@ -55,15 +55,15 @@
   },
   "CJ Carr": {
    "team": "NYJ",
-   "pick": 5,
-   "basis": "consensus",
+   "pick": 4,
+   "basis": "recent",
    "mocks": 25,
    "mostMocked": "NYJ"
   },
   "KJ Duff": {
-   "team": "KC",
-   "pick": 27,
-   "basis": "consensus",
+   "team": "PHI",
+   "pick": 29,
+   "basis": "recent",
    "mocks": 9,
    "mostMocked": "KC"
   },
@@ -75,9 +75,9 @@
    "mostMocked": "LV"
   },
   "Nick Marsh": {
-   "team": "WSH",
-   "pick": 15,
-   "basis": "consensus",
+   "team": "NE",
+   "pick": 16,
+   "basis": "recent",
    "mocks": 25,
    "mostMocked": "KC"
   },
@@ -89,23 +89,23 @@
    "mostMocked": "PHI"
   },
   "Dante Moore": {
-   "team": "MIN",
-   "pick": 26,
-   "basis": "consensus",
+   "team": "CAR",
+   "pick": 19,
+   "basis": "recent",
    "mocks": 16,
    "mostMocked": "NYJ"
   },
   "Arch Manning": {
-   "team": "ARI",
-   "pick": 6,
-   "basis": "consensus",
+   "team": "TB",
+   "pick": 8,
+   "basis": "recent",
    "mocks": 14,
    "mostMocked": "ARI"
   },
   "Trey'Dez Green": {
-   "team": "DET",
-   "pick": 28,
-   "basis": "consensus",
+   "team": "KC",
+   "pick": 24,
+   "basis": "recent",
    "mocks": 25,
    "mostMocked": "CAR"
   },
@@ -124,9 +124,9 @@
    "mostMocked": "MIN"
   },
   "Jamari Johnson": {
-   "team": "DEN",
+   "team": "PHI",
    "pick": 29,
-   "basis": "consensus",
+   "basis": "recent",
    "mocks": 20,
    "mostMocked": "DEN"
   },

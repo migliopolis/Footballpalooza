@@ -1,9 +1,9 @@
 {
  "summary": {
   "linked": 950,
-  "mfl": 937,
+  "mfl": 938,
   "spellingFixed": 49,
-  "name": 13,
+  "name": 12,
   "unmatched": 3,
   "rosteredLinked": 259,
   "rosteredTotal": 259
@@ -78,16 +78,6 @@
    "fbp": null,
    "espn": "4242557",
    "espnName": "Colby Parkinson",
-   "how": "name"
-  },
-  {
-   "mfl": "16219",
-   "mflName": "Davis Allen",
-   "pos": "TE",
-   "team": "LAR",
-   "fbp": null,
-   "espn": "4426553",
-   "espnName": "Davis Allen",
    "how": "name"
   },
   {
@@ -372,7 +362,7 @@
    "mfl": "14778",
    "mflName": "Tua Tagovailoa",
    "pos": "QB",
-   "team": "ATL",
+   "team": "FA",
    "fbp": null,
    "espn": "4241479",
    "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
@@ -489,7 +479,7 @@
    "mfl": "16600",
    "mflName": "Cody Schrader",
    "pos": "RB",
-   "team": "DEN",
+   "team": "FA",
    "fbp": null,
    "espn": "4391845",
    "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
@@ -696,7 +686,7 @@
    "mfl": "16390",
    "mflName": "Jaleel McLaughlin",
    "pos": "RB",
-   "team": "CLE",
+   "team": "FA",
    "fbp": null,
    "espn": "4722893",
    "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
@@ -1389,7 +1379,7 @@
    "mfl": "15589",
    "mflName": "Cody White",
    "pos": "WR",
-   "team": "LVR",
+   "team": "FA",
    "fbp": null,
    "espn": "4241983",
    "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
