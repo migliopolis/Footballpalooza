@@ -30,14 +30,14 @@
    "pos": "WR",
    "school": "Indiana",
    "adp": 5.4,
-   "nflPick": 10
+   "nflPick": 13
   },
   {
    "name": "Arch Manning",
    "pos": "QB",
    "school": "Texas",
    "adp": 5.7,
-   "nflPick": 7
+   "nflPick": 5
   },
   {
    "name": "Drew Mestemaker",
@@ -51,14 +51,14 @@
    "pos": "QB",
    "school": "Miami",
    "adp": 7.2,
-   "nflPick": 7
+   "nflPick": 15
   },
   {
    "name": "Dante Moore",
    "pos": "QB",
    "school": "Oregon",
    "adp": 8.1,
-   "nflPick": 19
+   "nflPick": 18
   },
   {
    "name": "KJ Duff",
@@ -93,14 +93,14 @@
    "pos": "QB",
    "school": "Ole Miss",
    "adp": 13.5,
-   "nflPick": 19
+   "nflPick": 26
   },
   {
    "name": "Jamari Johnson",
    "pos": "TE",
    "school": "Oregon",
    "adp": 13.9,
-   "nflPick": 29
+   "nflPick": 27
   },
   {
    "name": "Nick Marsh",
@@ -121,7 +121,7 @@
    "pos": "TE",
    "school": "LSU",
    "adp": 16.5,
-   "nflPick": 24
+   "nflPick": 20
   },
   {
    "name": "Nate Frazier",

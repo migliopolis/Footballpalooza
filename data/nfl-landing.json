@@ -15,13 +15,13 @@
    "team": "NYG",
    "pick": 23,
    "basis": "recent",
-   "mocks": 17,
+   "mocks": 18,
    "mostMocked": "JAX"
   },
   "Charlie Becker": {
-   "team": "NYJ",
-   "pick": 10,
-   "basis": "recent",
+   "team": "LV",
+   "pick": 13,
+   "basis": "consensus",
    "mocks": 25,
    "mostMocked": "WSH"
   },
@@ -40,9 +40,9 @@
    "mostMocked": "HOU"
   },
   "Darian Mensah": {
-   "team": "ATL",
-   "pick": 7,
-   "basis": "recent",
+   "team": "CLE",
+   "pick": 16,
+   "basis": "consensus",
    "mocks": 24,
    "mostMocked": "CLE"
   },
@@ -71,7 +71,7 @@
    "team": "BUF",
    "pick": 32,
    "basis": "consensus",
-   "mocks": 17,
+   "mocks": 18,
    "mostMocked": "LV"
   },
   "Nick Marsh": {
@@ -89,23 +89,23 @@
    "mostMocked": "PHI"
   },
   "Dante Moore": {
-   "team": "CAR",
-   "pick": 19,
+   "team": "SEA",
+   "pick": 18,
    "basis": "recent",
    "mocks": 14,
    "mostMocked": "NYJ"
   },
   "Arch Manning": {
-   "team": "TB",
-   "pick": 8,
-   "basis": "recent",
-   "mocks": 11,
+   "team": "ARI",
+   "pick": 5,
+   "basis": "consensus",
+   "mocks": 12,
    "mostMocked": "ARI"
   },
   "Trey'Dez Green": {
-   "team": "KC",
-   "pick": 24,
-   "basis": "recent",
+   "team": "NE",
+   "pick": 20,
+   "basis": "consensus",
    "mocks": 24,
    "mostMocked": "CAR"
   },
@@ -124,9 +124,9 @@
    "mostMocked": "MIN"
   },
   "Jamari Johnson": {
-   "team": "PHI",
-   "pick": 29,
-   "basis": "recent",
+   "team": "DEN",
+   "pick": 27,
+   "basis": "consensus",
    "mocks": 19,
    "mostMocked": "DEN"
   },
@@ -152,8 +152,8 @@
    "mostMocked": "KC"
   },
   "Trinidad Chambliss": {
-   "team": "CLE",
-   "pick": 20,
+   "team": "MIN",
+   "pick": 28,
    "basis": "consensus",
    "mocks": 17,
    "mostMocked": "PIT"
@@ -187,10 +187,10 @@
    "mostMocked": "CIN"
   },
   "Austin Simmons": {
-   "team": "DAL",
+   "team": "SEA",
    "pick": 18,
    "basis": "recent",
-   "mocks": 11,
+   "mocks": 12,
    "mostMocked": "MIN"
   },
   "Isaac Brown": {
@@ -243,7 +243,7 @@
    "mostMocked": "CLE"
   },
   "LaNorris Sellers": {
-   "team": "CLE",
+   "team": "NE",
    "pick": 20,
    "basis": "recent",
    "mocks": 13,
