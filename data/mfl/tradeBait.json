@@ -1,6 +1,6 @@
 {
  "encoding": "utf-8",
- "fetched": "2026-11-29T23:17:37+00:00",
+ "fetched": "2026-11-30T02:10:18+00:00",
  "tradeBaits": {
   "tradeBait": [
    {
@@ -8,6 +8,12 @@
     "inExchangeFor": "Exploring my options. If you're interested in CMC, Taylor and/or Josh Allen I might be amenable",
     "timestamp": "1795710864",
     "willGiveUp": "13589,13130,14802,16222"
+   },
+   {
+    "franchise_id": "0009",
+    "inExchangeFor": "",
+    "timestamp": "1795997928",
+    "willGiveUp": "14085,16161,15742,16185,13299"
    },
    {
     "franchise_id": "0004",
