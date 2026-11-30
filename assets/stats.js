@@ -26,6 +26,22 @@ window.FBPStats = (function () {
   const GFOR = { QB: ['Passing', 'Rushing', 'Ball security'], RB: ['Rushing', 'Receiving', 'Ball security'], WR: ['Receiving', 'Rushing', 'Ball security'],
     TE: ['Receiving', 'Rushing', 'Ball security'], FLEX: ['Rushing', 'Receiving', 'Ball security'], DEF: [] };
   const PCT = { ts: 1, ays: 1 };
+  // Show > Stat line: the box score totals for the weeks shown, the usual stats for the position picked.
+  // [key, header, title, how to get it from the totals (a stat key, or a function of the totals), decimals, percent]
+  const R = (a, b) => t => t[b] ? t[a] / t[b] : null;
+  const LC = {
+    cmp: ['cmp', 'Cmp', 'Completions'], att: ['att', 'Att', 'Pass attempts'], cmpp: ['cmpp', 'Cmp %', 'Completion percentage', t => t.att ? t.cmp / t.att * 100 : null, 1, 1],
+    pyd: ['pyd', 'Pass yds', 'Passing yards'], ypa: ['ypa', 'Y/A', 'Yards per pass attempt', R('pyd', 'att'), 1], ptd: ['ptd', 'Pass TD', 'Passing TDs'], int: ['int', 'INT', 'Interceptions'],
+    sk: ['sk', 'Sk', 'Sacks taken'], car: ['car', 'Car', 'Carries'], ryd: ['ryd', 'Rush yds', 'Rushing yards'], ypc: ['ypc', 'Y/C', 'Yards per carry', R('ryd', 'car'), 1],
+    rtd: ['rtd', 'Rush TD', 'Rushing TDs'], tgt: ['tgt', 'Tgt', 'Targets'], rec: ['rec', 'Rec', 'Receptions'], crp: ['crp', 'Catch %', 'Catch rate: receptions per target', t => t.tgt ? t.rec / t.tgt * 100 : null, 1, 1],
+    yd: ['yd', 'Rec yds', 'Receiving yards'], ypr: ['ypr', 'Y/R', 'Yards per reception', R('yd', 'rec'), 1], td: ['td', 'Rec TD', 'Receiving TDs'],
+    ts: ['ts', 'Tgt %', 'Target share: his average for the weeks shown', 'ts', 1, 1], ay: ['ay', 'Air yds', 'Receiving air yards'], yac: ['yac', 'YAC', 'Yards after catch'],
+    scr: ['scr', 'Scrim yds', 'Yards from scrimmage: rushing plus receiving', t => (t.ryd || 0) + (t.yd || 0)], tot: ['tot', 'TD', 'Total TDs: passing, rushing and receiving', t => (t.ptd || 0) + (t.rtd || 0) + (t.td || 0)],
+    fl: ['fl', 'FL', 'Fumbles lost'] };
+  const LINE = { '': 'pyd ptd int car ryd rtd tgt rec yd td scr fl', QB: 'cmp att cmpp pyd ypa ptd int sk car ryd rtd fl',
+    RB: 'car ryd ypc rtd tgt rec yd td scr tot fl', WR: 'tgt rec crp yd ypr td ts ay yac car ryd fl', TE: 'tgt rec crp yd ypr td ts ay yac fl',
+    FLEX: 'car ryd rtd tgt rec yd td ts scr tot fl' };
+  const lineCols = () => (LINE[F.pos] || '').split(' ').filter(Boolean).map(k => LC[k]);
   const statDef = k => { for (const [, L] of SG) { const x = L.find(o => o[0] === k); if (x) return x; } return null; };
   const groups = () => GFOR[F.pos] ? GFOR[F.pos].map(g => SG.find(x => x[0] === g)) : SG;
   const fmtV = (v, k) => v == null ? '' : !k ? v.toFixed(1) : PCT[k] ? v.toFixed(1) + '%' : Number.isInteger(v) ? String(v) : v.toFixed(1);
@@ -63,8 +79,10 @@ window.FBPStats = (function () {
     const HP = (A && A.heatPlayers) || {}, HW = (A && A.heatWeeks) || [];
     const HV = { N: 3, H: 1, C: -1, B: -2, W: -3 };
     const team = f => ctx.teams[f] || {};
-    if (F.stat && (!DT || !groups().some(([, L]) => L.some(o => o[0] === F.stat)))) F.stat = '';
-    const sk = F.stat, sd = sk ? statDef(sk) : null, pct = !!PCT[sk];
+    if (F.stat && (!DT || (F.stat === 'line' ? !LINE[F.pos] && F.pos !== '' : !groups().some(([, L]) => L.some(o => o[0] === F.stat))))) F.stat = '';
+    const line = F.stat === 'line', LCOL = line ? lineCols() : [];
+    if (!line && sort[0].startsWith('x')) sort = ['pts', -1];
+    const sk = line ? '' : F.stat, sd = sk ? statDef(sk) : null, pct = !!PCT[sk];
     const val = (r, w, i) => { if (!sk) return r.w[i]; const P = DT.players[r.id], j = DT.weeks.indexOf(w); return P && P[sk] && j >= 0 ? P[sk][j] : null; };
     let rows = S.rows.filter(r => !F.pos || (F.pos === 'FLEX' ? ['RB', 'WR', 'TE'].includes(r.p) : r.p === F.pos))
       .filter(r => !F.who.length || F.who.some(w => w === 'ro' ? r.f : w === 'fa' ? !r.f : !hl || r.f === hl))   // shown if it matches any button that's on
@@ -74,21 +92,31 @@ window.FBPStats = (function () {
         const sum = sc.reduce((a, v) => a + (v || 0), 0), gp = sc.filter(v => v != null).length, pts = pct && gp ? sum / gp : sum;   // a share totals as its average   // a traded player can carry his new team's bye over a week he played
         const h = HP[r.id], heat = h ? wi.reduce((a, [w]) => { const c = h.w[HW.indexOf(w)]; return a + (HV[c] || 0); }, 0) : 0;
         const rk = RK[r.id] || {};
-        return Object.assign({}, r, { pts, avg: gp ? sum / gp : 0, gp, gs, heat, sc, ovr: rk.o, tv: rk.tv }); })
+        let L = null;
+        if (line) {   // add up his box score over the weeks shown (with Starters on, only his starts); a share averages
+          const P = DT.players[r.id] || {}, t = {}, n = {};
+          wi.forEach(([w, i]) => { if (F.st && !on(i)) return; const j = DT.weeks.indexOf(w); if (j < 0) return;
+            Object.keys(P).forEach(k => { const v = (P[k] || [])[j]; if (v != null) { t[k] = (t[k] || 0) + v; n[k] = (n[k] || 0) + 1; } }); });
+          ['ts', 'ays'].forEach(k => { if (n[k]) t[k] = t[k] / n[k]; });
+          L = {}; LCOL.forEach(([k, , , f]) => { L[k] = typeof f === 'function' ? f(t) : (t[f || k] != null ? t[f || k] : (Object.keys(P).length ? 0 : null)); });
+        }
+        return Object.assign({}, r, { pts, avg: gp ? sum / gp : 0, gp, gs, heat, sc, ovr: rk.o, tv: rk.tv, L }); })
       .filter(r => !F.st || r.gs).filter(r => !sk || r.gp);
     const key = { ovr: r => r.ovr == null ? -1 : r.ovr, tv: r => r.tv == null ? -1 : r.tv, pts: r => r.pts, gs: r => r.gs, avg: r => r.avg, heat: r => r.heat, name: r => r.n, sal: r => r.sal == null ? -1 : r.sal, bye: r => r.bye || 0,
       own: r => r.f ? (team(r.f).abbr || r.f) : 'zz', nfl: r => r.t || 'zz' };
-    const kf = sort[0].startsWith('w') ? (r => { const w = +sort[0].slice(1), k = W.indexOf(w); const v = F.st && (r.s || '')[k] !== '1' ? null : val(r, w, k); return v == null ? -99 : v; }) : key[sort[0]] || key.pts;
+    const kf = sort[0].startsWith('x') ? (r => r.L && r.L[sort[0].slice(1)] != null ? r.L[sort[0].slice(1)] : -99) : sort[0].startsWith('w') ? (r => { const w = +sort[0].slice(1), k = W.indexOf(w); const v = F.st && (r.s || '')[k] !== '1' ? null : val(r, w, k); return v == null ? -99 : v; }) : key[sort[0]] || key.pts;
     rows.sort((a, b) => { const x = kf(a), y = kf(b); return (typeof x === 'string' ? x.localeCompare(y) : x - y) * sort[1] || b.pts - a.pts; });
     const shown = F.top && !q.trim() ? rows.slice(0, F.top) : rows;
     const th = (k, l, cls) => `<th class="${cls || ''}${sort[0] === k ? ' on' : ''}" data-st-sort="${k}">${l}${sort[0] === k ? (sort[1] < 0 ? ' ▾' : ' ▴') : ''}</th>`;
     const sel = (k, opts, cur = F[k]) => `<select data-st-f="${k}" aria-label="${k}">${opts.map(([v, l]) => `<option value="${v}"${String(cur) === String(v) ? ' selected' : ''}>${l}</option>`).join('')}</select>`;
     const wkOpts = W.map(w => [w, w]);
+    const GRP = `<th class="st-grp" colspan="${line ? LCOL.length : wi.length}">${line ? `NFL stats, ${from === to ? 'week ' + from : `weeks ${from}–${to}`}${F.st ? ' in starts' : ''}` : sk ? `Weekly ${sd[1].toLowerCase()}${F.st ? ' in starts' : ''}` : F.st ? 'Weekly points in starts' : 'Weekly points'}</th>`;
+    const LH = LCOL.map(([k, l, ti]) => th('x' + k, l, 'n st-ln').replace('<th ', `<th title="${ti}" `)).join('');
     const filters = `<div class="st-f">
       <input class="pr-q st-q" type="search" placeholder="Find a player" aria-label="Find a player" autocomplete="off" value="${esc(q)}">
       <label>Top ${sel('top', [[25, 25], [50, 50], [100, 100], [0, 'All']])}</label>
       <div class="seg st-pos" role="group" aria-label="Position">${[['', 'All'], ['QB', 'QB'], ['RB', 'RB'], ['WR', 'WR'], ['TE', 'TE'], ['FLEX', 'FLEX'], ['DEF', 'DEF']].map(([v, l]) => `<button type="button" data-st-pos="${v}" aria-pressed="${F.pos === v}"${v === 'FLEX' ? ' title="RB, WR and TE"' : ''}>${l}</button>`).join('')}</div>
-      ${DT && groups().length ? `<label>Show <select data-st-f="stat" aria-label="Which stat"><option value=""${!sk ? ' selected' : ''}>FBP points</option>${groups().map(([g, L]) => `<optgroup label="${g}">${L.map(([v, l]) => `<option value="${v}"${v === sk ? ' selected' : ''}>${l}</option>`).join('')}</optgroup>`).join('')}</select></label>` : ''}
+      ${DT && groups().length ? `<label>Show <select data-st-f="stat" aria-label="Which stat"><option value=""${!sk && !line ? ' selected' : ''}>FBP points</option>${LINE[F.pos] ? `<option value="line"${line ? ' selected' : ''}>Stat line (totals)</option>` : ''}${groups().map(([g, L]) => `<optgroup label="${g}">${L.map(([v, l]) => `<option value="${v}"${v === sk ? ' selected' : ''}>${l}</option>`).join('')}</optgroup>`).join('')}</select></label>` : ''}
       <label>Weeks ${sel('from', wkOpts, from)} to ${sel('to', wkOpts, to)}</label>
     </div>
     <div class="st-row2"><div class="seg pl-show st-who" role="group" aria-label="Which players">${[['', 'All players'], ['fa', 'Free agents'], ['ro', 'Rostered'], ['team', hl ? (team(hl).abbr || hl) : 'Selected team']].map(([v, l]) =>
@@ -100,7 +128,8 @@ window.FBPStats = (function () {
       { mine: ctx.myTeam, name: f => (ctx.nameOf ? ctx.nameOf(f) : '') || team(f).name || team(f).abbr || f, cls: 'st-pick' }).replace('<div class="', '<div role="group" aria-label="Highlight a team’s players" class="');
     const body = shown.map((r, i) => {
       const t = r.f ? team(r.f) : null, h = HP[r.id];
-      const cells = wi.map(([w, k], j) => { const v = F.st ? r.sc[j] : val(r, w, k), sat = (r.s || '')[k] !== '1' && r.w[k] != null, bench = F.st && sat;
+      const lv = ([k, , , , d, pc]) => { const v = r.L ? r.L[k] : null; return v == null ? '' : (d ? v.toFixed(d) : Math.round(v).toLocaleString()) + (pc ? '%' : ''); };
+      const cells = line ? LCOL.map(c => `<td class="n st-ln">${lv(c)}</td>`).join('') : wi.map(([w, k], j) => { const v = F.st ? r.sc[j] : val(r, w, k), sat = (r.s || '')[k] !== '1' && r.w[k] != null, bench = F.st && sat;
         const hk = !sk && h && HW.indexOf(w) >= 0 ? HC[h.w[HW.indexOf(w)]] : '';
         return w === r.bye && r.w[k] == null ? '<td class="st-w st-bye">B</td>' : bench ? '<td class="st-w st-nos" title="Not in a starting lineup"></td>'
           : `<td class="st-w${hk ? ' ' + hk : ''}${sat && v != null ? ' st-bn' : ''}"${sat && v != null ? ' title="Not in an FBP starting lineup this week"' : ''}>${fmtV(v, sk)}</td>`; }).join('');
@@ -108,19 +137,19 @@ window.FBPStats = (function () {
       const nm = `<a href="${r.f ? `#now/team/${r.f}/${r.id}` : `#now/player/${r.id}`}">${esc(r.n)}</a>`;
       return `<tr class="${r.f && r.f === me ? 'st-me' : ''}"><td class="st-n">${i + 1}</td>
         <td class="st-pl"><span class="st-nm">${nm}${FBPU.injChip(INJ[r.id], esc)}${FBPU.tbChip(r.id)}</span><small>${t ? `${t.logo ? `<img class="st-fl" src="${t.logo}" alt="${esc(t.abbr || r.f)}" title="${esc(t.name || r.f)}">` : `<b>${esc(t.abbr || r.f)}</b>`}${r.sl ? `<i>${r.sl}</i>` : ''}` : '<b class="st-fa">FA</b>'}<span class="st-dot">·</span>${r.p}${r.t ? logo(r.t) : ''}${(r.hon || []).map(([l, c]) => `<span class="ro-chip ${c} st-ch" title="${esc(l)}"><span class="lg-only">${esc(l)}</span><span class="sm-only">${esc(SHORT[l] || l)}</span></span>`).join('')}</small></td>
-        <td class="n st-pts"><b>${sk ? fmtV(pct ? r.pts : Math.round(r.pts * 10) / 10, sk) : r.pts.toFixed(1)}</b></td><td class="n st-avg">${sk ? (pct ? '' : r.avg.toFixed(1)) : r.avg.toFixed(2)}</td><td class="n st-gs">${r.gs || ''}</td>
+        <td class="n st-pts"><b>${sk ? fmtV(pct ? r.pts : Math.round(r.pts * 10) / 10, sk) : r.pts.toFixed(1)}</b></td><td class="n st-avg">${sk ? (pct ? '' : r.avg.toFixed(1)) : r.avg.toFixed(2)}</td>${line ? cells : ''}<td class="n st-gs">${r.gs || ''}</td>
         <td class="n st-heat"><b class="${r.heat > 0 ? 'hc-pos' : r.heat < 0 ? 'hc-neg' : ''}">${r.heat > 0 ? '+' : ''}${r.heat}</b></td>
-        <td class="n st-v">${r.ovr != null ? `<span class="rk-ovr ${r.ovr >= 90 ? 'holo' : r.ovr >= 80 ? 'gold' : r.ovr >= 70 ? 'silver' : 'bronze'}">${r.ovr}</span>` : ''}</td><td class="n st-v">${r.tv != null ? r.tv.toLocaleString() : ''}</td>${cells}
+        <td class="n st-v">${r.ovr != null ? `<span class="rk-ovr ${r.ovr >= 90 ? 'holo' : r.ovr >= 80 ? 'gold' : r.ovr >= 70 ? 'silver' : 'bronze'}">${r.ovr}</span>` : ''}</td><td class="n st-v">${r.tv != null ? r.tv.toLocaleString() : ''}</td>${line ? '' : cells}
         <td class="st-op">${!r.t ? '' : o ? `<span class="st-opu"><span>${o.home ? 'vs' : '@'}</span>${logo(o.t)}</span>` : opp ? '<span class="st-byew">BYE</span>' : ''}</td>
         <td class="n">${r.bye || ''}</td><td class="n">${r.sal != null ? '$' + Math.round(r.sal) : ''}</td><td class="n">${r.cy || ''}</td></tr>`; }).join('');
-    return `<section><h2 class="sec">Stats <small>${sk ? sd[1] : 'FBP points'} by week, ${S.season}</small></h2>
+    return `<section><h2 class="sec">Stats <small>${line ? 'NFL stat line' : (sk ? sd[1] : 'FBP points') + ' by week'}, ${S.season}</small></h2>
       ${picker}${filters}
       <div class="card tbl-wrap st-wrap"><table class="st-t"><thead>
-        <tr><th class="st-n"></th><th class="st-pl"></th><th></th><th></th><th></th><th></th><th></th><th></th><th class="st-grp" colspan="${wi.length}">${sk ? `Weekly ${sd[1].toLowerCase()}${F.st ? ' in starts' : ''}` : F.st ? 'Weekly points in starts' : 'Weekly points'}</th><th colspan="4"></th></tr>
-        <tr><th class="st-n">#</th>${th('name', 'Player', 'st-pl')}${th('pts', sk ? (pct ? sd[2] : sd[2]) : 'Pts', 'n st-pts')}${th('avg', sk ? (pct ? '' : 'Per g') : 'Avg', 'n st-avg')}${th('gs', 'Starts', 'n st-gs')}${th('heat', 'Heat', 'n st-heat')}${th('ovr', 'OVR', 'n st-v')}${th('tv', 'Trade Value', 'n st-v')}${wi.map(([w]) => th('w' + w, w, 'n st-w')).join('')}
+        <tr><th class="st-n"></th><th class="st-pl"></th><th></th><th></th>${line ? GRP : ''}<th></th><th></th><th></th><th></th>${line ? '' : GRP}<th colspan="4"></th></tr>
+        <tr><th class="st-n">#</th>${th('name', 'Player', 'st-pl')}${th('pts', sk ? (pct ? sd[2] : sd[2]) : 'Pts', 'n st-pts')}${th('avg', sk ? (pct ? '' : 'Per g') : 'Avg', 'n st-avg')}${line ? LH : ''}${th('gs', 'Starts', 'n st-gs')}${th('heat', 'Heat', 'n st-heat')}${th('ovr', 'OVR', 'n st-v')}${th('tv', 'Trade Value', 'n st-v')}${line ? '' : wi.map(([w]) => th('w' + w, w, 'n st-w')).join('')}
         ${th('nfl', `Wk ${oppWk}`, 'st-op')}${th('bye', 'Bye', 'n')}${th('sal', 'Salary', 'n')}<th class="n">Contract</th></tr></thead>
-        <tbody>${body || `<tr><td colspan="${wi.length + 12}" class="st-none">No players match.</td></tr>`}</tbody></table></div>
-      <p class="rf-foot st-foot">Showing ${shown.length} of ${rows.length}${q.trim() ? ' matching “' + esc(q.trim()) + '”' : ''}. Through week ${last}; a week joins once MFL closes it. Avg counts games played (byes left out). Starts: weeks in an FBP starting lineup. With Starters on, Pts, Avg and the weekly points count only those starts. Weeks in <i>italics</i> weren’t in an FBP starting lineup (bench, taxi or free agent); with Starters on they’re hatched instead. B: bye. OVR and Trade Value: see Rankings.${sk ? ' NFL stats from nflverse (nflverse-data, CC-BY 4.0); a share column shows his average for the weeks shown.' : ''} Heat: the Heat Check score for the weeks shown (Nuclear +3, Hot +1, Cold −1, Bust −2, Witness Protection −3). Tinted weeks are Heat Check labels: <span class="st-k nuke">Nuclear</span> <span class="st-k hot">Hot</span> <span class="st-k cold">Cold</span> <span class="st-k bust">Bust</span> <span class="st-k wp">Witness Protection</span>. T: taxi squad, IR: injured reserve. Tap a team’s logo to highlight its players; tap it again to clear. Searching shows every match, past the Top limit.</p>
+        <tbody>${body || `<tr><td colspan="${(line ? LCOL.length : wi.length) + 12}" class="st-none">No players match.</td></tr>`}</tbody></table></div>
+      <p class="rf-foot st-foot">Showing ${shown.length} of ${rows.length}${q.trim() ? ' matching “' + esc(q.trim()) + '”' : ''}. Through week ${last}; a week joins once MFL closes it. Avg counts games played (byes left out). Starts: weeks in an FBP starting lineup. With Starters on, Pts, Avg and the weekly points count only those starts. Weeks in <i>italics</i> weren’t in an FBP starting lineup (bench, taxi or free agent); with Starters on they’re hatched instead. B: bye. OVR and Trade Value: see Rankings.${line ? ' Stat line: his NFL box score added up over the weeks shown (Tgt % is his average target share). Pts and Avg stay FBP points.' : ''}${sk || line ? ' NFL stats from nflverse (nflverse-data, CC-BY 4.0); a share column shows his average for the weeks shown.' : ''} Heat: the Heat Check score for the weeks shown (Nuclear +3, Hot +1, Cold −1, Bust −2, Witness Protection −3). Tinted weeks are Heat Check labels: <span class="st-k nuke">Nuclear</span> <span class="st-k hot">Hot</span> <span class="st-k cold">Cold</span> <span class="st-k bust">Bust</span> <span class="st-k wp">Witness Protection</span>. T: taxi squad, IR: injured reserve. Tap a team’s logo to highlight its players; tap it again to clear. Searching shows every match, past the Top limit.</p>
     </section>`;
   }
 
