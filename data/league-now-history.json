@@ -875,6 +875,152 @@
     "seed1": 0.0,
     "seed6": 0.0
    }
+  },
+  "12": {
+   "0007": {
+    "rank": 1,
+    "seed": 1,
+    "pwrRank": 1,
+    "pwr": 43.17,
+    "allPlayW": 100,
+    "playoff": 100.0,
+    "bye": 67.3,
+    "division": 73.6,
+    "seed1": 52.3,
+    "seed6": 3.7
+   },
+   "0004": {
+    "rank": 2,
+    "seed": 2,
+    "pwrRank": 3,
+    "pwr": 38.29,
+    "allPlayW": 93,
+    "playoff": 99.5,
+    "bye": 62.5,
+    "division": 80.7,
+    "seed1": 24.7,
+    "seed6": 2.7
+   },
+   "0010": {
+    "rank": 3,
+    "seed": 4,
+    "pwrRank": 5,
+    "pwr": 36.43,
+    "allPlayW": 82,
+    "playoff": 86.5,
+    "bye": 23.2,
+    "division": 24.4,
+    "seed1": 12.9,
+    "seed6": 4.4
+   },
+   "0002": {
+    "rank": 4,
+    "seed": 3,
+    "pwrRank": 6,
+    "pwr": 36.15,
+    "allPlayW": 57,
+    "playoff": 100.0,
+    "bye": 38.6,
+    "division": 100.0,
+    "seed1": 9.7,
+    "seed6": 0.0
+   },
+   "0001": {
+    "rank": 5,
+    "seed": 5,
+    "pwrRank": 2,
+    "pwr": 39.71,
+    "allPlayW": 86,
+    "playoff": 89.3,
+    "bye": 6.7,
+    "division": 13.2,
+    "seed1": 0.3,
+    "seed6": 20.1
+   },
+   "0003": {
+    "rank": 6,
+    "seed": null,
+    "pwrRank": 7,
+    "pwr": 35.36,
+    "allPlayW": 75,
+    "playoff": 36.6,
+    "bye": 1.2,
+    "division": 2.1,
+    "seed1": 0.1,
+    "seed6": 3.7
+   },
+   "0009": {
+    "rank": 7,
+    "seed": 6,
+    "pwrRank": 4,
+    "pwr": 38.16,
+    "allPlayW": 85,
+    "playoff": 87.2,
+    "bye": 0.6,
+    "division": 6.0,
+    "seed1": 0.0,
+    "seed6": 65.5
+   },
+   "0005": {
+    "rank": 8,
+    "seed": null,
+    "pwrRank": 8,
+    "pwr": 28.78,
+    "allPlayW": 63,
+    "playoff": 0.9,
+    "bye": 0.0,
+    "division": 0.0,
+    "seed1": 0.0,
+    "seed6": 0.0
+   },
+   "0011": {
+    "rank": 9,
+    "seed": null,
+    "pwrRank": 9,
+    "pwr": 28.04,
+    "allPlayW": 24,
+    "playoff": 0.0,
+    "bye": 0.0,
+    "division": 0.0,
+    "seed1": 0.0,
+    "seed6": 0.0
+   },
+   "0008": {
+    "rank": 10,
+    "seed": null,
+    "pwrRank": 11,
+    "pwr": 24.14,
+    "allPlayW": 30,
+    "playoff": 0.0,
+    "bye": 0.0,
+    "division": 0.0,
+    "seed1": 0.0,
+    "seed6": 0.0
+   },
+   "0012": {
+    "rank": 11,
+    "seed": null,
+    "pwrRank": 10,
+    "pwr": 26.42,
+    "allPlayW": 56,
+    "playoff": 0.0,
+    "bye": 0.0,
+    "division": 0.0,
+    "seed1": 0.0,
+    "seed6": 0.0
+   },
+   "0006": {
+    "rank": 12,
+    "seed": null,
+    "pwrRank": 12,
+    "pwr": 23.28,
+    "allPlayW": 39,
+    "playoff": 0.0,
+    "bye": 0.0,
+    "division": 0.0,
+    "seed1": 0.0,
+    "seed6": 0.0
+   }
   }
  }
 }

@@ -1,8 +1,8 @@
 {
  "season": 2027,
  "mode": "projected",
- "asOf": "2026-11-30",
- "note": "NFL picks are projections from NFL Mock Draft Database consensus mock (1 week) and recent mocks; NFL Mock Draft Database consensus big board; FanSided first-round mock. Rookie-draft order (adp) is averaged from NFL Mock Draft Database superflex rookie rankings; DLF superflex rookie mock (round 1 only); DraftSharks superflex rookie rankings; RotoBaller superflex mock. Newer sources count more.",
+ "asOf": "2026-12-01",
+ "note": "NFL picks are projections from NFL Mock Draft Database consensus mock (1 week) and recent mocks; NFL Mock Draft Database consensus big board. Rookie-draft order (adp) is averaged from NFL Mock Draft Database superflex rookie rankings; DLF superflex rookie mock (round 1 only); RotoBaller superflex mock. Newer sources count more.",
  "players": [
   {
    "name": "Jeremiah Smith",
@@ -15,246 +15,246 @@
    "name": "Jadan Baugh",
    "pos": "RB",
    "school": "Florida",
-   "adp": 4.5,
-   "nflPick": 24
-  },
-  {
-   "name": "Cam Coleman",
-   "pos": "WR",
-   "school": "Texas",
-   "adp": 4.9,
-   "nflPick": 30
-  },
-  {
-   "name": "Charlie Becker",
-   "pos": "WR",
-   "school": "Indiana",
-   "adp": 5.4,
-   "nflPick": 13
-  },
-  {
-   "name": "Arch Manning",
-   "pos": "QB",
-   "school": "Texas",
-   "adp": 5.7,
-   "nflPick": 5
+   "adp": 3.9,
+   "nflPick": 23
   },
   {
    "name": "Drew Mestemaker",
    "pos": "QB",
    "school": "Oklahoma State",
-   "adp": 6.6,
-   "nflPick": 4
+   "adp": 4.5,
+   "nflPick": 3
+  },
+  {
+   "name": "Arch Manning",
+   "pos": "QB",
+   "school": "Texas",
+   "adp": 4.7,
+   "nflPick": 5
+  },
+  {
+   "name": "Cam Coleman",
+   "pos": "WR",
+   "school": "Texas",
+   "adp": 5.1,
+   "nflPick": 32
+  },
+  {
+   "name": "Charlie Becker",
+   "pos": "WR",
+   "school": "Indiana",
+   "adp": 5.3,
+   "nflPick": 13
   },
   {
    "name": "Darian Mensah",
    "pos": "QB",
    "school": "Miami",
-   "adp": 7.2,
-   "nflPick": 15
+   "adp": 7.7,
+   "nflPick": 16
   },
   {
    "name": "Dante Moore",
    "pos": "QB",
    "school": "Oregon",
-   "adp": 8.1,
-   "nflPick": 18
-  },
-  {
-   "name": "KJ Duff",
-   "pos": "WR",
-   "school": "Rutgers",
-   "adp": 11.9,
-   "nflPick": 30
-  },
-  {
-   "name": "Ahmad Hardy",
-   "pos": "RB",
-   "school": "Missouri",
-   "adp": 12.7,
-   "nflPick": 73
+   "adp": 9.4,
+   "nflPick": 20
   },
   {
    "name": "CJ Carr",
    "pos": "QB",
    "school": "Notre Dame",
-   "adp": 13.1,
-   "nflPick": 5
+   "adp": 12.2,
+   "nflPick": 4
+  },
+  {
+   "name": "Ahmad Hardy",
+   "pos": "RB",
+   "school": "Missouri",
+   "adp": 12.2,
+   "nflPick": 73
+  },
+  {
+   "name": "KJ Duff",
+   "pos": "WR",
+   "school": "Rutgers",
+   "adp": 12.7,
+   "nflPick": 31
   },
   {
    "name": "Kewan Lacy",
    "pos": "RB",
    "school": "Ole Miss",
-   "adp": 13.4,
+   "adp": 14.3,
    "nflPick": 52
-  },
-  {
-   "name": "Trinidad Chambliss",
-   "pos": "QB",
-   "school": "Ole Miss",
-   "adp": 13.5,
-   "nflPick": 26
   },
   {
    "name": "Jamari Johnson",
    "pos": "TE",
    "school": "Oregon",
-   "adp": 13.9,
+   "adp": 14.5,
    "nflPick": 27
   },
   {
    "name": "Nick Marsh",
    "pos": "WR",
    "school": "Indiana",
-   "adp": 14.1,
-   "nflPick": 16
+   "adp": 14.6,
+   "nflPick": 15
   },
   {
    "name": "Ryan Coleman-Williams",
    "pos": "WR",
    "school": "Alabama",
-   "adp": 15.3,
+   "adp": 14.7,
    "nflPick": 33
-  },
-  {
-   "name": "Trey'Dez Green",
-   "pos": "TE",
-   "school": "LSU",
-   "adp": 16.5,
-   "nflPick": 20
   },
   {
    "name": "Nate Frazier",
    "pos": "RB",
    "school": "Georgia",
-   "adp": 20.6,
+   "adp": 15.8,
    "nflPick": 110
   },
   {
-   "name": "Reed Harris",
-   "pos": "WR",
-   "school": "Arizona State",
-   "adp": 22.3,
-   "nflPick": 22
+   "name": "Trinidad Chambliss",
+   "pos": "QB",
+   "school": "Ole Miss",
+   "adp": 15.9,
+   "nflPick": 28
   },
   {
-   "name": "Mark Fletcher Jr.",
-   "pos": "RB",
-   "school": "Miami",
-   "adp": 22.5,
-   "nflPick": 118
+   "name": "Trey'Dez Green",
+   "pos": "TE",
+   "school": "LSU",
+   "adp": 17.2,
+   "nflPick": 20
   },
   {
    "name": "Deuce Alexander",
    "pos": "WR",
    "school": "Ole Miss",
-   "adp": 22.6,
+   "adp": 20.5,
    "nflPick": 55
   },
   {
-   "name": "LJ Martin",
+   "name": "Austin Simmons",
+   "pos": "QB",
+   "school": "Missouri",
+   "adp": 21.9,
+   "nflPick": 17
+  },
+  {
+   "name": "Justice Haynes",
    "pos": "RB",
-   "school": "BYU",
-   "adp": 23.3,
-   "nflPick": 123
+   "school": "Georgia Tech",
+   "adp": 22.2,
+   "nflPick": 166
   },
   {
    "name": "Mario Craver",
    "pos": "WR",
    "school": "Texas A&M",
-   "adp": 23.7,
+   "adp": 22.6,
    "nflPick": 67
+  },
+  {
+   "name": "Hollywood Smothers",
+   "pos": "RB",
+   "school": "Texas",
+   "adp": 22.7,
+   "nflPick": 114
+  },
+  {
+   "name": "Mark Fletcher Jr.",
+   "pos": "RB",
+   "school": "Miami",
+   "adp": 23.0,
+   "nflPick": 118
   },
   {
    "name": "Omarion Miller",
    "pos": "WR",
    "school": "Arizona State",
-   "adp": 23.9,
+   "adp": 23.2,
    "nflPick": 65
+  },
+  {
+   "name": "LJ Martin",
+   "pos": "RB",
+   "school": "BYU",
+   "adp": 23.4,
+   "nflPick": 123
+  },
+  {
+   "name": "Isaac Brown",
+   "pos": "RB",
+   "school": "Louisville",
+   "adp": 23.7,
+   "nflPick": 128
+  },
+  {
+   "name": "Reed Harris",
+   "pos": "WR",
+   "school": "Arizona State",
+   "adp": 24.1,
+   "nflPick": 21
+  },
+  {
+   "name": "Ryan Wingo",
+   "pos": "WR",
+   "school": "Texas",
+   "adp": 24.3,
+   "nflPick": 70
   },
   {
    "name": "Jayden Maiava",
    "pos": "QB",
    "school": "USC",
-   "adp": 25.0,
+   "adp": 25.6,
    "nflPick": 62
   },
   {
    "name": "Julian Sayin",
    "pos": "QB",
    "school": "Ohio State",
-   "adp": 25.6,
+   "adp": 25.7,
    "nflPick": 120
-  },
-  {
-   "name": "Austin Simmons",
-   "pos": "QB",
-   "school": "Missouri",
-   "adp": 25.6,
-   "nflPick": 19
-  },
-  {
-   "name": "Justice Haynes",
-   "pos": "RB",
-   "school": "Georgia Tech",
-   "adp": 25.8,
-   "nflPick": 166
-  },
-  {
-   "name": "Hollywood Smothers",
-   "pos": "RB",
-   "school": "Texas",
-   "adp": 26.2,
-   "nflPick": 114
-  },
-  {
-   "name": "Bryant Wesco Jr.",
-   "pos": "WR",
-   "school": "Clemson",
-   "adp": 27.0,
-   "nflPick": 79
-  },
-  {
-   "name": "Isaac Brown",
-   "pos": "RB",
-   "school": "Louisville",
-   "adp": 27.0,
-   "nflPick": 128
-  },
-  {
-   "name": "Duce Robinson",
-   "pos": "WR",
-   "school": "Florida State",
-   "adp": 27.5,
-   "nflPick": 72
-  },
-  {
-   "name": "Ryan Wingo",
-   "pos": "WR",
-   "school": "Texas",
-   "adp": 27.5,
-   "nflPick": 70
   },
   {
    "name": "Wayshawn Parker",
    "pos": "RB",
    "school": "Utah",
-   "adp": 28.8,
+   "adp": 25.9,
    "nflPick": 187
   },
   {
    "name": "DeSean Bishop",
    "pos": "RB",
    "school": "Tennessee",
-   "adp": 29.1,
+   "adp": 26.2,
    "nflPick": 188
+  },
+  {
+   "name": "Duce Robinson",
+   "pos": "WR",
+   "school": "Florida State",
+   "adp": 27.0,
+   "nflPick": 72
   },
   {
    "name": "Luke Reynolds",
    "pos": "TE",
    "school": "Virginia Tech",
-   "adp": 30.0,
+   "adp": 27.3,
    "nflPick": 66
+  },
+  {
+   "name": "Quintrevion Wisner",
+   "pos": "RB",
+   "school": "Florida State",
+   "adp": 27.7,
+   "nflPick": 211
   }
  ]
 }

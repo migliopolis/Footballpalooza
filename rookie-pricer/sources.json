@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "asOf": "2026-11-30",
+ "asOf": "2026-12-01",
  "mode": "projected",
  "settings": {
   "windowDays": 60,
@@ -331,7 +331,7 @@
  "nflSources": [
   {
    "name": "NFL Mock Draft Database consensus mock (1 week) and recent mocks",
-   "date": "2026-11-30",
+   "date": "2026-12-01",
    "url": "https://www.nflmockdraftdatabase.com/mock-drafts/2027/consensus-mock-draft-2027",
    "type": "mock",
    "weight": 3,
@@ -343,15 +343,15 @@
     "Charlie Becker": 13,
     "Nick Marsh": 15,
     "Darian Mensah": 16,
-    "Dante Moore": 18,
-    "Austin Simmons": 18,
+    "Austin Simmons": 17,
+    "Dante Moore": 20,
     "Trey'Dez Green": 20,
     "LaNorris Sellers": 20,
     "Reed Harris": 21,
     "Jadan Baugh": 23,
     "Jamari Johnson": 27,
     "Trinidad Chambliss": 28,
-    "KJ Duff": 30,
+    "KJ Duff": 31,
     "Cam Coleman": 32
    },
    "note": "Round 1: the pick in the 1-week consensus mock. Others: median pick across mocks from the last 14 days (5+ mocks)."

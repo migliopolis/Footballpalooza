@@ -1120,14 +1120,14 @@
        {
         "id": "0005",
         "isHome": "0",
-        "result": "T",
-        "spread": "-10.8"
+        "result": "W",
+        "score": "108.3"
        },
        {
         "id": "0012",
         "isHome": "1",
-        "result": "T",
-        "spread": "10.8"
+        "result": "L",
+        "score": "104.6"
        }
       ]
      },
@@ -1136,14 +1136,14 @@
        {
         "id": "0007",
         "isHome": "0",
-        "result": "T",
-        "spread": "-7.8"
+        "result": "W",
+        "score": "138.2"
        },
        {
         "id": "0009",
         "isHome": "1",
-        "result": "T",
-        "spread": "7.8"
+        "result": "L",
+        "score": "118.5"
        }
       ]
      },
@@ -1152,14 +1152,14 @@
        {
         "id": "0008",
         "isHome": "0",
-        "result": "T",
-        "spread": "49.8"
+        "result": "L",
+        "score": "98.9"
        },
        {
         "id": "0004",
         "isHome": "1",
-        "result": "T",
-        "spread": "-49.8"
+        "result": "W",
+        "score": "118.3"
        }
       ]
      },
@@ -1168,14 +1168,14 @@
        {
         "id": "0011",
         "isHome": "0",
-        "result": "T",
-        "spread": "19.8"
+        "result": "L",
+        "score": "94.4"
        },
        {
         "id": "0001",
         "isHome": "1",
-        "result": "T",
-        "spread": "-19.8"
+        "result": "W",
+        "score": "122.5"
        }
       ]
      },
@@ -1184,14 +1184,14 @@
        {
         "id": "0002",
         "isHome": "0",
-        "result": "T",
-        "spread": "4.2"
+        "result": "L",
+        "score": "102.6"
        },
        {
         "id": "0003",
         "isHome": "1",
-        "result": "T",
-        "spread": "-4.2"
+        "result": "W",
+        "score": "115.3"
        }
       ]
      },
@@ -1200,14 +1200,14 @@
        {
         "id": "0006",
         "isHome": "0",
-        "result": "T",
-        "spread": "21.6"
+        "result": "L",
+        "score": "124.8"
        },
        {
         "id": "0010",
         "isHome": "1",
-        "result": "T",
-        "spread": "-21.6"
+        "result": "W",
+        "score": "131.6"
        }
       ]
      }
@@ -1222,13 +1222,13 @@
         "id": "0009",
         "isHome": "0",
         "result": "T",
-        "spread": "2.5"
+        "spread": "3.3"
        },
        {
         "id": "0001",
         "isHome": "1",
         "result": "T",
-        "spread": "-2.5"
+        "spread": "-3.3"
        }
       ]
      },
@@ -1238,13 +1238,13 @@
         "id": "0012",
         "isHome": "0",
         "result": "T",
-        "spread": "24"
+        "spread": "36"
        },
        {
         "id": "0004",
         "isHome": "1",
         "result": "T",
-        "spread": "-24"
+        "spread": "-36"
        }
       ]
      },
@@ -1254,13 +1254,13 @@
         "id": "0005",
         "isHome": "0",
         "result": "T",
-        "spread": "8.5"
+        "spread": "32.9"
        },
        {
         "id": "0010",
         "isHome": "1",
         "result": "T",
-        "spread": "-8.5"
+        "spread": "-32.9"
        }
       ]
      },
@@ -1270,13 +1270,13 @@
         "id": "0007",
         "isHome": "0",
         "result": "T",
-        "spread": "12.5"
+        "spread": "-10.2"
        },
        {
         "id": "0003",
         "isHome": "1",
         "result": "T",
-        "spread": "-12.5"
+        "spread": "10.2"
        }
       ]
      },
@@ -1286,13 +1286,13 @@
         "id": "0002",
         "isHome": "0",
         "result": "T",
-        "spread": "15.4"
+        "spread": "-10.8"
        },
        {
         "id": "0008",
         "isHome": "1",
         "result": "T",
-        "spread": "-15.4"
+        "spread": "10.8"
        }
       ]
      },
@@ -1302,13 +1302,13 @@
         "id": "0006",
         "isHome": "0",
         "result": "T",
-        "spread": "16.5"
+        "spread": "26"
        },
        {
         "id": "0011",
         "isHome": "1",
         "result": "T",
-        "spread": "-16.5"
+        "spread": "-26"
        }
       ]
      }
@@ -1323,13 +1323,13 @@
         "id": "0002",
         "isHome": "0",
         "result": "T",
-        "spread": "-9.3"
+        "spread": "-6.3"
        },
        {
         "id": "0011",
         "isHome": "1",
         "result": "T",
-        "spread": "9.3"
+        "spread": "6.3"
        }
       ]
      },
@@ -1339,13 +1339,13 @@
         "id": "0006",
         "isHome": "0",
         "result": "T",
-        "spread": "0.5"
+        "spread": "-3.9"
        },
        {
         "id": "0008",
         "isHome": "1",
         "result": "T",
-        "spread": "-0.5"
+        "spread": "3.9"
        }
       ]
      },
@@ -1355,13 +1355,13 @@
         "id": "0003",
         "isHome": "0",
         "result": "T",
-        "spread": "-9.7"
+        "spread": "-9.5"
        },
        {
         "id": "0005",
         "isHome": "1",
         "result": "T",
-        "spread": "9.7"
+        "spread": "9.5"
        }
       ]
      },
@@ -1371,13 +1371,13 @@
         "id": "0010",
         "isHome": "0",
         "result": "T",
-        "spread": "-19.8"
+        "spread": "-22.3"
        },
        {
         "id": "0007",
         "isHome": "1",
         "result": "T",
-        "spread": "19.8"
+        "spread": "22.3"
        }
       ]
      },
@@ -1387,13 +1387,13 @@
         "id": "0009",
         "isHome": "0",
         "result": "T",
-        "spread": "5.7"
+        "spread": "5.2"
        },
        {
         "id": "0004",
         "isHome": "1",
         "result": "T",
-        "spread": "-5.7"
+        "spread": "-5.2"
        }
       ]
      },
@@ -1403,13 +1403,13 @@
         "id": "0012",
         "isHome": "0",
         "result": "T",
-        "spread": "20.8"
+        "spread": "20.6"
        },
        {
         "id": "0001",
         "isHome": "1",
         "result": "T",
-        "spread": "-20.8"
+        "spread": "-20.6"
        }
       ]
      }
