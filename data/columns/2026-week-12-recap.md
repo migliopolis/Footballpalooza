@@ -1,5 +1,5 @@
 ---
-title: Javonte Williams carves up Thanksgiving, and FROBOT win six straight
+title: Javonte Williams carves up the defending champs on Thanksgiving
 kicker: Week 12 recap
 author: sal
 season: 2026
