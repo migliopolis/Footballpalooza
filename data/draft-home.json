@@ -1,7 +1,7 @@
 {
   "note": "Rookie Draft > Draft Home: the class primer. Edit the summary and the profiles (comp: the NFL player comparison, compBy: who made it) here; ranks, positions, photos and schools come from the big board (rookie-pricer/mock-board.json) and data/rookies-espn.json.",
   "class": 2027,
-  "updated": "2026-11-24",
+  "updated": "2026-11-30",
   "hero": {
     "src": "assets/draft/draft-home-hero.jpg",
     "alt": "Jeremiah Smith in Ohio State's scarlet uniform, arms crossed in the end zone after a touchdown",
@@ -19,28 +19,28 @@
     {
       "name": "Jeremiah Smith",
       "tag": "The no-doubt 1.01",
-      "text": "A 6-4, 223-pound receiver who has done everything since the day he arrived: 76 catches for 1,315 yards and 15 touchdowns as a freshman on a national title team, then 87 for 1,243 and 12 and a unanimous All-American nod in 2025. This fall he has 17 touchdown catches, tying Terry Glenn's Ohio State single-season record, and he holds the Big Ten's career records for receiving yards and touchdown catches. Hands, size, speed and route craft are all elite.",
+      "text": "A 6-4, 223-pound receiver who has done everything since the day he arrived: 76 catches for 1,315 yards and 15 touchdowns as a freshman on a national title team, then 87 for 1,243 and 12 and a unanimous All-American nod in 2025. He finished the regular season with three touchdowns in a 45-0 rout of Michigan: 20 touchdown catches, a new Ohio State record and the Big Ten single-season touchdown record. He also holds the Big Ten's career records for receiving yards and touchdown catches. Hands, size, speed and route craft are all elite.",
       "comp": "Calvin Johnson",
       "compBy": "Todd McShay"
     },
     {
       "name": "Jadan Baugh",
       "tag": "RB1 of the class",
-      "text": "The best back in the class has 981 yards and 16 rushing touchdowns, the most by a Florida back since 2000, and is 19 yards from the program's first back-to-back 1,000-yard seasons. Patient behind the line, and the receiving role is growing. Boards compare his style to Le'Veon Bell's.",
+      "text": "The best back in the class finished the regular season with 1,058 yards and 17 rushing touchdowns, and his 77 yards at Florida State made him the first Florida back with back-to-back 1,000-yard seasons. Patient behind the line, and the receiving role is growing. Boards compare his style to Le'Veon Bell's.",
       "comp": "Le'Veon Bell",
       "compBy": "A to Z Sports"
     },
     {
       "name": "Charlie Becker",
       "tag": "Big-play WR2",
-      "text": "Indiana's clear No. 1 receiver and one of PFF's top 15 wideouts nationally. A former state-champion hurdler, and it shows in his body control on the ball in the air. The best bet to be the second receiver off the board.",
+      "text": "Indiana's clear No. 1 receiver and one of PFF's top 15 wideouts nationally. A former state-champion hurdler, and it shows in his body control on the ball in the air. The best bet to be the second receiver off the board. He finished the regular season with three touchdowns against Purdue, two catches and a run, and Indiana plays UCLA for the Big Ten title.",
       "comp": "Alec Pierce",
       "compBy": "WalterFootball"
     },
     {
       "name": "Drew Mestemaker",
       "tag": "Walk-on to QB1 contender",
-      "text": "Led the nation in passing yards at North Texas in 2025, then transferred to Oklahoma State and beat No. 6 Oregon with 317 yards passing and 109 rushing. The legs are what make him interesting for fantasy, and in superflex he's a top-five rookie pick; the Air Raid numbers need a grain of salt.",
+      "text": "Led the nation in passing yards at North Texas in 2025, then transferred to Oklahoma State and beat No. 6 Oregon with 317 yards passing and 109 rushing. He closed the regular season with 416 total yards and five touchdowns in a double-overtime win over Kansas, and has 34 touchdown passes. The legs are what make him interesting for fantasy, and in superflex he's a top-five rookie pick; the Air Raid numbers need a grain of salt.",
       "comp": "Ryan Tannehill",
       "compBy": "A to Z Sports"
     },
@@ -54,7 +54,7 @@
     {
       "name": "Darian Mensah",
       "tag": "The fall's biggest riser",
-      "text": "Climbed from outside the top 35 in September into the top tier: 3,324 yards, 29 touchdown passes and four interceptions at Miami. Virginia Tech gave him his first game of the year without a touchdown pass, though Miami's coaches called it one of his best. The question scouts ask: how much of it is a short, quick-throw offense.",
+      "text": "Climbed from outside the top 35 in September into the top tier. He closed the regular season with a career-high 431 yards and five touchdowns against Boston College, and Miami is 11-1 heading to the ACC title game. The question scouts ask: how much of it is a short, quick-throw offense.",
       "comp": "Teddy Bridgewater",
       "compBy": "A to Z Sports"
     },
@@ -68,7 +68,7 @@
     {
       "name": "CJ Carr",
       "tag": "Notre Dame's passer",
-      "text": "Notre Dame's starter beat Mensah and then-No. 1 Miami head to head this fall, and NFL scouts have taken notice. A pocket passer more than a runner, so his fantasy ceiling rides on where he lands, but in a superflex league a starting job alone makes him a first-round rookie pick.",
+      "text": "Notre Dame's starter beat Mensah and then-No. 1 Miami head to head this fall, and NFL scouts have taken notice. He accounted for four touchdowns at Syracuse as the Irish finished 11-1. A pocket passer more than a runner, so his fantasy ceiling rides on where he lands, but in a superflex league a starting job alone makes him a first-round rookie pick.",
       "comp": "Brock Purdy",
       "compBy": "Mel Kiper Jr."
     },
@@ -82,7 +82,7 @@
     {
       "name": "Cam Coleman",
       "tag": "First-round traits, low volume",
-      "text": "The talent is obvious: a deep threat with first-round tools. The production hasn't matched it at Texas, and a shoulder injury against Mississippi State has limited him since; he caught one pass against Arkansas and hasn't been practicing. That's why he slid from third on some boards in September.",
+      "text": "The talent is obvious: a deep threat with first-round tools. The production hasn't matched it at Texas, and a shoulder injury against Mississippi State has limited him since; his 3-yard touchdown at Texas A&M, a career-high eighth of the year, was his first score since Halloween. That's why he slid from third on some boards in September.",
       "comp": "Julio Jones",
       "compBy": "Steve Sarkisian"
     }
@@ -99,6 +99,34 @@
     {
       "name": "Jeremiah Smith, Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Jeremiah_Smith_(American_football)"
+    },
+    {
+      "name": "AP, Ohio State routs Michigan 45-0 as Jeremiah Smith sets Big Ten touchdown record (Nov. 28, 2026)",
+      "url": "https://www.local10.com/sports/2026/11/28/no-25-ohio-state-routs-michigan-45-0-as-jeremiah-smith-sets-big-ten-touchdown-record/"
+    },
+    {
+      "name": "ESPN (AP), Jadan Baugh helps No. 20 Florida beat Florida State 26-10 (Nov. 27, 2026)",
+      "url": "https://africa.espn.com/college-football/game/_/gameId/401856759"
+    },
+    {
+      "name": "ESPN (AP), Oklahoma State caps historic turnaround with 2OT win over Kansas (Nov. 28, 2026)",
+      "url": "https://www.espn.com/college-football/recap?gameId=401856877"
+    },
+    {
+      "name": "ABC News (AP), Mensah throws for 431 yards and 5 TDs as Miami rolls past Boston College (Nov. 28, 2026)",
+      "url": "https://abcnews.com/Sports/wireStory/darian-mensah-throws-431-yards-5-tds-4-138503633"
+    },
+    {
+      "name": "CBS Sports (AP), Notre Dame routs Syracuse 52-17 behind CJ Carr (Nov. 28, 2026)",
+      "url": "https://www.cbssports.com/college-football/news/notre-dame-routs-syracuse-52-17-behind-cj-carrs-four-touchdowns/"
+    },
+    {
+      "name": "WNDU (AP), Indiana to face UCLA in Big Ten championship after 41-14 win over Purdue (Nov. 29, 2026)",
+      "url": "https://www.wndu.com/2026/11/29/indiana-face-ucla-big-ten-championship-after-41-14-win-over-purdue/"
+    },
+    {
+      "name": "Texas Athletics, Texas clinches SEC Championship berth with 16-6 win at Texas A&M (Nov. 27, 2026)",
+      "url": "https://texaslonghorns.com/news/2026/11/27/football-no-5-6-3-clinches-sec-championship-berth-with-16-6-win-at-texas-am"
     }
   ]
 }
