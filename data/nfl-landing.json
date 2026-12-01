@@ -346,6 +346,13 @@
    "basis": "most",
    "mocks": 0,
    "mostMocked": "CLE"
+  },
+  "Quintrevion Wisner": {
+   "team": "JAX",
+   "pick": null,
+   "basis": "most",
+   "mocks": 0,
+   "mostMocked": "JAX"
   }
  }
 }
