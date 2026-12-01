@@ -10,6 +10,8 @@ not saved. What is saved is each list as ranks keyed by MFL player id, which is 
   dynasty-ecr.json  dynasty overall (PPR): {mfl_id: [overall rank, position rank, tier]}   Player Value, Rankings
   ros-ecr.json      rest of season overall (PPR): same shape                          Rosters ECR column, Trend
   rookies-ecr.json  next year's rookie class: same shape                              (rookie pricing, Big Board)
+  week-ecr.json     this week's rankings (PPR), one list per position plus the flex (RB/WR/TE):
+                    {mfl_id: [flex rank, position rank, flex tier, position tier]}, with the week   Rankings > Week
 FantasyPros ids are matched to MFL ids with their own player list (external_ids=mfl). A list that fails or comes
 back short keeps the previous file, noted in _meta.json; the script never fails the workflow. Standard library only.
 """
@@ -31,6 +33,54 @@ LISTS = {
     'rookies-ecr': (f'/nfl/{SEASON + 1}/consensus-rankings', {'position': 'ALL', 'type': 'ROOKIES', 'scoring': 'PPR'},
                     f'FantasyPros {SEASON + 1} rookie consensus rankings (PPR)'),
 }
+
+
+WEEK_POS = ['QB', 'RB', 'WR', 'TE', 'DST', 'FLX']
+
+
+def upcoming_week():
+    """The week coming up: one past the last week MFL closed (data/league-now.json), or None to let FantasyPros pick."""
+    try:
+        n = json.load(open(os.path.join(ROOT, 'data', 'league-now.json'))).get('weeksPlayed')
+        return min(int(n) + 1, 18) if n else None
+    except Exception:
+        return None
+
+
+def weekly(ids, meta):
+    """data/fantasypros/week-ecr.json: the weekly consensus, one call per position and one for the flex."""
+    wk = upcoming_week()
+    out, upd, n_rows = {}, '', {}
+    for pos in WEEK_POS:
+        time.sleep(1.1)
+        params = {'position': pos, 'type': 'WEEKLY', 'scoring': 'PPR'}
+        if wk: params['week'] = wk
+        try:
+            d = fetch(f'/nfl/{SEASON}/consensus-rankings', params)
+        except Exception as e:
+            n_rows[pos] = f'{type(e).__name__}: {str(e)[:120]}'
+            continue
+        rows = d.get('players') or []
+        n_rows[pos] = len(rows)
+        upd = upd or d.get('last_updated') or ''
+        wk = wk or d.get('week')
+        for p in rows:
+            m = ids.get(str(p.get('player_id')))
+            if not m or not p.get('rank_ecr'): continue
+            r = out.setdefault(m, [None, None, None, None])
+            if pos == 'FLX': r[0], r[2] = int(p['rank_ecr']), p.get('tier')
+            else: r[1], r[3] = int(p['rank_ecr']), p.get('tier')
+    pos_ok = [p for p in WEEK_POS if isinstance(n_rows.get(p), int) and n_rows[p] >= 10]
+    if len(pos_ok) < 4:   # most lists failed or came back short: keep yesterday's file
+        meta['results']['week-ecr'] = {'ok': False, 'error': f'lists: {n_rows}'}
+        print(f'  FAIL week-ecr: {n_rows}')
+        return
+    mm, dd = (str(upd).split('/') + [''])[:2]
+    when = f'{SEASON if int(mm or 1) >= 3 else SEASON + 1}-{int(mm):02d}-{int(dd):02d}' if mm and dd and mm.isdigit() and dd.isdigit() else meta['run'][:10]
+    json.dump({'note': 'FantasyPros weekly consensus rankings (PPR), matched to MFL ids: [flex rank, position rank, flex tier, position tier]. From the FantasyPros API (data © FantasyPros).',
+               'week': wk, 'updated': when, 'players': out}, open(os.path.join(OUT, 'week-ecr.json'), 'w'), separators=(',', ':'), ensure_ascii=False)
+    meta['results']['week-ecr'] = {'ok': True, 'week': wk, 'lists': n_rows, 'matched': len(out), 'updated': when}
+    print(f'  ok   week-ecr: week {wk}, {len(out)} matched to MFL ({n_rows})')
 
 
 def fetch(path, params):
@@ -83,6 +133,11 @@ def main():
         except Exception as e:
             meta['results'][name] = {'ok': False, 'error': f'{type(e).__name__}: {str(e)[:200]}'}
             print(f'  FAIL {name}: {meta["results"][name]["error"]}')
+    try:
+        weekly(ids, meta)
+    except Exception as e:
+        meta['results']['week-ecr'] = {'ok': False, 'error': f'{type(e).__name__}: {str(e)[:200]}'}
+        print(f'  FAIL week-ecr: {meta["results"]["week-ecr"]["error"]}')
     json.dump(meta, open(meta_path, 'w'), indent=1)
 
 

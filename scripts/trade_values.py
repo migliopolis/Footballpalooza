@@ -268,6 +268,8 @@ def rankings(rows, E, season):
     (rostered players: a free agent has no FBP contract yet), the FBP OVR (scripts/ovr.py), Heat Check score and FBP points."""
     ROS = (load(D('fantasypros', 'ros-ecr.json'), {}) or {}).get('players') or {}
     RK = (load(D('fantasypros', 'rookies-ecr.json'), {}) or {}).get('players') or {}
+    WKF = load(D('fantasypros', 'week-ecr.json'), {}) or {}
+    WK = WKF.get('players') or {}
     MP = load(D('mfl', 'players.json'), {}) or {}
     mf = {k: dict(zip(MP.get('fields') or [], v)) for k, v in (MP.get('players') or {}).items()}
     S = {r['id']: r for r in ((load(D('stats.json'), {}) or {}).get('rows') or [])}
@@ -275,7 +277,7 @@ def rankings(rows, E, season):
     OV = (load(D('ovr.json'), {}) or {}).get('players') or {}
     now = datetime.now(timezone.utc).timestamp()
     out = []
-    for pid in set(E) | set(ROS) | set(rows) | set(RK):
+    for pid in set(E) | set(ROS) | set(rows) | set(RK) | set(WK):
         m = mf.get(pid) or {}
         if not m and pid not in rows:
             continue
@@ -296,7 +298,7 @@ def rankings(rows, E, season):
         out.append({'id': pid, 'n': n, 'pos': pos, 'nfl': m.get('team') or st.get('t') or '', 'age': age,
                     'dy': int(m['draft_year']) if (m.get('draft_year') or '').isdigit() else None, 'e': m.get('espn_id') or st.get('e') or '',
                     'f': r['f'] if r else st.get('f') or '', 'st': r['st'] if r else '', 'sal': r['sal'] if r else None, 'cy': st.get('cy') or '',
-                    'd': d, 'r': ROS.get(pid), 'rk': RK.get(pid),
+                    'd': d, 'r': ROS.get(pid), 'rk': RK.get(pid), 'w': WK.get(pid),
                     'pv': round(pv_of(d[0])) if d else (r['pv'] if r else None), 'tv': r['tv'] if r else None,
                     'o': (OV.get(pid) or {}).get('o'), 'od': ovr_move(OV.get(pid)), 'h': h['s'] if h else None, 'gp': len(w), 'pts': round(sum(w), 1), 'ppg': round(sum(w) / len(w), 1) if w else None,
                     'l3': round(sum(w[-3:]) / len(w[-3:]), 1) if w else None})
@@ -306,6 +308,7 @@ def rankings(rows, E, season):
                    'dynUpdated': (load(D('fantasypros', 'dynasty-ecr.json'), {}) or {}).get('updated'),
                    'rosUpdated': (load(D('fantasypros', 'ros-ecr.json'), {}) or {}).get('updated'),
                    'rookUpdated': (load(D('fantasypros', 'rookies-ecr.json'), {}) or {}).get('updated'),
+                   'week': WKF.get('week'), 'wkUpdated': WKF.get('updated'),
                    'players': out}, fh, separators=(',', ':'), ensure_ascii=False)
         fh.write('\n')
     print(f'rankings: {len(out)} players')

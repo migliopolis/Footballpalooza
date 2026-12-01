@@ -9,7 +9,7 @@ window.FBPRankings = (function () {
   const OP = new Set();   // players whose box is open (the same box as on Rosters)
   const S = { list: 'dyn', pos: [], who: [], q: '', sort: null, dir: 1, shown: 100, team: '' };
   try { Object.assign(S, JSON.parse(localStorage.getItem('fbp-rank') || '{}'), { q: '', shown: 100 }); } catch (e) {}
-  if (!['dyn', 'ros', 'rook'].includes(S.list)) S.list = 'dyn';
+  if (!['dyn', 'ros', 'wk', 'rook'].includes(S.list)) S.list = 'dyn';
   if (!Array.isArray(S.who)) S.who = [];
   if (!Array.isArray(S.pos)) S.pos = S.pos ? [S.pos] : [];   // positions stack: RB and WR together, etc.
   const save = () => { try { localStorage.setItem('fbp-rank', JSON.stringify({ list: S.list, pos: S.pos, who: S.who, sort: S.sort, dir: S.dir, team: S.team })); } catch (e) {} };
@@ -26,7 +26,10 @@ window.FBPRankings = (function () {
   const tm = f => (X && X.teams && X.teams[f]) || {};
   const nflLogo = t => t && t !== 'FA' ? `<img class="rk-nfl" src="https://a.espncdn.com/i/teamlogos/nfl/500/${FBPU.nflAbbr(t).toLowerCase()}.png" alt="${esc(t)}" loading="lazy">` : '';
   const MINJ = FBPU.INJ;
-  const LISTS = [['dyn', 'Dynasty'], ['ros', '<span class="lg-o">Rest of season</span><span class="sm-o">ROS</span>'], ['rook', 'Rookies']];
+  const LISTS = [['dyn', 'Dynasty'], ['ros', '<span class="lg-o">Rest of season</span><span class="sm-o">ROS</span>'], ['wk', 'Week'], ['rook', 'Rookies']];
+  // this week's list (p.w = [flex rank, position rank, flex tier, position tier]): one position picked uses his
+  // position rank; otherwise the flex list, so QBs and defenses show when you pick QB or DEF
+  const wkPos = () => S.pos.length === 1;
   const POSL = [['', 'All'], ['QB', 'QB'], ['RB', 'RB'], ['WR', 'WR'], ['TE', 'TE'], ['DEF', 'DEF']];
   const heatK = h => h == null ? '' : h >= 6 ? 'h3' : h >= 3 ? 'h2' : h > 0 ? 'h1' : h === 0 ? 'z' : h > -3 ? 'c1' : h > -6 ? 'c2' : 'c3';
   const ovrK = o => o == null ? '' : o >= 90 ? 'holo' : o >= 80 ? 'gold' : o >= 70 ? 'silver' : 'bronze';
@@ -35,6 +38,7 @@ window.FBPRankings = (function () {
   function rankOf(p) {
     if (S.list === 'dyn') return p.d ? p.d[0] : null;
     if (S.list === 'ros') return p.r ? p.r[0] : null;
+    if (S.list === 'wk') return p.w ? (wkPos() ? p.w[1] : p.w[0]) : null;
     if (S.list === 'rook') return p.rk ? p.rk[0] : p.dy === D.season && p.d ? p.d[0] : null;
     if (S.list === 'tv') return p.tv;
     return null;
@@ -65,13 +69,14 @@ window.FBPRankings = (function () {
     if (S.sort) { const c = COLS.find(c => c[0] === S.sort); if (c) L.sort((a, b) => { const x = c[2](a), y = c[2](b);
       if (x == null && y == null) return a._n - b._n; if (x == null) return 1; if (y == null) return -1;
       return (typeof x === 'string' ? x.localeCompare(y) : x - y) * S.dir || a._n - b._n; }); }
-    const tiers = S.list === 'dyn' && !S.sort && !q;
+    const tiers = (S.list === 'dyn' || S.list === 'wk') && !S.sort && !q;
+    const tierOf = p => S.list === 'wk' ? (p.w ? p.w[wkPos() ? 3 : 2] : null) : p.d ? p.d[2] : null;
     const th = (k, l, cls) => `<th class="${cls || ''}${k ? ' rk-s' : ''}"${k ? ` data-rk-sort="${k}" aria-sort="${S.sort === k ? (S.dir > 0 ? 'ascending' : 'descending') : 'none'}"` : ''}>${l}${S.sort === k ? (S.dir > 0 ? ' ▲' : ' ▼') : ''}</th>`;
     const vis = L.slice(0, S.shown);
     let lastT = null;
     const row = p => {
       const t = tm(p.f), inj = D.inj[p.id], ic = inj && MINJ[inj.status];
-      const tier = tiers && p.d && p.d[2] != null && p.d[2] !== lastT ? (lastT = p.d[2], `<tr class="rk-tier"><td colspan="14">Tier ${p.d[2]}</td></tr>`) : '';
+      const tier = tiers && tierOf(p) != null && tierOf(p) !== lastT ? (lastT = tierOf(p), `<tr class="rk-tier"><td colspan="14">Tier ${lastT}</td></tr>`) : '';
       const img = p.pos === 'DEF' ? `style="background-image:url(https://a.espncdn.com/i/teamlogos/nfl/500/${String(FBPU.nflAbbr(p.nfl)).toLowerCase()}.png)" class="rk-def"` : p.e ? `class="tcr${FBPU.ovc(p.id)}" style="background-image:url(${FBPU.headshot(p.e)}),var(--ovg,var(--ov0));${FBPU.tc(p.f)}"` : '';
       const name = esc(p.n), on = OP.has(p.id);
       const tvW = p.tv ? Math.round(p.tv / 100) : 0;
@@ -89,10 +94,10 @@ window.FBPRankings = (function () {
         <td class="c">${p.h != null ? `<span class="hc-v ${heatK(p.h)}">${p.h > 0 ? '+' : ''}${p.h}</span>` : '—'}</td>
         <td class="rk-tv">${p.tv != null ? `<b>${p.tv.toLocaleString()}</b><span class="rk-bar"><i style="width:${tvW}%"></i></span>` : '<span class="rk-mu" title="Free agents have no FBP contract yet">—</span>'}</td></tr>
         ${on ? `<tr class="rk-det"><td colspan="14">${window.FBPRosters ? FBPRosters.boxFor(X, p.id) : ''}</td></tr>` : ''}`; };
-    const upd = S.list === 'ros' ? D.rosUpdated : S.list === 'rook' && D.rookUpdated ? D.rookUpdated : D.dynUpdated;
+    const upd = S.list === 'wk' ? D.wkUpdated : S.list === 'ros' ? D.rosUpdated : S.list === 'rook' && D.rookUpdated ? D.rookUpdated : D.dynUpdated;
     const teams = Object.keys(X.teams || {}).sort((a, b) => (X.nameOf ? X.nameOf(a) : a).localeCompare(X.nameOf ? X.nameOf(b) : b));
     return `<section class="rk-page">
-      <div class="seg rk-lists" role="group" aria-label="Rankings">${LISTS.map(([k, l]) => `<button type="button" data-rk-list="${k}" aria-pressed="${S.list === k}">${l}</button>`).join('')}</div>
+      <div class="seg rk-lists" role="group" aria-label="Rankings">${LISTS.map(([k, l]) => `<button type="button" data-rk-list="${k}" aria-pressed="${S.list === k}">${k === 'wk' && D.week ? `<span class="lg-o">Week ${D.week}</span><span class="sm-o">Wk ${D.week}</span>` : l}</button>`).join('')}</div>
       <div class="rk-ctl">
         <div class="seg rk-pos" role="group" aria-label="Position">${POSL.map(([k, l]) => `<button type="button" data-rk-pos="${k}" aria-pressed="${k ? S.pos.includes(k) : !S.pos.length}">${l}</button>`).join('')}</div>
         <div class="seg rk-who" aria-label="Which players">${[['fa', 'Free agents'], ['ro', 'Rostered'], ['team', hl ? (tm(hl).abbr || 'Team') : 'Team']].map(([k, l]) =>
@@ -100,7 +105,7 @@ window.FBPRankings = (function () {
         <select class="rk-team" aria-label="Team for the team button">${teams.map(f => `<option value="${f}"${f === hl ? ' selected' : ''}>${esc(X.nameOf ? X.nameOf(f) : f)}</option>`).join('')}</select>
         <input class="pr-q rk-q" type="search" placeholder="Find a player" aria-label="Find a player" value="${esc(S.q)}" autocomplete="off">
       </div>
-      <p class="rk-sub">${S.list === 'tv' ? 'Every rostered player by FBP Trade Value: what he’s worth to an FBP owner, contract included.' : S.list === 'rook' ? (D.rookUpdated ? `FantasyPros’ ${D.season + 1} rookie rankings.` : `This year’s rookies in FantasyPros’ dynasty rankings (the ${D.season + 1} class shows here once FantasyPros posts it).`) : S.list === 'ros' ? 'FantasyPros’ rest-of-season consensus, PPR.' : 'FantasyPros’ dynasty consensus, PPR, split into their tiers.'} ${L.length} players${upd ? ` · rankings as of ${esc(upd)}` : ''}. Tap a column to sort.</p>
+      <p class="rk-sub">${S.list === 'tv' ? 'Every rostered player by FBP Trade Value: what he’s worth to an FBP owner, contract included.' : S.list === 'rook' ? (D.rookUpdated ? `FantasyPros’ ${D.season + 1} rookie rankings.` : `This year’s rookies in FantasyPros’ dynasty rankings (the ${D.season + 1} class shows here once FantasyPros posts it).`) : S.list === 'ros' ? 'FantasyPros’ rest-of-season consensus, PPR.' : S.list === 'wk' ? (D.week ? `FantasyPros’ consensus for week ${D.week} only, PPR. All is the flex order (RB, WR, TE); pick QB or DEF for theirs.` : 'This week’s rankings show up after the next morning refresh.') : 'FantasyPros’ dynasty consensus, PPR, split into their tiers.'} ${L.length} players${upd ? ` · rankings as of ${esc(upd)}` : ''}. Tap a column to sort.</p>
       <div class="tbl-wrap rk-wrap"><table class="rk-t"><thead><tr>${th('rk', '#', 'rk-n')}${th('n', 'Player', 'l rk-pl')}${th('f', 'FBP', 'rk-f')}${COLS.slice(3).map(c => th(c[0], c[1], ['ep', 'eo', 'rp'].includes(c[0]) ? 'rk-e' : c[0] === 'o' || c[0] === 'h' ? 'c' : '')).join('')}</tr></thead>
         <tbody>${vis.map(row).join('') || '<tr><td colspan="14" class="rk-none">Nobody matches.</td></tr>'}</tbody></table></div>
       ${L.length > S.shown ? `<button type="button" class="ro-howb rk-more" data-rk-more>Show ${Math.min(100, L.length - S.shown)} more</button>` : ''}
