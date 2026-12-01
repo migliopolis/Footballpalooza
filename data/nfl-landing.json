@@ -8,7 +8,7 @@
    "team": "TEN",
    "pick": 1,
    "basis": "consensus",
-   "mocks": 25,
+   "mocks": 22,
    "mostMocked": "LAC"
   },
   "Jadan Baugh": {
@@ -22,14 +22,14 @@
    "team": "LV",
    "pick": 13,
    "basis": "consensus",
-   "mocks": 25,
+   "mocks": 23,
    "mostMocked": "WSH"
   },
   "Drew Mestemaker": {
    "team": "MIA",
    "pick": 3,
    "basis": "consensus",
-   "mocks": 25,
+   "mocks": 22,
    "mostMocked": "MIA"
   },
   "Ahmad Hardy": {
@@ -40,10 +40,10 @@
    "mostMocked": "HOU"
   },
   "Darian Mensah": {
-   "team": "CLE",
-   "pick": 16,
-   "basis": "consensus",
-   "mocks": 22,
+   "team": "WSH",
+   "pick": 15,
+   "basis": "recent",
+   "mocks": 21,
    "mostMocked": "CLE"
   },
   "Kewan Lacy": {
@@ -54,10 +54,10 @@
    "mostMocked": "HOU"
   },
   "CJ Carr": {
-   "team": "NYJ",
-   "pick": 4,
-   "basis": "recent",
-   "mocks": 25,
+   "team": "PIT",
+   "pick": 21,
+   "basis": "consensus",
+   "mocks": 23,
    "mostMocked": "NYJ"
   },
   "KJ Duff": {
@@ -89,9 +89,9 @@
    "mostMocked": "PHI"
   },
   "Dante Moore": {
-   "team": "NE",
-   "pick": 20,
-   "basis": "recent",
+   "team": "CLE",
+   "pick": 16,
+   "basis": "consensus",
    "mocks": 12,
    "mostMocked": "NYJ"
   },
@@ -173,9 +173,9 @@
    "mostMocked": "LAR"
   },
   "Reed Harris": {
-   "team": "PIT",
-   "pick": 21,
-   "basis": "consensus",
+   "team": "PHI",
+   "pick": 29,
+   "basis": "recent",
    "mocks": 12,
    "mostMocked": "KC"
   },
