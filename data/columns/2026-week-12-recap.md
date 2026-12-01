@@ -1,5 +1,5 @@
 ---
-title: FROBOT's $6 rental pays off on Monday night
+title: Javonte Williams carves up Thanksgiving, and FROBOT win six straight
 kicker: Week 12 recap
 author: sal
 season: 2026
@@ -8,15 +8,17 @@ date: 2026-12-01
 image: assets/columns/2026-week-12-recap-williams.jpg
 caption: Javonte Williams, three touchdowns and 33.3 points for MR. FROBOT on Thanksgiving
 credit: 
-teaser: MR. FROBOT were down 15 going into Monday night. Bucky Irving, in his first game for them, ran for 144 yards and two touchdowns. That's six straight and the 1 seed. Hauk Tua beat Bullish again, and with two weeks left, every game is a division game.
+teaser: Javonte Williams scored three touchdowns on Thanksgiving, Bucky Irving finished the job Monday night, and MR. FROBOT beat the champs for six straight and the 1 seed. Hauk Tua beat Bullish again, and with two weeks left, every game is a division game.
 ---
 The defending champions against the hottest team in the league, in the one week nobody had a bye. MR. FROBOT came in on a five-game winning streak. Mailing It In came in with a 7-6 lead in the series and the memory of beating FROBOT in this same week last year. FROBOT had made a trade on Thanksgiving morning to get ready for it. It came down to Monday night.
 
-## The rental pays rent
+## Javonte's Thanksgiving
 
 ### MR. FROBOT 138.2, Mailing It In 118.5
 
-FROBOT's Cowboys played on Thanksgiving, and they put on a show in a game Dallas lost. Javonte Williams ran 29 times for 101 yards and two touchdowns and caught a third, 33.3 points. CeeDee Lamb caught 7 passes for 134 yards, 20.4 more. The Eagles won 39-38, and FROBOT didn't care.
+FROBOT got their dessert first. While everybody else was carving the turkey, Javonte Williams was carving up the Eagles. He ran 29 times for 101 yards and two touchdowns and caught a third, 33.3 points, the most by any FROBOT player this week. CeeDee Lamb caught 7 passes for 134 yards for 20.4 more. Dallas lost 39-38, and FROBOT didn't care. By Thursday night they had 53.7 points from two Cowboys and a lead they'd need.
+
+Williams has 224.7 starter points this season, and this week moved him up to the All-FBP 1st Team at flex, passing Ja'Marr Chase. Twenty-nine carries on Thanksgiving is what a workhorse looks like.
 
 Justin Herbert (concussion) didn't play for Mailing It In, so Jacoby Brissett started and gave them 14.4. Jaxon Smith-Njigba (26.8) and Bijan Robinson (26.3) did what they do, and by Sunday night Mailing had 118.5. FROBOT had 103.5, with two players left on Monday night: Bucky Irving and the Buccaneers defense.
 
@@ -26,7 +28,7 @@ Six dollars of 2027 money for one win, so far. That's a good rate.
 
 That's six straight wins for FROBOT, and it's the same story it's been for a month. They started 2-4. They lead the league with 1,603.9 points. They're 8-4, they hold the Central on points over Hold Timers, and with three division leaders at 8-4, the points make them the 1 seed. Their odds at the 1 seed went from 28% to 52%, their bye odds from 52% to 67%, and they're in the playoffs in 100% of the computer's simulations. The series with Mailing is tied, 7-7.
 
-It was a good week on the awards page, too. Javonte Williams moved up to the All-FBP 1st Team at flex, passing Ja'Marr Chase. Irving took Williams's old spot on the 2nd Team. FROBOT now have both flexes. Lamb is still third in the MVP race with 272.6.
+Irving took Williams's old spot on the All-FBP 2nd Team, so FROBOT now have both flexes. Lamb is still third in the MVP race with 272.6.
 
 Mailing It In have lost two straight, and the bye is gone: their odds went from 9% to under 1%. They're still the 6 seed at 6-5-1, and that's because of a rule you should know about. The 6 seed doesn't go by record. It goes to the team with the most all-play wins, and Mailing have 85. That's why a 6-5-1 team is in and a 7-5 team isn't. Their playoff odds held at 87%. They left Deebo Samuel's 16.9 on the bench, but that wouldn't have covered a 19.7-point loss. Son of Tinactin own Mailing's first-round pick, and it moves up from 8th to 7th.
 
