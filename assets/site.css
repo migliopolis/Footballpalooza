@@ -3699,3 +3699,5 @@ html.lb-open{overflow:hidden}
 @media (max-width:560px){.os-tv{display:none}.os-tbl td,.os-tbl th{padding-left:4px;padding-right:4px}}
 .st-t td.st-ln{text-align:right;min-width:2.8rem;white-space:nowrap;font-variant-numeric:tabular-nums}
 .st-t th.st-ln{white-space:nowrap;text-align:right}
+.ex.in{color:var(--fg);background:var(--sky-soft);border-color:var(--sky,#5aa9e6)}
+.ext.in{color:var(--fg)}

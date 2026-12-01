@@ -3,7 +3,7 @@
 (() => {
   // Site version shown in the header. Add 0.0001 with every push Paul approves (see claude/github-push-setup.md),
   // and update the matching ?v= stamps on the script and stylesheet links in index.html so phones fetch fresh files.
-  const VERSION = '0.0326';
+  const VERSION = '0.0327';
   window.FBP = Object.assign(window.FBP || {}, { version: VERSION });
   // Share button in the header: the phone's own share sheet (Web Share API) for the page you're on;
   // where there's no share sheet (most desktop browsers), copy the link instead
@@ -354,13 +354,20 @@ window.FBP = Object.assign(window.FBP || {}, { champChip: id => champChip(id), c
     // mathematically closed playoff paths (scripts/eliminations.py): {division, wildCard, allPlay: week or null, all}
     const PATHS = [['division', 'Div', 'the division title'], ['wildCard', 'WC', 'a wild card'], ['allPlay', '6', 'the all-play 6 seed']];
     const elimOf = id => (by[id] && by[id].eliminated) || {};
+    // ...and what's mathematically locked in (scripts/eliminations.py clinches): {playoff, division, bye: week or null}
+    const CL = [['bye', 'Bye', 'a first-round bye'], ['division', 'Div', 'the division title'], ['playoff', 'In', 'a playoff spot']];
+    const clinOf = id => { const c = (by[id] && by[id].clinched) || {}; return CL.find(([k]) => c[k]) ? CL.find(([k]) => c[k]).concat(c[CL.find(([k]) => c[k])[0]]) : null; };
     const elimTag = id => {
+      const c = clinOf(id);
+      if (c) return `<span class="ex in" title="Clinched ${c[2]} in week ${c[3]}">✓${c[1]}</span>`;
       const e = elimOf(id);
       if (e.all) return `<span class="ex out" title="Eliminated from the playoffs in week ${e.all}">Out</span>`;
       const shut = PATHS.filter(([k]) => e[k]);
       return shut.length ? `<span class="ex" title="${shut.map(([k, , l]) => `Out of the race for ${l} (week ${e[k]})`).join('\n')}">${shut.map(([, s]) => '✕' + s).join(' ')}</span>` : '';
     };
     const elimTxt = id => {
+      const c = clinOf(id);
+      if (c) return `<span class="ext in">Clinched ${c[2]} in week ${c[3]}</span> · `;
       const e = elimOf(id);
       if (e.all) return `<span class="ext">Eliminated in week ${e.all}</span> · `;
       const shut = PATHS.filter(([k]) => e[k]);
@@ -504,7 +511,7 @@ window.FBP = Object.assign(window.FBP || {}, { champChip: id => champChip(id), c
     if (sub === 'column') return pageColumn(location.hash.split('/')[2] || '');
     return headTxt + pressBox() + `
       <section><h2 class="sec">Standings <small>division order uses the by-law tiebreaks</small></h2><div class="divs">${divTables}</div>
-      ${d.standings.some(t => t.eliminated && (t.eliminated.division || t.eliminated.wildCard || t.eliminated.allPlay)) ? `<p class="rf-foot"><span class="ex">✕Div</span> <span class="ex">✕WC</span> <span class="ex">✕6</span> that path to the playoffs is mathematically closed (division title, wild card, all-play 6 seed). <span class="ex out">Out</span> every path is closed. Tap or hover a tag for the week it happened.</p>` : ''}</section>`;
+      ${d.standings.some(t => (t.eliminated && (t.eliminated.division || t.eliminated.wildCard || t.eliminated.allPlay)) || (t.clinched && t.clinched.playoff)) ? `<p class="rf-foot"><span class="ex in">✓In</span> <span class="ex in">✓Div</span> <span class="ex in">✓Bye</span> clinched a playoff spot, the division, a first-round bye. <span class="ex">✕Div</span> <span class="ex">✕WC</span> <span class="ex">✕6</span> that path to the playoffs is mathematically closed (division title, wild card, all-play 6 seed). <span class="ex out">Out</span> every path is closed. Tap or hover a tag for the week it happened.</p>` : ''}</section>`;
   }
 
   /* ---------- From the press box: the weekly column (data/columns.json, built by scripts/build_columns.py) ---------- */
