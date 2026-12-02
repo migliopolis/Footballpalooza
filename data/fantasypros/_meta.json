@@ -1,5 +1,5 @@
 {
- "run": "2026-12-02T00:36:49+00:00",
+ "run": "2026-12-02T14:39:22+00:00",
  "results": {
   "players": {
    "ok": true,
@@ -7,9 +7,9 @@
   },
   "dynasty-ecr": {
    "ok": true,
-   "players": 460,
-   "matched": 459,
-   "updated": "2026-12-01"
+   "players": 462,
+   "matched": 461,
+   "updated": "2026-12-02"
   },
   "ros-ecr": {
    "ok": true,
@@ -26,14 +26,14 @@
    "week": 13,
    "lists": {
     "QB": 57,
-    "RB": 89,
-    "WR": 109,
-    "TE": 52,
+    "RB": 96,
+    "WR": 125,
+    "TE": 65,
     "DST": 28,
-    "FLX": 250
+    "FLX": 286
    },
-   "matched": 335,
-   "updated": "2026-12-01"
+   "matched": 371,
+   "updated": "2026-12-02"
   }
  }
 }

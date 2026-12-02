@@ -51,21 +51,21 @@
    "pos": "QB",
    "school": "Miami",
    "adp": 7.7,
-   "nflPick": 15
+   "nflPick": 16
   },
   {
    "name": "Dante Moore",
    "pos": "QB",
    "school": "Oregon",
    "adp": 9.4,
-   "nflPick": 16
+   "nflPick": 20
   },
   {
    "name": "CJ Carr",
    "pos": "QB",
    "school": "Notre Dame",
    "adp": 12.2,
-   "nflPick": 21
+   "nflPick": 4
   },
   {
    "name": "Ahmad Hardy",
@@ -79,7 +79,7 @@
    "pos": "WR",
    "school": "Rutgers",
    "adp": 12.7,
-   "nflPick": 31
+   "nflPick": 24
   },
   {
    "name": "Kewan Lacy",
@@ -107,7 +107,7 @@
    "pos": "WR",
    "school": "Alabama",
    "adp": 14.7,
-   "nflPick": 33
+   "nflPick": 12
   },
   {
    "name": "Nate Frazier",
@@ -121,14 +121,14 @@
    "pos": "QB",
    "school": "Ole Miss",
    "adp": 15.9,
-   "nflPick": 28
+   "nflPick": 23
   },
   {
    "name": "Trey'Dez Green",
    "pos": "TE",
    "school": "LSU",
    "adp": 17.2,
-   "nflPick": 20
+   "nflPick": 26
   },
   {
    "name": "Deuce Alexander",
@@ -198,7 +198,7 @@
    "pos": "WR",
    "school": "Arizona State",
    "adp": 24.1,
-   "nflPick": 29
+   "nflPick": 21
   },
   {
    "name": "Ryan Wingo",
