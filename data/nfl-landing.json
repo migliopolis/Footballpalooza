@@ -8,7 +8,7 @@
    "team": "TEN",
    "pick": 1,
    "basis": "consensus",
-   "mocks": 21,
+   "mocks": 17,
    "mostMocked": "LAC"
   },
   "Jadan Baugh": {
@@ -22,14 +22,14 @@
    "team": "LV",
    "pick": 13,
    "basis": "consensus",
-   "mocks": 22,
+   "mocks": 18,
    "mostMocked": "WSH"
   },
   "Drew Mestemaker": {
    "team": "MIA",
    "pick": 3,
    "basis": "consensus",
-   "mocks": 21,
+   "mocks": 17,
    "mostMocked": "MIA"
   },
   "Ahmad Hardy": {
@@ -40,10 +40,10 @@
    "mostMocked": "HOU"
   },
   "Darian Mensah": {
-   "team": "CLE",
-   "pick": 16,
+   "team": "DAL",
+   "pick": 17,
    "basis": "recent",
-   "mocks": 20,
+   "mocks": 17,
    "mostMocked": "CLE"
   },
   "Kewan Lacy": {
@@ -57,7 +57,7 @@
    "team": "NYJ",
    "pick": 4,
    "basis": "consensus",
-   "mocks": 22,
+   "mocks": 18,
    "mostMocked": "NYJ"
   },
   "KJ Duff": {
@@ -78,7 +78,7 @@
    "team": "WSH",
    "pick": 15,
    "basis": "consensus",
-   "mocks": 21,
+   "mocks": 18,
    "mostMocked": "KC"
   },
   "Nate Frazier": {
@@ -304,6 +304,13 @@
    "basis": "most",
    "mocks": 0,
    "mostMocked": "MIN"
+  },
+  "Wayshawn Parker": {
+   "team": "CIN",
+   "pick": null,
+   "basis": "most",
+   "mocks": 0,
+   "mostMocked": "CIN"
   },
   "Omarion Miller": {
    "team": "LV",
