@@ -27,9 +27,12 @@ window.FBPRankings = (function () {
   const nflLogo = t => t && t !== 'FA' ? `<img class="rk-nfl" src="https://a.espncdn.com/i/teamlogos/nfl/500/${FBPU.nflAbbr(t).toLowerCase()}.png" alt="${esc(t)}" loading="lazy">` : '';
   const MINJ = FBPU.INJ;
   const LISTS = [['dyn', 'Dynasty'], ['ros', '<span class="lg-o">Rest of season</span><span class="sm-o">ROS</span>'], ['wk', 'Week'], ['rook', 'Rookies']];
-  // this week's list (p.w = [flex rank, position rank, flex tier, position tier]): one position picked uses his
-  // position rank; otherwise the flex list, so QBs and defenses show when you pick QB or DEF
+  // this week's list (p.w = [flex rank, position rank, flex tier, position tier, overall rank, overall tier]): one
+  // position picked uses his position rank; otherwise the overall list with QBs (FantasyPros' OP), or the flex
+  // order if that list didn't come through. Defenses show when you pick DEF.
   const wkPos = () => S.pos.length === 1;
+  let OPK = null;
+  const wkOP = () => OPK != null ? OPK : D && D.players ? (OPK = D.players.some(p => p.w && p.w[4] != null)) : false;
   const POSL = [['', 'All'], ['QB', 'QB'], ['RB', 'RB'], ['WR', 'WR'], ['TE', 'TE'], ['DEF', 'DEF']];
   const heatK = h => h == null ? '' : h >= 6 ? 'h3' : h >= 3 ? 'h2' : h > 0 ? 'h1' : h === 0 ? 'z' : h > -3 ? 'c1' : h > -6 ? 'c2' : 'c3';
   const ovrK = o => o == null ? '' : o >= 90 ? 'holo' : o >= 80 ? 'gold' : o >= 70 ? 'silver' : 'bronze';
@@ -38,7 +41,7 @@ window.FBPRankings = (function () {
   function rankOf(p) {
     if (S.list === 'dyn') return p.d ? p.d[0] : null;
     if (S.list === 'ros') return p.r ? p.r[0] : null;
-    if (S.list === 'wk') return p.w ? (wkPos() ? p.w[1] : p.w[0]) : null;
+    if (S.list === 'wk') return p.w ? (wkPos() ? p.w[1] : wkOP() ? p.w[4] : p.w[0]) : null;
     if (S.list === 'rook') return p.rk ? p.rk[0] : p.dy === D.season && p.d ? p.d[0] : null;
     if (S.list === 'tv') return p.tv;
     return null;
@@ -70,7 +73,7 @@ window.FBPRankings = (function () {
       if (x == null && y == null) return a._n - b._n; if (x == null) return 1; if (y == null) return -1;
       return (typeof x === 'string' ? x.localeCompare(y) : x - y) * S.dir || a._n - b._n; }); }
     const tiers = (S.list === 'dyn' || S.list === 'wk') && !S.sort && !q;
-    const tierOf = p => S.list === 'wk' ? (p.w ? p.w[wkPos() ? 3 : 2] : null) : p.d ? p.d[2] : null;
+    const tierOf = p => S.list === 'wk' ? (p.w ? p.w[wkPos() ? 3 : wkOP() ? 5 : 2] : null) : p.d ? p.d[2] : null;
     const th = (k, l, cls) => `<th class="${cls || ''}${k ? ' rk-s' : ''}"${k ? ` data-rk-sort="${k}" aria-sort="${S.sort === k ? (S.dir > 0 ? 'ascending' : 'descending') : 'none'}"` : ''}>${l}${S.sort === k ? (S.dir > 0 ? ' ▲' : ' ▼') : ''}</th>`;
     const vis = L.slice(0, S.shown);
     let lastT = null;
@@ -105,7 +108,7 @@ window.FBPRankings = (function () {
         <select class="rk-team" aria-label="Team for the team button">${teams.map(f => `<option value="${f}"${f === hl ? ' selected' : ''}>${esc(X.nameOf ? X.nameOf(f) : f)}</option>`).join('')}</select>
         <input class="pr-q rk-q" type="search" placeholder="Find a player" aria-label="Find a player" value="${esc(S.q)}" autocomplete="off">
       </div>
-      <p class="rk-sub">${S.list === 'tv' ? 'Every rostered player by FBP Trade Value: what he’s worth to an FBP owner, contract included.' : S.list === 'rook' ? (D.rookUpdated ? `FantasyPros’ ${D.season + 1} rookie rankings.` : `This year’s rookies in FantasyPros’ dynasty rankings (the ${D.season + 1} class shows here once FantasyPros posts it).`) : S.list === 'ros' ? 'FantasyPros’ rest-of-season consensus, PPR.' : S.list === 'wk' ? (D.week ? `FantasyPros’ consensus for week ${D.week} only, PPR. All is the flex order (RB, WR, TE); pick QB or DEF for theirs.` : 'This week’s rankings show up after the next morning refresh.') : 'FantasyPros’ dynasty consensus, PPR, split into their tiers.'} ${L.length} players${upd ? ` · rankings as of ${esc(upd)}` : ''}. Tap a column to sort.</p>
+      <p class="rk-sub">${S.list === 'tv' ? 'Every rostered player by FBP Trade Value: what he’s worth to an FBP owner, contract included.' : S.list === 'rook' ? (D.rookUpdated ? `FantasyPros’ ${D.season + 1} rookie rankings.` : `This year’s rookies in FantasyPros’ dynasty rankings (the ${D.season + 1} class shows here once FantasyPros posts it).`) : S.list === 'ros' ? 'FantasyPros’ rest-of-season consensus, PPR.' : S.list === 'wk' ? (D.week ? `FantasyPros’ consensus for week ${D.week} only, PPR. ${wkOP() ? 'All mixes quarterbacks in with RB, WR and TE (FantasyPros’ overall list); pick DEF for defenses.' : 'All is the flex order (RB, WR, TE); pick QB or DEF for theirs.'}` : 'This week’s rankings show up after the next morning refresh.') : 'FantasyPros’ dynasty consensus, PPR, split into their tiers.'} ${L.length} players${upd ? ` · rankings as of ${esc(upd)}` : ''}. Tap a column to sort.</p>
       <div class="tbl-wrap rk-wrap"><table class="rk-t"><thead><tr>${th('rk', '#', 'rk-n')}${th('n', 'Player', 'l rk-pl')}${th('f', 'FBP', 'rk-f')}${COLS.slice(3).map(c => th(c[0], c[1], ['ep', 'eo', 'rp'].includes(c[0]) ? 'rk-e' : c[0] === 'o' || c[0] === 'h' ? 'c' : '')).join('')}</tr></thead>
         <tbody>${vis.map(row).join('') || '<tr><td colspan="14" class="rk-none">Nobody matches.</td></tr>'}</tbody></table></div>
       ${L.length > S.shown ? `<button type="button" class="ro-howb rk-more" data-rk-more>Show ${Math.min(100, L.length - S.shown)} more</button>` : ''}

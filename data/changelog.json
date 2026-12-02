@@ -2,6 +2,17 @@
   "note": "Settings > Change log. One entry for every five site versions (66-70, 71-75, ...), newest first.",
   "entries": [
     {
+      "from": "0.0326",
+      "to": "0.0330",
+      "dates": "Nov 29–Dec 2, 2026",
+      "items": [
+        "Stats: Show › Stat line adds up each player's NFL box score for the weeks you pick, with the usual columns for the position (yards, catches, targets, carries, touchdowns and more). Tap a column to sort.",
+        "Standings: clinch tags. ✓In, ✓Div and ✓Bye mark a team that's locked into a playoff spot, its division or a first-round bye, checked against every possible result of the games left.",
+        "Awards: Best Value and Worst Contract show the salary for every player listed, not just the winner.",
+        "Rankings: a Week tab with FantasyPros' consensus for the coming week. Pick a position for its weekly ranks and tiers; All mixes quarterbacks in with RB, WR and TE."
+      ]
+    },
+    {
       "from": "0.0321",
       "to": "0.0325",
       "dates": "Nov 25–28, 2026",

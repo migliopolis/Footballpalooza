@@ -10,8 +10,9 @@ not saved. What is saved is each list as ranks keyed by MFL player id, which is 
   dynasty-ecr.json  dynasty overall (PPR): {mfl_id: [overall rank, position rank, tier]}   Player Value, Rankings
   ros-ecr.json      rest of season overall (PPR): same shape                          Rosters ECR column, Trend
   rookies-ecr.json  next year's rookie class: same shape                              (rookie pricing, Big Board)
-  week-ecr.json     this week's rankings (PPR), one list per position plus the flex (RB/WR/TE):
-                    {mfl_id: [flex rank, position rank, flex tier, position tier]}, with the week   Rankings > Week
+  week-ecr.json     this week's rankings (PPR), one list per position, the flex (RB/WR/TE) and the overall
+                    with QBs (FantasyPros' OP list): {mfl_id: [flex rank, position rank, flex tier, position tier,
+                    overall rank, overall tier]}, with the week                                       Rankings > Week
 FantasyPros ids are matched to MFL ids with their own player list (external_ids=mfl). A list that fails or comes
 back short keeps the previous file, noted in _meta.json; the script never fails the workflow. Standard library only.
 """
@@ -35,7 +36,7 @@ LISTS = {
 }
 
 
-WEEK_POS = ['QB', 'RB', 'WR', 'TE', 'DST', 'FLX']
+WEEK_POS = ['QB', 'RB', 'WR', 'TE', 'DST', 'FLX', 'OP']
 
 
 def upcoming_week():
@@ -67,8 +68,9 @@ def weekly(ids, meta):
         for p in rows:
             m = ids.get(str(p.get('player_id')))
             if not m or not p.get('rank_ecr'): continue
-            r = out.setdefault(m, [None, None, None, None])
+            r = out.setdefault(m, [None, None, None, None, None, None])
             if pos == 'FLX': r[0], r[2] = int(p['rank_ecr']), p.get('tier')
+            elif pos == 'OP': r[4], r[5] = int(p['rank_ecr']), p.get('tier')
             else: r[1], r[3] = int(p['rank_ecr']), p.get('tier')
     pos_ok = [p for p in WEEK_POS if isinstance(n_rows.get(p), int) and n_rows[p] >= 10]
     if len(pos_ok) < 4:   # most lists failed or came back short: keep yesterday's file
@@ -77,7 +79,7 @@ def weekly(ids, meta):
         return
     mm, dd = (str(upd).split('/') + [''])[:2]
     when = f'{SEASON if int(mm or 1) >= 3 else SEASON + 1}-{int(mm):02d}-{int(dd):02d}' if mm and dd and mm.isdigit() and dd.isdigit() else meta['run'][:10]
-    json.dump({'note': 'FantasyPros weekly consensus rankings (PPR), matched to MFL ids: [flex rank, position rank, flex tier, position tier]. From the FantasyPros API (data © FantasyPros).',
+    json.dump({'note': 'FantasyPros weekly consensus rankings (PPR), matched to MFL ids: [flex rank, position rank, flex tier, position tier, overall rank, overall tier]. From the FantasyPros API (data © FantasyPros).',
                'week': wk, 'updated': when, 'players': out}, open(os.path.join(OUT, 'week-ecr.json'), 'w'), separators=(',', ':'), ensure_ascii=False)
     meta['results']['week-ecr'] = {'ok': True, 'week': wk, 'lists': n_rows, 'matched': len(out), 'updated': when}
     print(f'  ok   week-ecr: week {wk}, {len(out)} matched to MFL ({n_rows})')
