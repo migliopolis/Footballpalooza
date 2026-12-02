@@ -184,9 +184,20 @@ def main():
         close = .5 + .5 * (1 - abs(2 * p - 1))
         out.append(dict(away=a, home=b, teams={a: A, b: B}, series=series(a, b), swing=round(swing, 1),
                         gotwScore=round(stakes * quality * close, 1)))
-    if out:
+    # commissioner's pick (data/gotw-override.json: {"season", "week", "away", "home", "note"}) beats the formula for that week
+    try:
+        ov = J('gotw-override.json')
+    except (OSError, ValueError):
+        ov = None
+    pick = None
+    if ov and str(ov.get('season')) in str(now['season']) and ov.get('week') == week:
+        pick = next((g for g in out if {g['away'], g['home']} == {ov.get('away'), ov.get('home')}), None)
+    if pick:
+        pick['gotw'] = True
+        if ov.get('note'): pick['gotwNote'] = ov['note']
+    elif out:
         max(out, key=lambda g: g['gotwScore'])['gotw'] = True
-    out.sort(key=lambda g: -g['gotwScore'])
+    out.sort(key=lambda g: (not g.get('gotw'), -g['gotwScore']))
 
     json.dump(dict(season=now['season'], week=week, through=now['weeksPlayed'], since=min(g['y'] for g in games),
                    generated=datetime.now(timezone.utc).isoformat(timespec='seconds'), games=out),
