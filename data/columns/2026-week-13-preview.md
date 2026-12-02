@@ -6,6 +6,7 @@ season: 2026
 week: 13
 date: 2026-12-02
 image: assets/columns/2026-week-13-preview-allen.jpg
+focus: 50% 10%
 caption: Josh Allen, the highest-paid quarterback in FBP
 credit: 
 teaser: The league's most expensive quarterback has scored 16.0 a game since Week 5. Now Thots & Players need him against Mailing It In, the 6 seed at the 5 seed, Plus a run on quarterbacks at waivers, Gibbs's Bullish debut and one last day to trade.
