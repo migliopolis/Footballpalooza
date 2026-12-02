@@ -5,11 +5,11 @@ author: sal
 season: 2026
 week: 13
 date: 2026-12-02
-image: assets/columns/2026-week-13-preview-allen.jpg
-focus: 50% 10%
+image: assets/columns/2026-week-13-preview-allen-point.jpg
+focus: 60% 25%
 caption: Josh Allen, the highest-paid quarterback in FBP
 credit: 
-teaser: The league's most expensive quarterback has scored 16.0 a game since Week 5. Now Thots & Players need him against Mailing It In, the 6 seed at the 5 seed, Plus a run on quarterbacks at waivers, Gibbs's Bullish debut and one last day to trade.
+teaser: The league's most expensive quarterback has scored 16.0 a game since Week 5. Now Thots & Players need him against Mailing It In, the 6 seed at the 5 seed. Plus a run on quarterbacks at waivers, Gibbs's Bullish debut and one last day to trade.
 ---
 Four NFL teams are off this week: Baltimore, Indianapolis, the Jets and the Raiders. The trade deadline is tomorrow, Thursday, December 3, at 12 pm ET, so today is the last full day to make a deal. And the game of the week is the 6 seed at the 5 seed.
 
