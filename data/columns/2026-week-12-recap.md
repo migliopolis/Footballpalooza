@@ -40,6 +40,8 @@ I said last week Bullish had been underdogs before. They lost anyway. Jahmyr Gib
 
 Gibbs is now at 329.4 starter points, 39.4 ahead of Smith-Njigba in the MVP race. He's on pace for 389.2. Christian McCaffrey's running back record is 354.1, so Gibbs needs 24.8 points in the last two weeks to break it. He's averaged 29.9 a game. As for the Triple Crown, MVP and the All-FBP 1st Team are still in hand. The title is still the problem. Hauk Tua won and are 7-5, the same record as the 5 seed, and they're still out. Thots & Players have more points, and Mailing have the all-play wins. Hauk Tua's playoff odds went down, from 44% to 37%, in a week they won.
 
+*Update, Dec 1: Hauk Tua traded Gibbs to Bullish on da Bears on Tuesday afternoon. Devin has the [details and grades](#now/column/2026-week-13-trade-gibbs).*
+
 Bullish got 42.0 from Rhamondre Stevenson and 25.3 from Caleb Williams, who threw for 345 yards. Brian D. picked the right quarterback. The rest of the lineup didn't help. Chase scored 2.5, which cost him his All-FBP 1st Team spot, and Saquon Barkley scored 0.7. Bullish have lost two straight and scored 87.5 and 102.6.
 
 Here's the good news for Bullish: they've clinched the East. Here's the bad: they've fallen from the 1 seed to the 3, they have the fewest points of the three division leaders at 8-4, and their bye odds went from 62% to 39%. Their chances at the 1 seed went from 37% to 10%. Their first-round pick belongs to JCC, and it moves up from 12th to 10th.

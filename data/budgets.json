@@ -52,6 +52,16 @@
     "MR. FROBOT gave up $6 of 2027 auction cash",
     "Sour Grapes gave up Bucky Irving (TB RB)"
    ]
+  },
+  {
+   "cash": {
+    "0002": -5,
+    "0003": 5
+   },
+   "terms": [
+    "Bullish on da Bears gave up Brock Purdy (SF QB), Mike Evans (SF WR), 2028 Round 1 pick, $5 of 2027 auction cash",
+    "Hauk Tua gave up Jahmyr Gibbs (DET RB), San Francisco 49ers (SF Def)"
+   ]
   }
  ],
  "adjustments": []
