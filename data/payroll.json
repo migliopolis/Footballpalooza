@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-01T17:49:39+00:00",
+ "generated": "2026-12-02T00:37:17+00:00",
  "first": 2019,
  "current": 2026,
  "totals": {
-  "paid": 18004,
-  "contracts": 1687,
+  "paid": 18010,
+  "contracts": 1688,
   "players": 603,
-  "excludedWaivers": 223,
-  "excludedDollars": 1445,
+  "excludedWaivers": 222,
+  "excludedDollars": 1439,
   "biggest": {
    "id": "13604",
    "name": "Saquon Barkley",
@@ -444,7 +444,8 @@
    "first": 2023,
    "last": 2026,
    "teams": [
-    "0003"
+    "0003",
+    "0002"
    ],
    "peak": 55,
    "peakYear": 2026,
@@ -539,7 +540,8 @@
     "0006",
     "0008",
     "0004",
-    "0002"
+    "0002",
+    "0003"
    ],
    "peak": 49,
    "peakYear": 2019,
@@ -1259,14 +1261,14 @@
   },
   {
    "year": 2026,
-   "total": 2309,
-   "contracts": 218,
+   "total": 2315,
+   "contracts": 219,
    "share": {
-    "RB": 45.8,
-    "WR": 39.5,
-    "TE": 6.1,
+    "RB": 45.7,
+    "WR": 39.4,
+    "TE": 6.0,
     "QB": 7.5,
-    "DEF": 1.1
+    "DEF": 1.4
    },
    "top": [
     {
@@ -1324,7 +1326,7 @@
      "name": "Jahmyr Gibbs",
      "pos": "RB",
      "espn": "4429795",
-     "fr": "0003",
+     "fr": "0002",
      "sal": 55,
      "how": "Rookie deal",
      "pts": 329.4

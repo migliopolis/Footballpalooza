@@ -1,6 +1,15 @@
 {
- "fetched": "2026-12-01T17:46:39+00:00",
+ "fetched": "2026-12-02T00:34:18+00:00",
  "transactions": [
+  {
+   "expires": "1796428800",
+   "franchise": "0002",
+   "franchise1_gave_up": "15698,11671,FP_0002_2028_1,",
+   "franchise2": "0003",
+   "franchise2_gave_up": "16162,0530,",
+   "timestamp": "1796171037",
+   "type": "TRADE"
+  },
   {
    "franchise": "0003",
    "timestamp": "1795971600",
