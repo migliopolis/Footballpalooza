@@ -1222,13 +1222,13 @@
         "id": "0009",
         "isHome": "0",
         "result": "T",
-        "spread": "23.4"
+        "spread": "22.3"
        },
        {
         "id": "0001",
         "isHome": "1",
         "result": "T",
-        "spread": "-23.4"
+        "spread": "-22.3"
        }
       ]
      },
@@ -1238,13 +1238,13 @@
         "id": "0012",
         "isHome": "0",
         "result": "T",
-        "spread": "37.6"
+        "spread": "35.9"
        },
        {
         "id": "0004",
         "isHome": "1",
         "result": "T",
-        "spread": "-37.6"
+        "spread": "-35.9"
        }
       ]
      },
@@ -1254,13 +1254,13 @@
         "id": "0005",
         "isHome": "0",
         "result": "T",
-        "spread": "33.4"
+        "spread": "39.6"
        },
        {
         "id": "0010",
         "isHome": "1",
         "result": "T",
-        "spread": "-33.4"
+        "spread": "-39.6"
        }
       ]
      },
@@ -1270,13 +1270,13 @@
         "id": "0007",
         "isHome": "0",
         "result": "T",
-        "spread": "-39.8"
+        "spread": "-30.8"
        },
        {
         "id": "0003",
         "isHome": "1",
         "result": "T",
-        "spread": "39.8"
+        "spread": "30.8"
        }
       ]
      },
@@ -1286,13 +1286,13 @@
         "id": "0002",
         "isHome": "0",
         "result": "T",
-        "spread": "-32.9"
+        "spread": "-33"
        },
        {
         "id": "0008",
         "isHome": "1",
         "result": "T",
-        "spread": "32.9"
+        "spread": "33"
        }
       ]
      },
@@ -1302,13 +1302,13 @@
         "id": "0006",
         "isHome": "0",
         "result": "T",
-        "spread": "-12.2"
+        "spread": "-25.4"
        },
        {
         "id": "0011",
         "isHome": "1",
         "result": "T",
-        "spread": "12.2"
+        "spread": "25.4"
        }
       ]
      }
@@ -1339,13 +1339,13 @@
         "id": "0006",
         "isHome": "0",
         "result": "T",
-        "spread": "-3.4"
+        "spread": "2"
        },
        {
         "id": "0008",
         "isHome": "1",
         "result": "T",
-        "spread": "3.4"
+        "spread": "-2"
        }
       ]
      },

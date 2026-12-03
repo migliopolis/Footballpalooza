@@ -5,8 +5,8 @@
   "spellingFixed": 51,
   "name": 12,
   "unmatched": 3,
-  "rosteredLinked": 259,
-  "rosteredTotal": 259
+  "rosteredLinked": 258,
+  "rosteredTotal": 258
  },
  "mismatch": [],
  "byName": [
@@ -133,6 +133,15 @@
  ],
  "unmatched": [],
  "staleId": [
+  {
+   "mfl": "14800",
+   "mflName": "J.K. Dobbins",
+   "pos": "RB",
+   "team": "DEN",
+   "fbp": "0006",
+   "espn": "4241985",
+   "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
+  },
   {
    "mfl": "12801",
    "mflName": "Tyreek Hill",
@@ -359,15 +368,6 @@
    "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
   },
   {
-   "mfl": "14805",
-   "mflName": "AJ Dillon",
-   "pos": "RB",
-   "team": "CAR",
-   "fbp": null,
-   "espn": "4239934",
-   "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
-  },
-  {
    "mfl": "14223",
    "mflName": "Alexander Mattison",
    "pos": "RB",
@@ -485,15 +485,6 @@
    "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
   },
   {
-   "mfl": "14727",
-   "mflName": "Craig Reynolds",
-   "pos": "RB",
-   "team": "WAS",
-   "fbp": null,
-   "espn": "4421446",
-   "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
-  },
-  {
    "mfl": "14331",
    "mflName": "D'Ernest Johnson",
    "pos": "RB",
@@ -536,15 +527,6 @@
    "team": "FA",
    "fbp": null,
    "espn": "4367510",
-   "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
-  },
-  {
-   "mfl": "13148",
-   "mflName": "Dare Ogunbowale",
-   "pos": "RB",
-   "team": "HOU",
-   "fbp": null,
-   "espn": "2983509",
    "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
   },
   {
@@ -725,15 +707,6 @@
    "team": "MIA",
    "fbp": null,
    "espn": "3122976",
-   "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
-  },
-  {
-   "mfl": "15262",
-   "mflName": "Jermar Jefferson",
-   "pos": "RB",
-   "team": "ARI",
-   "fbp": null,
-   "espn": "4374033",
    "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
   },
   {
@@ -1466,15 +1439,6 @@
    "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
   },
   {
-   "mfl": "16821",
-   "mflName": "Dayton Wade",
-   "pos": "WR",
-   "team": "FA",
-   "fbp": null,
-   "espn": "4428763",
-   "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
-  },
-  {
    "mfl": "11232",
    "mflName": "DeAndre Hopkins",
    "pos": "WR",
@@ -1715,15 +1679,6 @@
    "team": "FA",
    "fbp": null,
    "espn": "4887918",
-   "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
-  },
-  {
-   "mfl": "16210",
-   "mflName": "Justin Shorter",
-   "pos": "WR",
-   "team": "FA",
-   "fbp": null,
-   "espn": "4361426",
    "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
   },
   {

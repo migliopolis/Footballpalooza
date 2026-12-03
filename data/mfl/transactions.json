@@ -1,6 +1,45 @@
 {
- "fetched": "2026-12-02T17:56:05+00:00",
+ "fetched": "2026-12-03T17:01:45+00:00",
  "transactions": [
+  {
+   "franchise": "0007",
+   "timestamp": "1796317200",
+   "transaction": "15797,|1.00|15752,",
+   "type": "BBID_WAIVER"
+  },
+  {
+   "franchise": "0007",
+   "timestamp": "1796317170",
+   "transaction": "|13132,",
+   "type": "FREE_AGENT"
+  },
+  {
+   "expires": "1796572800",
+   "franchise": "0007",
+   "franchise1_gave_up": "FP_0007_2027_2,",
+   "franchise2": "0006",
+   "franchise2_gave_up": "15282,",
+   "timestamp": "1796317089",
+   "type": "TRADE"
+  },
+  {
+   "expires": "1796572800",
+   "franchise": "0009",
+   "franchise1_gave_up": "11150,FP_0009_2027_2,",
+   "franchise2": "0003",
+   "franchise2_gave_up": "14836,",
+   "timestamp": "1796316588",
+   "type": "TRADE"
+  },
+  {
+   "expires": "1796403600",
+   "franchise": "0007",
+   "franchise1_gave_up": "17047,",
+   "franchise2": "0011",
+   "franchise2_gave_up": "12186,",
+   "timestamp": "1796314981",
+   "type": "TRADE"
+  },
   {
    "franchise": "0010",
    "timestamp": "1796230800",

@@ -1,7 +1,7 @@
 {
  "season": 2027,
  "mode": "projected",
- "asOf": "2026-12-02",
+ "asOf": "2026-12-03",
  "note": "NFL picks are projections from NFL Mock Draft Database consensus mock (1 week) and recent mocks; NFL Mock Draft Database consensus big board. Rookie-draft order (adp) is averaged from NFL Mock Draft Database superflex rookie rankings; DLF superflex rookie mock (round 1 only); RotoBaller superflex mock. Newer sources count more.",
  "players": [
   {
@@ -16,7 +16,7 @@
    "pos": "RB",
    "school": "Florida",
    "adp": 3.9,
-   "nflPick": 23
+   "nflPick": 25
   },
   {
    "name": "Drew Mestemaker",
@@ -30,7 +30,7 @@
    "pos": "QB",
    "school": "Texas",
    "adp": 4.7,
-   "nflPick": 5
+   "nflPick": 6
   },
   {
    "name": "Cam Coleman",
@@ -44,21 +44,21 @@
    "pos": "WR",
    "school": "Indiana",
    "adp": 5.3,
-   "nflPick": 13
+   "nflPick": 6
   },
   {
    "name": "Darian Mensah",
    "pos": "QB",
    "school": "Miami",
    "adp": 7.7,
-   "nflPick": 17
+   "nflPick": 28
   },
   {
    "name": "Dante Moore",
    "pos": "QB",
    "school": "Oregon",
    "adp": 9.4,
-   "nflPick": 20
+   "nflPick": 21
   },
   {
    "name": "CJ Carr",
@@ -79,7 +79,7 @@
    "pos": "WR",
    "school": "Rutgers",
    "adp": 12.7,
-   "nflPick": 24
+   "nflPick": 34
   },
   {
    "name": "Kewan Lacy",
@@ -107,7 +107,7 @@
    "pos": "WR",
    "school": "Alabama",
    "adp": 14.7,
-   "nflPick": 12
+   "nflPick": 33
   },
   {
    "name": "Nate Frazier",
@@ -121,7 +121,7 @@
    "pos": "QB",
    "school": "Ole Miss",
    "adp": 15.9,
-   "nflPick": 23
+   "nflPick": 29
   },
   {
    "name": "Trey'Dez Green",
@@ -198,7 +198,7 @@
    "pos": "WR",
    "school": "Arizona State",
    "adp": 24.1,
-   "nflPick": 21
+   "nflPick": 20
   },
   {
    "name": "Ryan Wingo",

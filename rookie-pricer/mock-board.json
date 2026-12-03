@@ -1,13 +1,13 @@
 {
  "season": 2027,
  "mode": "projected",
- "asOf": "2026-12-02",
+ "asOf": "2026-12-03",
  "board": {
   "name": "Mike Kashuba's 2027 Rookie Draft Superflex Big Board 4.0 (Footballguys)",
   "url": "https://www.footballguys.com/article/2027-dynasty-rookie-rankings-big-board-v4",
   "date": "2026-10-21"
  },
- "note": "Rookie order: Mike Kashuba's 2027 Rookie Draft Superflex Big Board 4.0 (Footballguys). Projected NFL picks: the Rookie Pricer's sources (as of 2026-12-02); players no NFL source mentions price as undrafted.",
+ "note": "Rookie order: Mike Kashuba's 2027 Rookie Draft Superflex Big Board 4.0 (Footballguys). Projected NFL picks: the Rookie Pricer's sources (as of 2026-12-03); players no NFL source mentions price as undrafted.",
  "players": [
   {
    "rank": 1,
@@ -21,14 +21,14 @@
    "name": "Jadan Baugh",
    "pos": "RB",
    "school": "Florida",
-   "nflPick": 23
+   "nflPick": 25
   },
   {
    "rank": 3,
    "name": "Charlie Becker",
    "pos": "WR",
    "school": "Indiana",
-   "nflPick": 13
+   "nflPick": 6
   },
   {
    "rank": 4,
@@ -49,7 +49,7 @@
    "name": "Darian Mensah",
    "pos": "QB",
    "school": "Miami",
-   "nflPick": 17
+   "nflPick": 28
   },
   {
    "rank": 7,
@@ -70,7 +70,7 @@
    "name": "KJ Duff",
    "pos": "WR",
    "school": "Rutgers",
-   "nflPick": 24
+   "nflPick": 34
   },
   {
    "rank": 10,
@@ -98,14 +98,14 @@
    "name": "Dante Moore",
    "pos": "QB",
    "school": "Oregon",
-   "nflPick": 20
+   "nflPick": 21
   },
   {
    "rank": 14,
    "name": "Arch Manning",
    "pos": "QB",
    "school": "Texas",
-   "nflPick": 5
+   "nflPick": 6
   },
   {
    "rank": 15,
@@ -154,7 +154,7 @@
    "name": "Ryan Coleman-Williams",
    "pos": "WR",
    "school": "Alabama",
-   "nflPick": 12
+   "nflPick": 33
   },
   {
    "rank": 22,
@@ -168,7 +168,7 @@
    "name": "Trinidad Chambliss",
    "pos": "QB",
    "school": "Ole Miss",
-   "nflPick": 23
+   "nflPick": 29
   },
   {
    "rank": 24,
@@ -203,7 +203,7 @@
    "name": "Reed Harris",
    "pos": "WR",
    "school": "Arizona State",
-   "nflPick": 21
+   "nflPick": 20
   },
   {
    "rank": 29,
@@ -273,7 +273,7 @@
    "name": "LaNorris Sellers",
    "pos": "QB",
    "school": "South Carolina",
-   "nflPick": 20
+   "nflPick": 21
   },
   {
    "rank": 39,

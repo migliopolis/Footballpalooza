@@ -51,11 +51,6 @@
     "futureDraftPick": [
      {
       "originalPickFor": "0009",
-      "round": "2",
-      "year": "2027"
-     },
-     {
-      "originalPickFor": "0009",
       "round": "4",
       "year": "2027"
      },
@@ -181,11 +176,6 @@
      },
      {
       "originalPickFor": "0007",
-      "round": "2",
-      "year": "2027"
-     },
-     {
-      "originalPickFor": "0007",
       "round": "3",
       "year": "2027"
      },
@@ -263,6 +253,11 @@
       "originalPickFor": "0002",
       "round": "1",
       "year": "2028"
+     },
+     {
+      "originalPickFor": "0009",
+      "round": "2",
+      "year": "2027"
      }
     ],
     "id": "0003"
@@ -443,6 +438,11 @@
       "originalPickFor": "0002",
       "round": "2",
       "year": "2028"
+     },
+     {
+      "originalPickFor": "0007",
+      "round": "2",
+      "year": "2027"
      }
     ],
     "id": "0006"

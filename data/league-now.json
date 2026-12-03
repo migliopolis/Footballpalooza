@@ -1,6 +1,6 @@
 {
  "season": "FOOTBALLPALOOZA 2026",
- "generated": "2026-12-02T17:59:53+00:00",
+ "generated": "2026-12-03T17:04:54+00:00",
  "weeksPlayed": 12,
  "lastRegularSeasonWeek": 14,
  "divisions": [
@@ -688,7 +688,7 @@
    {
     "pick": 7,
     "id": "0009",
-    "owner": "0009"
+    "owner": "0003"
    },
    {
     "pick": 8,
@@ -713,7 +713,7 @@
    {
     "pick": 12,
     "id": "0007",
-    "owner": "0007"
+    "owner": "0006"
    }
   ],
   "3": [
@@ -2602,7 +2602,7 @@
    }
   }
  },
- "fetched": "2026-12-02T17:56:15+00:00",
+ "fetched": "2026-12-03T17:01:54+00:00",
  "champ": {
   "f": "0009",
   "year": 2025
