@@ -10,7 +10,7 @@ image: assets/columns/2026-week-13-trade-deadline-jefferson.jpg
 focus: 55% 30%
 caption: Justin Jefferson, now catching passes for Mailing It In
 credit: 
-teaser: Three trades in the last 37 minutes before the deadline. Mailing It In buy Justin Jefferson from Hauk Tua, the team chasing them for the 6 seed. MR. FROBOT add Stefon Diggs and DeVonta Smith. Then a look back at every trade this season, and the picks and cash that moved with them.
+teaser: Three trades in the last 37 minutes before the deadline. Hauk Tua keep selling, and Mailing It In buy Justin Jefferson. MR. FROBOT add Stefon Diggs and DeVonta Smith. Then a look back at every trade this season, and the picks and cash that moved with them.
 ---
 The deadline was noon Eastern. The first of three trades went through at 11:23, the last at 11:58. Two of them went to the team in first place.
 
@@ -19,7 +19,7 @@ The deadline was noon Eastern. The first of three trades went through at 11:23, 
 - **Mailing It In get:** WR Justin Jefferson (MIN), $46, year 1 of 3
 - **Hauk Tua get:** QB Geno Smith (NYJ), $17, year 1 of 3; Mailing's 2027 2nd (projected 2.07); $3 of 2027 auction cash
 
-Look at who's trading with whom. Hauk Tua are the team Mailing have to stay ahead of for the 6 seed, 10 all-play wins back. Two days after sending Jahmyr Gibbs to Bullish, they sent their best receiver to their closest rival. That says more about how Hauk Tua see this season than any simulation does.
+Hauk Tua waved the white flag when they sent Jahmyr Gibbs to Bullish on Tuesday. This is the follow-through: two days later, their best receiver went too.
 
 **For Mailing,** it's a real upgrade for the next two weeks. Jefferson has 140.7 points, 14.1 a game in the 10 games he's played, and he projects for 12.9 against Thots & Players. Mailing's other receivers next to Jaxon Smith-Njigba, Deebo Samuel (12.6) and Jakobi Meyers (11.4), are both questionable. He isn't just a rental, either. Jefferson is $49 next year and $55 in 2028, and the keeper model puts him at 52%, a coin flip that leans keep. His Trade Value is 6,547.
 
@@ -29,7 +29,7 @@ The price was low. Geno was Mailing's $17 quarterback, but he's on bye this week
 
 This week is another story. Hauk Tua play FROBOT, who went into the deadline as 65% favorites. Jefferson was in Hauk Tua's lineup, and FROBOT spent the morning adding receivers.
 
-**Grades.** Mailing It In: **A.** One of the 10 most valuable players in the league by Trade Value, for a bye-week quarterback, a mid-round 2nd and $3, with an option on 2027. Hauk Tua: **B-.** They were right to sell, and the money and the pick help. But they sold Jefferson to the team they're trying to catch, for a lot less than he's worth.
+**Grades.** Mailing It In: **A.** One of the 10 most valuable players in the league by Trade Value, for a bye-week quarterback, a mid-round 2nd and $3, with an option on 2027. Hauk Tua: **B-.** Once they were selling, moving Jefferson's $49 salary was the right call, and the money and the pick help. But they got a lot less than he's worth.
 
 ## MR. FROBOT get Stefon Diggs
 
