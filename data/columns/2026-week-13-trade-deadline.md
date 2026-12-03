@@ -10,7 +10,7 @@ image: assets/columns/2026-week-13-trade-deadline-jefferson.jpg
 focus: 55% 30%
 caption: Justin Jefferson, now catching passes for Mailing It In
 credit: 
-teaser: Three trades in the last 37 minutes before the deadline. Hauk Tua keep selling, and Mailing It In buy Justin Jefferson. MR. FROBOT add Stefon Diggs and DeVonta Smith. Then a look back at every trade this season, and the picks and cash that moved with them.
+teaser: Three trades in the last 37 minutes before the deadline. Mailing It In buy Justin Jefferson, and MR. FROBOT add Stefon Diggs and DeVonta Smith. Then a look back at every trade this season, and the picks and cash that moved with them.
 ---
 The deadline was noon Eastern. The first of three trades went through at 11:23, the last at 11:58. Two of them went to the team in first place.
 
