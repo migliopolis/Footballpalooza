@@ -3701,3 +3701,36 @@ html.lb-open{overflow:hidden}
 .st-t th.st-ln{white-space:nowrap;text-align:right}
 .ex.in{color:var(--fg);background:var(--sky-soft);border-color:var(--sky,#5aa9e6)}
 .ext.in{color:var(--fg)}
+
+/* ---------- NFL Depth Charts (assets/depth.js) ---------- */
+.nd-ctl{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;margin:4px 0 14px}
+.nd-ctl .seg a{text-decoration:none}
+.nd-pick{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 10px;margin-bottom:16px}
+.nd-box{padding:0 6px 6px}
+.nd-in{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;margin-top:4px}
+.nd-tm{display:flex;align-items:center;justify-content:center;height:44px;border-radius:8px;border:1px solid transparent}
+.nd-tm:hover{background:var(--sky-soft)}
+.nd-tm.on{background:var(--sky-soft);border-color:var(--fg)}
+.nd-tm .nd-lg{width:32px;height:32px}
+.nd-lg{width:32px;height:32px;object-fit:contain;flex:none}
+.nd-head{display:flex;align-items:center;gap:12px;margin:4px 0 12px}
+.nd-head .nd-lg{width:48px;height:48px}
+.nd-head h3{margin:0;font:700 1.25rem var(--display)}
+.nd-head small{color:var(--muted);font-size:.8rem}
+.nd-cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media (max-width:640px){.nd-cols{grid-template-columns:1fr}}
+.nd-col{padding:12px 12px 10px}
+.nd-col h3{margin:0 0 8px;font:700 .8rem var(--display);text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+.nd-col .pp-dc{max-width:none}
+.pp-dc li.me{background:var(--sky-soft);border-color:var(--line);font-weight:700}
+.nd-note{font-size:.86rem;margin:0 0 10px}
+.nd-tbl{width:100%;border-collapse:collapse}
+.nd-tbl th{font:600 .72rem var(--body);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);padding:6px 6px;text-align:left}
+.nd-tbl td{padding:3px 4px;border-top:1px solid var(--line);vertical-align:middle;min-width:170px}
+.nd-tbl td.nd-team{min-width:0;white-space:nowrap}
+.nd-team a{display:flex;align-items:center;gap:8px;color:inherit;text-decoration:none;font-weight:600;font-size:.86rem}
+.nd-team .nd-lg{width:26px;height:26px}
+.nd-dv th{background:var(--surface);padding-top:12px;font:700 .72rem var(--display);letter-spacing:.12em}
+.nd-one{gap:0}.nd-one li{padding:3px 4px}
+.nd-ctl .rf-sub{margin:0}
+@media (max-width:640px){.nd-one .pp-dcp,.nd-team span{display:none}.nd-tbl td{min-width:130px}.nd-tbl td.nd-team{position:sticky;left:0;background:var(--surface);z-index:1}}

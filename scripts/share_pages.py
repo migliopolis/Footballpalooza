@@ -64,6 +64,7 @@ def routes():
         'reference/records': ('Records', 'Footballpalooza record book.'),
         'reference/records/players': ('Player careers', 'FBP player career records, starts only: wins, points, touchdowns, yards and more.'),
         'reference/hof': ('Hall of Fame', 'The Footballpalooza Hall of Fame and the All-Time FBP Team.'),
+        'now/depth': ('NFL Depth Charts', "Every NFL team's depth chart at QB, RB, WR and TE, with each player's FBP team."),
         'now/rosters': ('Rosters', 'All 12 FBP rosters side by side, by division or position by position.'),
         'now/team': ('My Team', 'One FBP team up close: its roster and contracts, Face of the Franchise, State of the Team and points by week.'),
         'now/rankings': ('Rankings', 'Dynasty, rest-of-season and rookie rankings with FBP teams, salaries, Trade Value, Player Card ratings and Heat Check.'),
