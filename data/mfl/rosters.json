@@ -108,15 +108,6 @@
       "contractInfo": "",
       "contractStatus": "",
       "contractYear": "1/3",
-      "drafted": "Auction $2",
-      "id": "13674",
-      "salary": "2",
-      "status": "ROSTER"
-     },
-     {
-      "contractInfo": "",
-      "contractStatus": "",
-      "contractYear": "1/3",
       "drafted": "Trade",
       "id": "13130",
       "salary": "51",
@@ -169,6 +160,15 @@
      },
      {
       "contractInfo": "",
+      "contractStatus": "",
+      "contractYear": "",
+      "drafted": "BB $2",
+      "id": "15981",
+      "salary": "2",
+      "status": "ROSTER"
+     },
+     {
+      "contractInfo": "",
       "contractStatus": "1.12 2023",
       "contractYear": "4/5",
       "drafted": "Draft 1.12 $5 (2023)",
@@ -183,6 +183,15 @@
       "drafted": "Draft 3.07 $2 (2024)",
       "id": "16747",
       "salary": "16",
+      "status": "INJURED_RESERVE"
+     },
+     {
+      "contractInfo": "",
+      "contractStatus": "",
+      "contractYear": "1/3",
+      "drafted": "Auction $2",
+      "id": "13674",
+      "salary": "2",
       "status": "INJURED_RESERVE"
      },
      {
@@ -1420,15 +1429,6 @@
      },
      {
       "contractInfo": "",
-      "contractStatus": "",
-      "contractYear": "",
-      "drafted": "BB $4",
-      "id": "17031",
-      "salary": "4",
-      "status": "ROSTER"
-     },
-     {
-      "contractInfo": "",
       "contractStatus": "2015",
       "contractYear": "1/3",
       "drafted": "Trade",
@@ -1451,6 +1451,15 @@
       "contractYear": "",
       "drafted": "Draft 4.05 $1(2022)",
       "id": "15797",
+      "salary": "1",
+      "status": "ROSTER"
+     },
+     {
+      "contractInfo": "",
+      "contractStatus": "3.07 2023",
+      "contractYear": "",
+      "drafted": "BB $1",
+      "id": "16166",
       "salary": "1",
       "status": "ROSTER"
      },
@@ -1893,15 +1902,6 @@
       "contractInfo": "",
       "contractStatus": "",
       "contractYear": "",
-      "drafted": "Draft 4.10 $1 (2024)",
-      "id": "16586",
-      "salary": "3",
-      "status": "ROSTER"
-     },
-     {
-      "contractInfo": "",
-      "contractStatus": "",
-      "contractYear": "",
       "drafted": "BB $1",
       "id": "14059",
       "salary": "1",
@@ -1914,6 +1914,15 @@
       "drafted": "Trade",
       "id": "14836",
       "salary": "46",
+      "status": "ROSTER"
+     },
+     {
+      "contractInfo": "",
+      "contractStatus": "",
+      "contractYear": "",
+      "drafted": "BB $0",
+      "id": "16441",
+      "salary": "",
       "status": "ROSTER"
      },
      {
@@ -2200,15 +2209,6 @@
      },
      {
       "contractInfo": "",
-      "contractStatus": "3.02 2025",
-      "contractYear": "2/5",
-      "drafted": "3.02 (2025)",
-      "id": "17080",
-      "salary": "5",
-      "status": "ROSTER"
-     },
-     {
-      "contractInfo": "",
       "contractStatus": "3.06 2022",
       "contractYear": "1/3",
       "drafted": "Draft 3.06 $2 (2022)",
@@ -2340,7 +2340,7 @@
       "drafted": "BB $11",
       "id": "17062",
       "salary": "11",
-      "status": "INJURED_RESERVE"
+      "status": "ROSTER"
      },
      {
       "contractInfo": "",
@@ -2358,6 +2358,15 @@
       "drafted": "BB $1",
       "id": "13633",
       "salary": "1",
+      "status": "INJURED_RESERVE"
+     },
+     {
+      "contractInfo": "",
+      "contractStatus": "3.02 2025",
+      "contractYear": "2/5",
+      "drafted": "3.02 (2025)",
+      "id": "17080",
+      "salary": "5",
       "status": "INJURED_RESERVE"
      },
      {

@@ -1,13 +1,13 @@
 {
  "season": 2027,
  "mode": "projected",
- "asOf": "2026-12-03",
+ "asOf": "2026-12-04",
  "board": {
   "name": "Mike Kashuba's 2027 Rookie Draft Superflex Big Board 4.0 (Footballguys)",
   "url": "https://www.footballguys.com/article/2027-dynasty-rookie-rankings-big-board-v4",
   "date": "2026-10-21"
  },
- "note": "Rookie order: Mike Kashuba's 2027 Rookie Draft Superflex Big Board 4.0 (Footballguys). Projected NFL picks: the Rookie Pricer's sources (as of 2026-12-03); players no NFL source mentions price as undrafted.",
+ "note": "Rookie order: Mike Kashuba's 2027 Rookie Draft Superflex Big Board 4.0 (Footballguys). Projected NFL picks: the Rookie Pricer's sources (as of 2026-12-04); players no NFL source mentions price as undrafted.",
  "players": [
   {
    "rank": 1,
@@ -70,14 +70,14 @@
    "name": "KJ Duff",
    "pos": "WR",
    "school": "Rutgers",
-   "nflPick": 34
+   "nflPick": 29
   },
   {
    "rank": 10,
    "name": "Cam Coleman",
    "pos": "WR",
    "school": "Texas",
-   "nflPick": 32
+   "nflPick": 31
   },
   {
    "rank": 11,
@@ -98,7 +98,7 @@
    "name": "Dante Moore",
    "pos": "QB",
    "school": "Oregon",
-   "nflPick": 21
+   "nflPick": 22
   },
   {
    "rank": 14,
@@ -112,7 +112,7 @@
    "name": "Trey'Dez Green",
    "pos": "TE",
    "school": "LSU",
-   "nflPick": 26
+   "nflPick": 24
   },
   {
    "rank": 16,
@@ -168,7 +168,7 @@
    "name": "Trinidad Chambliss",
    "pos": "QB",
    "school": "Ole Miss",
-   "nflPick": 29
+   "nflPick": 24
   },
   {
    "rank": 24,
@@ -203,7 +203,7 @@
    "name": "Reed Harris",
    "pos": "WR",
    "school": "Arizona State",
-   "nflPick": 20
+   "nflPick": 28
   },
   {
    "rank": 29,
@@ -217,7 +217,7 @@
    "name": "Austin Simmons",
    "pos": "QB",
    "school": "Missouri",
-   "nflPick": 17
+   "nflPick": 14
   },
   {
    "rank": 31,

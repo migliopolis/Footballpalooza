@@ -1238,13 +1238,13 @@
         "id": "0012",
         "isHome": "0",
         "result": "T",
-        "spread": "35.9"
+        "spread": "35.3"
        },
        {
         "id": "0004",
         "isHome": "1",
         "result": "T",
-        "spread": "-35.9"
+        "spread": "-35.3"
        }
       ]
      },
@@ -1302,13 +1302,13 @@
         "id": "0006",
         "isHome": "0",
         "result": "T",
-        "spread": "-25.4"
+        "spread": "4.3"
        },
        {
         "id": "0011",
         "isHome": "1",
         "result": "T",
-        "spread": "25.4"
+        "spread": "-4.3"
        }
       ]
      }
@@ -1371,13 +1371,13 @@
         "id": "0010",
         "isHome": "0",
         "result": "T",
-        "spread": "-5"
+        "spread": "-2.4"
        },
        {
         "id": "0007",
         "isHome": "1",
         "result": "T",
-        "spread": "5"
+        "spread": "2.4"
        }
       ]
      },

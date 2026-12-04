@@ -5,8 +5,8 @@
   "spellingFixed": 51,
   "name": 12,
   "unmatched": 3,
-  "rosteredLinked": 258,
-  "rosteredTotal": 258
+  "rosteredLinked": 259,
+  "rosteredTotal": 259
  },
  "mismatch": [],
  "byName": [
@@ -161,6 +161,15 @@
    "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
   },
   {
+   "mfl": "16868",
+   "mflName": "Adrian Martinez",
+   "pos": "QB",
+   "team": "SEA",
+   "fbp": null,
+   "espn": "4361182",
+   "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
+  },
+  {
    "mfl": "16804",
    "mflName": "Austin Reed",
    "pos": "QB",
@@ -185,15 +194,6 @@
    "team": "FA",
    "fbp": null,
    "espn": "2574511",
-   "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
-  },
-  {
-   "mfl": "16882",
-   "mflName": "Carter Bradley",
-   "pos": "QB",
-   "team": "FA",
-   "fbp": null,
-   "espn": "4362260",
    "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
   },
   {
@@ -239,6 +239,15 @@
    "team": "FA",
    "fbp": null,
    "espn": "5084180",
+   "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
+  },
+  {
+   "mfl": "16156",
+   "mflName": "Jake Haener",
+   "pos": "QB",
+   "team": "NYG",
+   "fbp": null,
+   "espn": "4243322",
    "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
   },
   {
@@ -689,15 +698,6 @@
    "team": "FA",
    "fbp": null,
    "espn": "4429001",
-   "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
-  },
-  {
-   "mfl": "17069",
-   "mflName": "Jaydon Blue",
-   "pos": "RB",
-   "team": "PHI",
-   "fbp": null,
-   "espn": "4685279",
    "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
   },
   {
@@ -1283,15 +1283,6 @@
    "team": "NYG",
    "fbp": null,
    "espn": "4362227",
-   "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
-  },
-  {
-   "mfl": "16751",
-   "mflName": "Bub Means",
-   "pos": "WR",
-   "team": "ARI",
-   "fbp": null,
-   "espn": "4427985",
    "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
   },
   {
