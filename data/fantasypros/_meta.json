@@ -1,5 +1,5 @@
 {
- "run": "2026-12-05T17:04:10+00:00",
+ "run": "2026-12-05T23:27:56+00:00",
  "results": {
   "players": {
    "ok": true,
@@ -9,13 +9,13 @@
    "ok": true,
    "players": 462,
    "matched": 461,
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   "ros-ecr": {
    "ok": true,
-   "players": 417,
-   "matched": 417,
-   "updated": "2026-12-03"
+   "players": 416,
+   "matched": 416,
+   "updated": "2026-12-05"
   },
   "rookies-ecr": {
    "ok": false,
@@ -25,13 +25,13 @@
    "ok": true,
    "week": 13,
    "lists": {
-    "QB": 64,
+    "QB": 65,
     "RB": 113,
-    "WR": 177,
+    "WR": 180,
     "TE": 97,
     "DST": 28,
-    "FLX": 387,
-    "OP": 480
+    "FLX": 390,
+    "OP": 482
    },
    "matched": 505,
    "updated": "2026-12-05"
