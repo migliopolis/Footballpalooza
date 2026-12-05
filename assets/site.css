@@ -3734,3 +3734,4 @@ html.lb-open{overflow:hidden}
 .nd-one{gap:0}.nd-one li{padding:3px 4px}
 .nd-ctl .rf-sub{margin:0}
 @media (max-width:640px){.nd-one .pp-dcp,.nd-team span{display:none}.nd-tbl td{min-width:130px}.nd-tbl td.nd-team{position:sticky;left:0;background:var(--surface);z-index:1}}
+.fbp-go{cursor:pointer}
