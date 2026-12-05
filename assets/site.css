@@ -3434,7 +3434,14 @@ body.pp-dragging{-webkit-user-select:none;user-select:none;touch-action:none}
 }
 /* home towns (data/teams.json): team page header line and map strip; Matchups tag */
 .ro-loc{margin:2px 0 0;color:var(--muted);font-size:.82rem}
-.ro-map{position:relative;display:block;flex:1 1 100%;height:120px;margin:2px -16px -12px;border-top:1px solid var(--line);overflow:hidden;border-radius:0 0 13px 0}
+.ro-map{position:relative;display:block;flex:1 1 100%;height:200px;margin:2px -16px -12px;border-top:1px solid var(--line);overflow:hidden;border-radius:0 0 13px 0}
+.ro-thl{display:flex;align-items:center;flex-wrap:wrap;gap:10px 14px;flex:1 1 100%;min-width:0}
+@media (min-width:760px){
+  .ro-th:has(.ro-map){display:grid;grid-template-columns:minmax(0,1fr) minmax(260px,30%);align-items:stretch;padding:0 0 0 16px;column-gap:16px;overflow:hidden}
+  .ro-th:has(.ro-map) .ro-thl{padding:14px 0;align-content:center}
+  .ro-th:has(.ro-map) .ro-hstats{margin-left:0;width:100%}
+  .ro-th .ro-map{height:auto;min-height:250px;margin:0;border-top:0;border-left:1px solid var(--line);border-radius:0 13px 13px 0}
+}
 .ro-map iframe{width:calc(100% + 56px);height:calc(100% + 40px);margin:-20px 0 0;border:0;pointer-events:none;filter:saturate(.85)}   /* the extra width crops OpenStreetMap's zoom buttons; its credit stays at bottom left */
 .ro-mapc{position:absolute;right:10px;top:8px;padding:3px 9px;border-radius:999px;background:rgba(17,17,17,.78);color:#fff;font:600 .72rem var(--body)}
 .loc-tag{display:block;margin-top:2px;color:var(--muted);font-size:.72rem}
