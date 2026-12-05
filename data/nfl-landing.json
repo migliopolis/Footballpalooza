@@ -75,8 +75,8 @@
    "mostMocked": "LV"
   },
   "Nick Marsh": {
-   "team": "WSH",
-   "pick": 15,
+   "team": "LV",
+   "pick": 13,
    "basis": "consensus",
    "mocks": 11,
    "mostMocked": "KC"
@@ -152,9 +152,9 @@
    "mostMocked": "KC"
   },
   "Trinidad Chambliss": {
-   "team": "PHI",
-   "pick": 26,
-   "basis": "recent",
+   "team": "CLE",
+   "pick": 16,
+   "basis": "consensus",
    "mocks": 7,
    "mostMocked": "CLE"
   },
@@ -173,9 +173,9 @@
    "mostMocked": "LAR"
   },
   "Reed Harris": {
-   "team": "DET",
-   "pick": 27,
-   "basis": "recent",
+   "team": "WSH",
+   "pick": 15,
+   "basis": "consensus",
    "mocks": 7,
    "mostMocked": "KC"
   },

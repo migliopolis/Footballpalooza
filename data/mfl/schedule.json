@@ -1222,13 +1222,13 @@
         "id": "0009",
         "isHome": "0",
         "result": "T",
-        "spread": "22.3"
+        "spread": "-6.1"
        },
        {
         "id": "0001",
         "isHome": "1",
         "result": "T",
-        "spread": "-22.3"
+        "spread": "6.1"
        }
       ]
      },
