@@ -59,7 +59,9 @@ window.FBPU = (function () {
   let TB = null;
   const tbLoad = () => json('data/ticker.json').then(d => { TB = new Set(((d && d.blockIds) || []).map(String)); }, () => { TB = new Set(); });
   const onBlock = id => !!(TB && id != null && TB.has(String(id)));
-  const tbChip = id => onBlock(id) ? '<span class="tb-chip" title="On the trade block (League Now › Trading Floor)">TRADE</span>' : '';
+  // Chips are off for now: the 2026 trade deadline has passed. Flip TB_CHIPS back to true to bring them back.
+  const TB_CHIPS = false;
+  const tbChip = id => TB_CHIPS && onBlock(id) ? '<span class="tb-chip" title="On the trade block (League Now › Trading Floor)">TRADE</span>' : '';
   // team pickers (two rows of six): three boxes of four, one per division, West, Central, East from left to right, each
   // titled in a break in its outline. Your default team sits first (top left) in its division; the rest A-Z by name.
   //   FBPU.divGrid(ids, item, { mine, name, cls })  item(id) -> one button/link's HTML
