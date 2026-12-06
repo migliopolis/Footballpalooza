@@ -5,30 +5,30 @@
  "note": "Projected NFL landing spot per rookie. consensus = the team at his pick in the 1-week consensus mock (round 1); recent = the team holding his median pick in mocks from the last two weeks (Tankathon order); most = the team he is most often mocked to.",
  "players": {
   "Jeremiah Smith": {
-   "team": "TEN",
+   "team": "LAC",
    "pick": 1,
-   "basis": "consensus",
+   "basis": "recent",
    "mocks": 7,
    "mostMocked": "LAC"
   },
   "Jadan Baugh": {
-   "team": "CIN",
-   "pick": 25,
-   "basis": "consensus",
+   "team": "PIT",
+   "pick": 23,
+   "basis": "recent",
    "mocks": 6,
    "mostMocked": "JAX"
   },
   "Charlie Becker": {
-   "team": "TB",
-   "pick": 6,
-   "basis": "consensus",
+   "team": "BAL",
+   "pick": 8,
+   "basis": "recent",
    "mocks": 8,
    "mostMocked": "TB"
   },
   "Drew Mestemaker": {
-   "team": "MIA",
+   "team": "TEN",
    "pick": 3,
-   "basis": "consensus",
+   "basis": "recent",
    "mocks": 7,
    "mostMocked": "MIA"
   },
@@ -40,9 +40,9 @@
    "mostMocked": "HOU"
   },
   "Darian Mensah": {
-   "team": "MIN",
-   "pick": 28,
-   "basis": "consensus",
+   "team": "DAL",
+   "pick": 18,
+   "basis": "recent",
    "mocks": 8,
    "mostMocked": "CLE"
   },
@@ -68,7 +68,7 @@
    "mostMocked": "KC"
   },
   "Cam Coleman": {
-   "team": "NYG",
+   "team": "PIT",
    "pick": 23,
    "basis": "recent",
    "mocks": 8,
@@ -76,8 +76,8 @@
   },
   "Nick Marsh": {
    "team": "SEA",
-   "pick": 18,
-   "basis": "consensus",
+   "pick": 16,
+   "basis": "recent",
    "mocks": 9,
    "mostMocked": "KC"
   },
@@ -89,23 +89,23 @@
    "mostMocked": "PHI"
   },
   "Dante Moore": {
-   "team": "CIN",
+   "team": "PHI",
    "pick": 25,
    "basis": "recent",
    "mocks": 5,
    "mostMocked": "NYJ"
   },
   "Arch Manning": {
-   "team": "CLE",
-   "pick": 16,
-   "basis": "consensus",
+   "team": "ARI",
+   "pick": 6,
+   "basis": "recent",
    "mocks": 8,
    "mostMocked": "ARI"
   },
   "Trey'Dez Green": {
-   "team": "DEN",
-   "pick": 24,
-   "basis": "consensus",
+   "team": "CLE",
+   "pick": 20,
+   "basis": "recent",
    "mocks": 11,
    "mostMocked": "CAR"
   },
@@ -124,7 +124,7 @@
    "mostMocked": "MIN"
   },
   "Jamari Johnson": {
-   "team": "MIN",
+   "team": "DET",
    "pick": 28,
    "basis": "recent",
    "mocks": 6,
@@ -152,7 +152,7 @@
    "mostMocked": "KC"
   },
   "Trinidad Chambliss": {
-   "team": "PHI",
+   "team": "DEN",
    "pick": 26,
    "basis": "recent",
    "mocks": 6,
@@ -160,8 +160,8 @@
   },
   "Wyatt Young": {
    "team": "SF",
-   "pick": 31,
-   "basis": "consensus",
+   "pick": null,
+   "basis": "most",
    "mocks": 0,
    "mostMocked": "SF"
   },
@@ -187,9 +187,9 @@
    "mostMocked": "CIN"
   },
   "Austin Simmons": {
-   "team": "ARI",
-   "pick": 5,
-   "basis": "consensus",
+   "team": "HOU",
+   "pick": 14,
+   "basis": "recent",
    "mocks": 8,
    "mostMocked": "ARI"
   },
@@ -243,9 +243,9 @@
    "mostMocked": "CLE"
   },
   "LaNorris Sellers": {
-   "team": "PIT",
-   "pick": 22,
-   "basis": "consensus",
+   "team": "CLE",
+   "pick": 20,
+   "basis": "recent",
    "mocks": 6,
    "mostMocked": "CLE"
   },
