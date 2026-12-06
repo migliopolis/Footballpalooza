@@ -1,7 +1,7 @@
 {
  "season": 2027,
  "mode": "projected",
- "asOf": "2026-12-05",
+ "asOf": "2026-12-06",
  "note": "NFL picks are projections from NFL Mock Draft Database consensus mock (1 week) and recent mocks; NFL Mock Draft Database consensus big board. Rookie-draft order (adp) is averaged from NFL Mock Draft Database superflex rookie rankings; DLF superflex rookie mock (round 1 only); RotoBaller superflex mock. Newer sources count more.",
  "players": [
   {
@@ -30,14 +30,14 @@
    "pos": "QB",
    "school": "Texas",
    "adp": 4.7,
-   "nflPick": 6
+   "nflPick": 16
   },
   {
    "name": "Cam Coleman",
    "pos": "WR",
    "school": "Texas",
    "adp": 5.1,
-   "nflPick": 31
+   "nflPick": 23
   },
   {
    "name": "Charlie Becker",
@@ -58,7 +58,7 @@
    "pos": "QB",
    "school": "Oregon",
    "adp": 9.4,
-   "nflPick": 22
+   "nflPick": 25
   },
   {
    "name": "CJ Carr",
@@ -79,7 +79,7 @@
    "pos": "WR",
    "school": "Rutgers",
    "adp": 12.7,
-   "nflPick": 29
+   "nflPick": 34
   },
   {
    "name": "Kewan Lacy",
@@ -100,14 +100,14 @@
    "pos": "WR",
    "school": "Indiana",
    "adp": 14.6,
-   "nflPick": 13
+   "nflPick": 18
   },
   {
    "name": "Ryan Coleman-Williams",
    "pos": "WR",
    "school": "Alabama",
    "adp": 14.7,
-   "nflPick": 33
+   "nflPick": 29
   },
   {
    "name": "Nate Frazier",
@@ -121,7 +121,7 @@
    "pos": "QB",
    "school": "Ole Miss",
    "adp": 15.9,
-   "nflPick": 16
+   "nflPick": 26
   },
   {
    "name": "Trey'Dez Green",
@@ -142,7 +142,7 @@
    "pos": "QB",
    "school": "Missouri",
    "adp": 21.9,
-   "nflPick": 14
+   "nflPick": 5
   },
   {
    "name": "Justice Haynes",

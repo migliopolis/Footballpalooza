@@ -1,12 +1,12 @@
 {
  "summary": {
-  "linked": 950,
+  "linked": 951,
   "mfl": 938,
   "spellingFixed": 51,
-  "name": 12,
+  "name": 13,
   "unmatched": 3,
-  "rosteredLinked": 259,
-  "rosteredTotal": 259
+  "rosteredLinked": 260,
+  "rosteredTotal": 260
  },
  "mismatch": [],
  "byName": [
@@ -111,6 +111,16 @@
    "how": "name"
   },
   {
+   "mfl": "17839",
+   "mflName": "Qadir Ismail",
+   "pos": "TE",
+   "team": "CHI",
+   "fbp": null,
+   "espn": "4379769",
+   "espnName": "Qadir Ismail",
+   "how": "name"
+  },
+  {
    "mfl": "16299",
    "mflName": "Derius Davis",
    "pos": "WR",
@@ -137,7 +147,7 @@
    "mfl": "14800",
    "mflName": "J.K. Dobbins",
    "pos": "RB",
-   "team": "DEN",
+   "team": "FA",
    "fbp": "0006",
    "espn": "4241985",
    "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"

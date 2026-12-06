@@ -1,6 +1,36 @@
 {
- "fetched": "2026-12-05T23:25:14+00:00",
+ "fetched": "2026-12-06T17:01:41+00:00",
  "transactions": [
+  {
+   "franchise": "0012",
+   "timestamp": "1796576400",
+   "transaction": "0520,|0.00|",
+   "type": "BBID_WAIVER"
+  },
+  {
+   "franchise": "0001",
+   "timestamp": "1796576400",
+   "transaction": "12155,|1.00|",
+   "type": "BBID_WAIVER"
+  },
+  {
+   "franchise": "0002",
+   "timestamp": "1796576400",
+   "transaction": "17031,|1.00|17274,",
+   "type": "BBID_WAIVER"
+  },
+  {
+   "franchise": "0004",
+   "timestamp": "1796576400",
+   "transaction": "16432,|3.00|",
+   "type": "BBID_WAIVER"
+  },
+  {
+   "franchise": "0001",
+   "timestamp": "1796574577",
+   "transaction": "|13674,",
+   "type": "FREE_AGENT"
+  },
   {
    "franchise": "0003",
    "timestamp": "1796490000",

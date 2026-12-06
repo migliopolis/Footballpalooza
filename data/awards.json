@@ -1409,7 +1409,7 @@
      "id": "14800",
      "name": "J.K. Dobbins",
      "pos": "RB",
-     "nfl": "DEN",
+     "nfl": "FA",
      "espn": "4241985",
      "team": "0006",
      "pts": 30.3,
@@ -2124,7 +2124,7 @@
    ]
   }
  ],
- "generated": "2026-12-05T23:28:26+00:00",
+ "generated": "2026-12-06T17:04:24+00:00",
  "basis": {
   "throughWeek": 11,
   "teams": [
