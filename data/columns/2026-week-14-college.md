@@ -5,6 +5,9 @@ author: lainey
 season: 2026
 week: 14
 date: 2026-12-07
+image: assets/columns/2026-week-14-college-mensah.jpg
+caption: Darian Mensah, Miami. 28 of 32 in the ACC title game, and Miami still has a playoff game to play.
+credit: 
 teaser: Darian Mensah misses four passes all day and still loses the ACC title. Arch Manning has a rough one in Atlanta, Charlie Becker does the little things for a Big Ten champion, and three new names join the list. Plus who's in the playoff and when to watch.
 ---
 Conference championship weekend is done, the playoff bracket is out, and the board just split in two. Some of our guys are still playing. Some of them are finished.
