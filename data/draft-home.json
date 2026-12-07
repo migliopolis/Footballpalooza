@@ -1,7 +1,7 @@
 {
   "note": "Rookie Draft > Draft Home: the class primer. Edit the summary and the profiles (comp: the NFL player comparison, compBy: who made it) here; ranks, positions, photos and schools come from the big board (rookie-pricer/mock-board.json) and data/rookies-espn.json.",
   "class": 2027,
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "hero": {
     "src": "assets/draft/draft-home-hero.jpg",
     "alt": "Jeremiah Smith in Ohio State's scarlet uniform, arms crossed in the end zone after a touchdown",
@@ -19,7 +19,7 @@
     {
       "name": "Jeremiah Smith",
       "tag": "The no-doubt 1.01",
-      "text": "A 6-4, 223-pound receiver who has done everything since the day he arrived: 76 catches for 1,315 yards and 15 touchdowns as a freshman on a national title team, then 87 for 1,243 and 12 and a unanimous All-American nod in 2025. He finished the regular season with three touchdowns in a 45-0 rout of Michigan: 20 touchdown catches, a new Ohio State record and the Big Ten single-season touchdown record. He also holds the Big Ten's career records for receiving yards and touchdown catches. Hands, size, speed and route craft are all elite.",
+      "text": "A 6-4, 223-pound receiver who has done everything since the day he arrived: 76 catches for 1,315 yards and 15 touchdowns as a freshman on a national title team, then 87 for 1,243 and 12 and a unanimous All-American nod in 2025. He finished the regular season with three touchdowns in a 45-0 rout of Michigan: 20 touchdown catches, a new Ohio State record and the Big Ten single-season touchdown record. He also holds the Big Ten's career records for receiving yards and touchdown catches. Hands, size, speed and route craft are all elite. Ohio State announced on Dec. 4 that it won't play in a bowl game, so his college career is effectively over.",
       "comp": "Calvin Johnson",
       "compBy": "Todd McShay"
     },
@@ -33,7 +33,7 @@
     {
       "name": "Charlie Becker",
       "tag": "Big-play WR2",
-      "text": "Indiana's clear No. 1 receiver and one of PFF's top 15 wideouts nationally. A former state-champion hurdler, and it shows in his body control on the ball in the air. The best bet to be the second receiver off the board. He finished the regular season with three touchdowns against Purdue, two catches and a run, and Indiana plays UCLA for the Big Ten title.",
+      "text": "Indiana's clear No. 1 receiver and one of PFF's top 15 wideouts nationally. A former state-champion hurdler, and it shows in his body control on the ball in the air. The best bet to be the second receiver off the board. He closed the regular season with three touchdowns against Purdue, then caught a 40-yarder and a 1-yard touchdown and set up a score with a 22-yard punt return as Indiana beat UCLA 31-21 for the Big Ten title. Indiana is the No. 9 seed in the playoff.",
       "comp": "Alec Pierce",
       "compBy": "WalterFootball"
     },
@@ -54,7 +54,7 @@
     {
       "name": "Darian Mensah",
       "tag": "The fall's biggest riser",
-      "text": "Climbed from outside the top 35 in September into the top tier. He closed the regular season with a career-high 431 yards and five touchdowns against Boston College, and Miami is 11-1 heading to the ACC title game. The question scouts ask: how much of it is a short, quick-throw offense.",
+      "text": "Climbed from outside the top 35 in September into the top tier. He closed the regular season with a career-high 431 yards and five touchdowns against Boston College, then completed 28 of 32 passes for 222 yards and two touchdowns in a 34-31 ACC title-game loss to Wake Forest. Miami is 11-2 and the No. 7 seed in the playoff. The question scouts ask: how much of it is a short, quick-throw offense.",
       "comp": "Teddy Bridgewater",
       "compBy": "A to Z Sports"
     },
@@ -127,6 +127,22 @@
     {
       "name": "Texas Athletics, Texas clinches SEC Championship berth with 16-6 win at Texas A&M (Nov. 27, 2026)",
       "url": "https://texaslonghorns.com/news/2026/11/27/football-no-5-6-3-clinches-sec-championship-berth-with-16-6-win-at-texas-am"
+    },
+    {
+      "name": "AJC (AP), No. 20 Ohio State opts out of bowl (Dec. 4, 2026)",
+      "url": "https://www.ajc.com/news/2026/12/no-20-ohio-state-opts-out-of-bowl-cites-disproportionately-low-availability-at-certain-spots/"
+    },
+    {
+      "name": "Indiana Daily Student, Indiana football wins final Big Ten Championship Game (Dec. 5, 2026)",
+      "url": "https://www.idsnews.com/article/2026/12/indiana-football-win-ucla-big-ten-championship-iu-cignetti"
+    },
+    {
+      "name": "Miami Hurricanes, Miami comes up short in ACC Championship Game loss to Wake Forest (Dec. 5, 2026)",
+      "url": "https://miamihurricanes.com/news/2026/12/05/miami-comes-up-short-in-acc-championship-game-loss-to-wake-forest"
+    },
+    {
+      "name": "NBC Sports, 2026-27 College Football Playoff bracket and schedule",
+      "url": "https://www.nbcsports.com/college-football/news/2026-27-college-football-playoff-full-bracket-and-scores-schedule-matchups-how-to-watch"
     }
   ]
 }
