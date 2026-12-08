@@ -1,5 +1,5 @@
 ---
-title: Purdy much alive: Hauk Tua aren't done yet
+title: Spit on that thang: Hauk Tua still alive
 kicker: Week 13 recap
 author: sal
 season: 2026
