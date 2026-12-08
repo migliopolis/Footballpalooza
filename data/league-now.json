@@ -1,7 +1,7 @@
 {
  "season": "FOOTBALLPALOOZA 2026",
- "generated": "2026-12-07T17:49:21+00:00",
- "weeksPlayed": 12,
+ "generated": "2026-12-08T05:44:19+00:00",
+ "weeksPlayed": 13,
  "lastRegularSeasonWeek": 14,
  "divisions": [
   {
@@ -19,103 +19,29 @@
  ],
  "standings": [
   {
-   "id": "0007",
-   "name": "MR. FROBOT",
-   "division": "01",
-   "w": 8,
-   "l": 4,
-   "t": 0,
-   "pct": 0.667,
-   "pf": 1603.9,
-   "pa": 1400.7,
-   "pp": 1805.1,
-   "allPlayW": 100,
-   "allPlayL": 32,
-   "allPlayT": 0,
-   "streak": "W6",
-   "pwr": 44.34,
-   "divRecord": "3-1-0",
-   "gb": 0.0,
-   "avgPf": 133.7,
-   "gamesLeft": 2,
-   "sos": 0.625,
-   "divisionName": "Central",
-   "divisionRank": 1,
-   "seed": 1,
-   "eliminated": {
-    "division": null,
-    "wildCard": null,
-    "allPlay": null,
-    "all": null
-   },
-   "clinched": {
-    "playoff": null,
-    "division": null,
-    "bye": null
-   },
-   "pwrRank": 1
-  },
-  {
-   "id": "0004",
-   "name": "Fully Cooked",
-   "division": "00",
-   "w": 8,
-   "l": 4,
-   "t": 0,
-   "pct": 0.667,
-   "pf": 1519.1,
-   "pa": 1314.9,
-   "pp": 1713.0,
-   "allPlayW": 93,
-   "allPlayL": 38,
-   "allPlayT": 1,
-   "streak": "W2",
-   "pwr": 39.49,
-   "divRecord": "2-2-0",
-   "gb": 0.0,
-   "avgPf": 126.6,
-   "gamesLeft": 2,
-   "sos": 0.396,
-   "divisionName": "West",
-   "divisionRank": 1,
-   "seed": 2,
-   "eliminated": {
-    "division": null,
-    "wildCard": null,
-    "allPlay": null,
-    "all": null
-   },
-   "clinched": {
-    "playoff": null,
-    "division": null,
-    "bye": null
-   },
-   "pwrRank": 3
-  },
-  {
    "id": "0010",
    "name": "Hold Timers",
    "division": "01",
-   "w": 8,
+   "w": 9,
    "l": 4,
    "t": 0,
-   "pct": 0.667,
-   "pf": 1424.9,
-   "pa": 1223.4,
-   "pp": 1590.0,
-   "allPlayW": 82,
-   "allPlayL": 50,
+   "pct": 0.692,
+   "pf": 1531.4,
+   "pa": 1304.6,
+   "pp": 1720.1,
+   "allPlayW": 89,
+   "allPlayL": 54,
    "allPlayT": 0,
-   "streak": "W3",
+   "streak": "W4",
    "pwr": 37.83,
-   "divRecord": "3-1-0",
+   "divRecord": "4-1-0",
    "gb": 0.0,
-   "avgPf": 118.7,
-   "gamesLeft": 2,
-   "sos": 0.584,
+   "avgPf": 117.8,
+   "gamesLeft": 1,
+   "sos": 0.615,
    "divisionName": "Central",
-   "divisionRank": 2,
-   "seed": 4,
+   "divisionRank": 1,
+   "seed": 1,
    "eliminated": {
     "division": null,
     "wildCard": null,
@@ -133,30 +59,30 @@
    "id": "0002",
    "name": "Bullish on da Bears",
    "division": "02",
-   "w": 8,
+   "w": 9,
    "l": 4,
    "t": 0,
-   "pct": 0.667,
-   "pf": 1298.9,
-   "pa": 1284.4,
-   "pp": 1504.6,
-   "allPlayW": 57,
+   "pct": 0.692,
+   "pf": 1457.9,
+   "pa": 1348.7,
+   "pp": 1664.3,
+   "allPlayW": 68,
    "allPlayL": 74,
    "allPlayT": 1,
-   "streak": "L2",
+   "streak": "W1",
    "pwr": 35.89,
-   "divRecord": "4-0-0",
+   "divRecord": "5-0-0",
    "gb": 0.0,
-   "avgPf": 108.2,
-   "gamesLeft": 2,
-   "sos": 0.354,
+   "avgPf": 112.1,
+   "gamesLeft": 1,
+   "sos": 0.385,
    "divisionName": "East",
    "divisionRank": 1,
-   "seed": 3,
+   "seed": 2,
    "eliminated": {
     "division": null,
     "wildCard": null,
-    "allPlay": null,
+    "allPlay": 13,
     "all": null
    },
    "clinched": {
@@ -167,29 +93,66 @@
    "pwrRank": 7
   },
   {
+   "id": "0007",
+   "name": "MR. FROBOT",
+   "division": "01",
+   "w": 8,
+   "l": 5,
+   "t": 0,
+   "pct": 0.615,
+   "pf": 1706.0,
+   "pa": 1518.8,
+   "pp": 1918.1,
+   "allPlayW": 106,
+   "allPlayL": 37,
+   "allPlayT": 0,
+   "streak": "L1",
+   "pwr": 44.34,
+   "divRecord": "3-2-0",
+   "gb": 1.0,
+   "avgPf": 131.2,
+   "gamesLeft": 1,
+   "sos": 0.692,
+   "divisionName": "Central",
+   "divisionRank": 2,
+   "seed": 4,
+   "eliminated": {
+    "division": null,
+    "wildCard": null,
+    "allPlay": null,
+    "all": null
+   },
+   "clinched": {
+    "playoff": null,
+    "division": null,
+    "bye": null
+   },
+   "pwrRank": 1
+  },
+  {
    "id": "0001",
    "name": "Thots & Players",
    "division": "00",
-   "w": 7,
+   "w": 8,
    "l": 5,
    "t": 0,
-   "pct": 0.583,
-   "pf": 1488.3,
-   "pa": 1439.8,
-   "pp": 1757.1,
-   "allPlayW": 86,
-   "allPlayL": 46,
+   "pct": 0.615,
+   "pf": 1634.3,
+   "pa": 1565.9,
+   "pp": 1910.7,
+   "allPlayW": 96,
+   "allPlayL": 47,
    "allPlayT": 0,
-   "streak": "W3",
+   "streak": "W4",
    "pwr": 41.27,
-   "divRecord": "3-1-0",
-   "gb": 1.0,
-   "avgPf": 124.0,
-   "gamesLeft": 2,
-   "sos": 0.396,
+   "divRecord": "4-1-0",
+   "gb": 0.0,
+   "avgPf": 125.7,
+   "gamesLeft": 1,
+   "sos": 0.308,
    "divisionName": "West",
-   "divisionRank": 2,
-   "seed": 5,
+   "divisionRank": 1,
+   "seed": 3,
    "eliminated": {
     "division": null,
     "wildCard": null,
@@ -204,26 +167,63 @@
    "pwrRank": 2
   },
   {
+   "id": "0004",
+   "name": "Fully Cooked",
+   "division": "00",
+   "w": 8,
+   "l": 5,
+   "t": 0,
+   "pct": 0.615,
+   "pf": 1597.1,
+   "pa": 1399.0,
+   "pp": 1806.3,
+   "allPlayW": 95,
+   "allPlayL": 47,
+   "allPlayT": 1,
+   "streak": "L1",
+   "pwr": 39.49,
+   "divRecord": "2-3-0",
+   "gb": 0.0,
+   "avgPf": 122.9,
+   "gamesLeft": 1,
+   "sos": 0.5,
+   "divisionName": "West",
+   "divisionRank": 2,
+   "seed": 5,
+   "eliminated": {
+    "division": null,
+    "wildCard": null,
+    "allPlay": null,
+    "all": null
+   },
+   "clinched": {
+    "playoff": null,
+    "division": null,
+    "bye": null
+   },
+   "pwrRank": 3
+  },
+  {
    "id": "0003",
    "name": "Hauk Tua",
    "division": "01",
-   "w": 7,
+   "w": 8,
    "l": 5,
    "t": 0,
-   "pct": 0.583,
-   "pf": 1422.0,
-   "pa": 1324.3,
-   "pp": 1669.2,
-   "allPlayW": 75,
-   "allPlayL": 57,
+   "pct": 0.615,
+   "pf": 1540.1,
+   "pa": 1426.4,
+   "pp": 1788.5,
+   "allPlayW": 83,
+   "allPlayL": 60,
    "allPlayT": 0,
-   "streak": "W2",
+   "streak": "W3",
    "pwr": 36.31,
-   "divRecord": "1-3-0",
+   "divRecord": "2-3-0",
    "gb": 1.0,
    "avgPf": 118.5,
-   "gamesLeft": 2,
-   "sos": 0.584,
+   "gamesLeft": 1,
+   "sos": 0.462,
    "divisionName": "Central",
    "divisionRank": 3,
    "seed": null,
@@ -245,28 +245,28 @@
    "name": "Mailing It In",
    "division": "00",
    "w": 6,
-   "l": 5,
+   "l": 6,
    "t": 1,
-   "pct": 0.542,
-   "pf": 1456.9,
-   "pa": 1359.8,
-   "pp": 1649.2,
-   "allPlayW": 85,
-   "allPlayL": 46,
+   "pct": 0.5,
+   "pf": 1583.0,
+   "pa": 1505.8,
+   "pp": 1798.5,
+   "allPlayW": 94,
+   "allPlayL": 48,
    "allPlayT": 1,
-   "streak": "L2",
+   "streak": "L3",
    "pwr": 38.19,
-   "divRecord": "3-1-0",
+   "divRecord": "3-2-0",
    "gb": 1.5,
-   "avgPf": 121.4,
-   "gamesLeft": 2,
-   "sos": 0.625,
+   "avgPf": 121.8,
+   "gamesLeft": 1,
+   "sos": 0.615,
    "divisionName": "West",
    "divisionRank": 3,
    "seed": 6,
    "eliminated": {
-    "division": null,
-    "wildCard": null,
+    "division": 13,
+    "wildCard": 13,
     "allPlay": null,
     "all": null
    },
@@ -282,30 +282,30 @@
    "name": "The Fist of the Magi",
    "division": "01",
    "w": 6,
-   "l": 6,
+   "l": 7,
    "t": 0,
-   "pct": 0.5,
-   "pf": 1308.0,
-   "pa": 1341.7,
-   "pp": 1439.2,
-   "allPlayW": 63,
-   "allPlayL": 69,
+   "pct": 0.462,
+   "pf": 1389.2,
+   "pa": 1448.2,
+   "pp": 1522.4,
+   "allPlayW": 66,
+   "allPlayL": 77,
    "allPlayT": 0,
-   "streak": "W2",
+   "streak": "L1",
    "pwr": 29.65,
-   "divRecord": "1-3-0",
-   "gb": 2.0,
-   "avgPf": 109.0,
-   "gamesLeft": 2,
-   "sos": 0.625,
+   "divRecord": "1-4-0",
+   "gb": 3.0,
+   "avgPf": 106.9,
+   "gamesLeft": 1,
+   "sos": 0.615,
    "divisionName": "Central",
    "divisionRank": 4,
    "seed": null,
    "eliminated": {
-    "division": null,
-    "wildCard": null,
-    "allPlay": null,
-    "all": null
+    "division": 13,
+    "wildCard": 13,
+    "allPlay": 13,
+    "all": 13
    },
    "clinched": {
     "playoff": null,
@@ -319,30 +319,30 @@
    "name": "Wholey Club",
    "division": "02",
    "w": 5,
-   "l": 7,
+   "l": 8,
    "t": 0,
-   "pct": 0.417,
-   "pf": 1071.8,
-   "pa": 1345.2,
-   "pp": 1332.1,
+   "pct": 0.385,
+   "pf": 1131.2,
+   "pa": 1433.1,
+   "pp": 1410.7,
    "allPlayW": 24,
-   "allPlayL": 108,
+   "allPlayL": 119,
    "allPlayT": 0,
-   "streak": "L2",
+   "streak": "L3",
    "pwr": 27.8,
-   "divRecord": "3-1-0",
-   "gb": 3.0,
-   "avgPf": 89.3,
-   "gamesLeft": 2,
-   "sos": 0.417,
+   "divRecord": "3-2-0",
+   "gb": 4.0,
+   "avgPf": 87.0,
+   "gamesLeft": 1,
+   "sos": 0.692,
    "divisionName": "East",
    "divisionRank": 2,
    "seed": null,
    "eliminated": {
     "division": 12,
-    "wildCard": null,
+    "wildCard": 13,
     "allPlay": 11,
-    "all": null
+    "all": 13
    },
    "clinched": {
     "playoff": null,
@@ -352,26 +352,63 @@
    "pwrRank": 9
   },
   {
+   "id": "0012",
+   "name": "Sour Grapes",
+   "division": "00",
+   "w": 4,
+   "l": 9,
+   "t": 0,
+   "pct": 0.308,
+   "pf": 1325.2,
+   "pa": 1500.3,
+   "pp": 1562.1,
+   "allPlayW": 60,
+   "allPlayL": 83,
+   "allPlayT": 0,
+   "streak": "W1",
+   "pwr": 26.14,
+   "divRecord": "1-4-0",
+   "gb": 4.0,
+   "avgPf": 101.9,
+   "gamesLeft": 1,
+   "sos": 0.615,
+   "divisionName": "West",
+   "divisionRank": 4,
+   "seed": null,
+   "eliminated": {
+    "division": 11,
+    "wildCard": 11,
+    "allPlay": 13,
+    "all": 13
+   },
+   "clinched": {
+    "playoff": null,
+    "division": null,
+    "bye": null
+   },
+   "pwrRank": 10
+  },
+  {
    "id": "0008",
    "name": "Son of Tinactin",
    "division": "02",
    "w": 3,
-   "l": 8,
+   "l": 9,
    "t": 1,
-   "pct": 0.292,
-   "pf": 1076.0,
-   "pa": 1237.4,
-   "pp": 1376.0,
-   "allPlayW": 30,
-   "allPlayL": 101,
+   "pct": 0.269,
+   "pf": 1140.3,
+   "pa": 1396.4,
+   "pp": 1477.7,
+   "allPlayW": 31,
+   "allPlayL": 111,
    "allPlayT": 1,
-   "streak": "L4",
+   "streak": "L5",
    "pwr": 24.14,
-   "divRecord": "0-4-0",
-   "gb": 4.5,
-   "avgPf": 89.7,
-   "gamesLeft": 2,
-   "sos": 0.417,
+   "divRecord": "0-5-0",
+   "gb": 5.5,
+   "avgPf": 87.7,
+   "gamesLeft": 1,
+   "sos": 0.231,
    "divisionName": "East",
    "divisionRank": 3,
    "seed": null,
@@ -389,63 +426,26 @@
    "pwrRank": 11
   },
   {
-   "id": "0012",
-   "name": "Sour Grapes",
-   "division": "00",
-   "w": 3,
-   "l": 9,
-   "t": 0,
-   "pct": 0.25,
-   "pf": 1241.1,
-   "pa": 1422.3,
-   "pp": 1469.7,
-   "allPlayW": 56,
-   "allPlayL": 76,
-   "allPlayT": 0,
-   "streak": "L3",
-   "pwr": 26.14,
-   "divRecord": "0-4-0",
-   "gb": 5.0,
-   "avgPf": 103.4,
-   "gamesLeft": 2,
-   "sos": 0.625,
-   "divisionName": "West",
-   "divisionRank": 4,
-   "seed": null,
-   "eliminated": {
-    "division": 11,
-    "wildCard": 11,
-    "allPlay": null,
-    "all": null
-   },
-   "clinched": {
-    "playoff": null,
-    "division": null,
-    "bye": null
-   },
-   "pwrRank": 10
-  },
-  {
    "id": "0006",
    "name": "Jesus Christ College",
    "division": "02",
-   "w": 2,
+   "w": 3,
    "l": 10,
    "t": 0,
-   "pct": 0.167,
-   "pf": 1113.0,
-   "pa": 1330.0,
-   "pp": 1398.7,
-   "allPlayW": 39,
-   "allPlayL": 93,
+   "pct": 0.231,
+   "pf": 1200.9,
+   "pa": 1389.4,
+   "pp": 1486.6,
+   "allPlayW": 44,
+   "allPlayL": 99,
    "allPlayT": 0,
-   "streak": "L4",
+   "streak": "W1",
    "pwr": 23.81,
-   "divRecord": "1-3-0",
+   "divRecord": "2-3-0",
    "gb": 6.0,
-   "avgPf": 92.8,
-   "gamesLeft": 2,
-   "sos": 0.354,
+   "avgPf": 92.4,
+   "gamesLeft": 1,
+   "sos": 0.269,
    "divisionName": "East",
    "divisionRank": 4,
    "seed": null,
@@ -465,34 +465,34 @@
  ],
  "seeds": [
   {
-   "id": "0007",
-   "via": "division",
-   "tiebreak": "total points",
-   "divisionTiebreak": "total points",
-   "seed": 1
-  },
-  {
-   "id": "0004",
+   "id": "0010",
    "via": "division",
    "tiebreak": "total points",
    "divisionTiebreak": null,
-   "seed": 2
+   "seed": 1
   },
   {
    "id": "0002",
    "via": "division",
    "tiebreak": null,
    "divisionTiebreak": null,
-   "seed": 3
-  },
-  {
-   "id": "0010",
-   "via": "wild card",
-   "tiebreak": null,
-   "seed": 4
+   "seed": 2
   },
   {
    "id": "0001",
+   "via": "division",
+   "tiebreak": null,
+   "divisionTiebreak": "total points",
+   "seed": 3
+  },
+  {
+   "id": "0007",
+   "via": "wild card",
+   "tiebreak": "total points",
+   "seed": 4
+  },
+  {
+   "id": "0004",
    "via": "wild card",
    "tiebreak": "total points",
    "seed": 5
@@ -556,39 +556,39 @@
    "owner": "0008"
   },
   {
-   "id": "0001",
+   "id": "0004",
    "basis": "seed 5, projected round-1 loser",
    "tiebreak": null,
    "pick": 8,
-   "owner": "0001"
-  },
-  {
-   "id": "0010",
-   "basis": "seed 4, projected 4th place",
-   "tiebreak": null,
-   "pick": 9,
-   "owner": "0010"
-  },
-  {
-   "id": "0002",
-   "basis": "seed 3, projected 3rd place",
-   "tiebreak": null,
-   "pick": 10,
-   "owner": "0006"
-  },
-  {
-   "id": "0004",
-   "basis": "seed 2, projected runner-up",
-   "tiebreak": null,
-   "pick": 11,
    "owner": "0011"
   },
   {
    "id": "0007",
+   "basis": "seed 4, projected 4th place",
+   "tiebreak": null,
+   "pick": 9,
+   "owner": "0007"
+  },
+  {
+   "id": "0001",
+   "basis": "seed 3, projected 3rd place",
+   "tiebreak": null,
+   "pick": 10,
+   "owner": "0001"
+  },
+  {
+   "id": "0002",
+   "basis": "seed 2, projected runner-up",
+   "tiebreak": null,
+   "pick": 11,
+   "owner": "0006"
+  },
+  {
+   "id": "0010",
    "basis": "seed 1, projected champion",
    "tiebreak": null,
    "pick": 12,
-   "owner": "0007"
+   "owner": "0010"
   }
  ],
  "draftRounds": {
@@ -630,28 +630,28 @@
    },
    {
     "pick": 8,
-    "id": "0001",
-    "owner": "0001"
-   },
-   {
-    "pick": 9,
-    "id": "0010",
-    "owner": "0010"
-   },
-   {
-    "pick": 10,
-    "id": "0002",
-    "owner": "0006"
-   },
-   {
-    "pick": 11,
     "id": "0004",
     "owner": "0011"
    },
    {
-    "pick": 12,
+    "pick": 9,
     "id": "0007",
     "owner": "0007"
+   },
+   {
+    "pick": 10,
+    "id": "0001",
+    "owner": "0001"
+   },
+   {
+    "pick": 11,
+    "id": "0002",
+    "owner": "0006"
+   },
+   {
+    "pick": 12,
+    "id": "0010",
+    "owner": "0010"
    }
   ],
   "2": [
@@ -692,28 +692,28 @@
    },
    {
     "pick": 8,
-    "id": "0001",
-    "owner": "0012"
-   },
-   {
-    "pick": 9,
-    "id": "0010",
-    "owner": "0010"
-   },
-   {
-    "pick": 10,
-    "id": "0002",
-    "owner": "0007"
-   },
-   {
-    "pick": 11,
     "id": "0004",
     "owner": "0004"
    },
    {
-    "pick": 12,
+    "pick": 9,
     "id": "0007",
     "owner": "0006"
+   },
+   {
+    "pick": 10,
+    "id": "0001",
+    "owner": "0012"
+   },
+   {
+    "pick": 11,
+    "id": "0002",
+    "owner": "0007"
+   },
+   {
+    "pick": 12,
+    "id": "0010",
+    "owner": "0010"
    }
   ],
   "3": [
@@ -754,28 +754,28 @@
    },
    {
     "pick": 8,
-    "id": "0001",
-    "owner": "0001"
-   },
-   {
-    "pick": 9,
-    "id": "0010",
-    "owner": "0010"
-   },
-   {
-    "pick": 10,
-    "id": "0002",
-    "owner": "0002"
-   },
-   {
-    "pick": 11,
     "id": "0004",
     "owner": "0004"
    },
    {
-    "pick": 12,
+    "pick": 9,
     "id": "0007",
     "owner": "0007"
+   },
+   {
+    "pick": 10,
+    "id": "0001",
+    "owner": "0001"
+   },
+   {
+    "pick": 11,
+    "id": "0002",
+    "owner": "0002"
+   },
+   {
+    "pick": 12,
+    "id": "0010",
+    "owner": "0010"
    }
   ],
   "4": [
@@ -816,28 +816,28 @@
    },
    {
     "pick": 8,
-    "id": "0001",
-    "owner": "0001"
-   },
-   {
-    "pick": 9,
-    "id": "0010",
-    "owner": "0010"
-   },
-   {
-    "pick": 10,
-    "id": "0002",
-    "owner": "0002"
-   },
-   {
-    "pick": 11,
     "id": "0004",
     "owner": "0004"
    },
    {
-    "pick": 12,
+    "pick": 9,
     "id": "0007",
     "owner": "0002"
+   },
+   {
+    "pick": 10,
+    "id": "0001",
+    "owner": "0001"
+   },
+   {
+    "pick": 11,
+    "id": "0002",
+    "owner": "0002"
+   },
+   {
+    "pick": 12,
+    "id": "0010",
+    "owner": "0010"
    }
   ]
  },
@@ -850,55 +850,40 @@
     "seed1"
    ],
    "sims": 20000,
-   "leagueAvg": 111.3,
-   "weeklySpread": 23.1,
+   "leagueAvg": 110.5,
+   "weeklySpread": 23.4,
    "note": "Each run plays out the remaining regular season with scores drawn around each team's estimated true average (season average pulled toward the league average) and applies the same seeding and tiebreak rules as the standings."
   },
   "teams": {
    "0001": {
-    "playoff": 89.3,
-    "bye": 6.7,
-    "seed1": 0.3,
-    "division": 13.2,
+    "playoff": 95.9,
+    "bye": 17.6,
+    "seed1": 0.0,
+    "division": 80.0,
     "seeds": [
-     0.3,
-     6.4,
-     6.5,
-     27.8,
-     28.1,
-     20.1,
-     10.7
+     0.0,
+     17.5,
+     62.4,
+     4.7,
+     5.7,
+     5.5,
+     4.1
     ],
-    "projW": 8.2,
-    "sosRank": 7,
+    "projW": 8.7,
+    "sosRank": 9,
     "ownGames": [
-     {
-      "week": 13,
-      "opp": "0009",
-      "winProb": 53,
-      "ifWin": [
-       98.2,
-       12.7,
-       0.6
-      ],
-      "ifLoss": [
-       79.3,
-       0.0,
-       0.0
-      ]
-     },
      {
       "week": 14,
       "opp": "0012",
-      "winProb": 70,
+      "winProb": 73,
       "ifWin": [
-       95.1,
-       9.5,
-       0.5
+       100.0,
+       24.0,
+       0.1
       ],
       "ifLoss": [
-       75.6,
-       0.3,
+       84.5,
+       0.0,
        0.0
       ]
      }
@@ -906,42 +891,30 @@
     "watch": {
      "playoff": [
       {
-       "week": 13,
-       "rootFor": "0007",
-       "against": "0003",
-       "swing": 14.9
-      },
-      {
        "week": 14,
        "rootFor": "0005",
        "against": "0003",
-       "swing": 11.3
-      },
-      {
-       "week": 14,
-       "rootFor": "0007",
-       "against": "0010",
-       "swing": 4.0
-      }
-     ],
-     "bye": [
-      {
-       "week": 13,
-       "rootFor": "0012",
-       "against": "0004",
-       "swing": 10.6
+       "swing": 6.6
       },
       {
        "week": 14,
        "rootFor": "0009",
        "against": "0004",
-       "swing": 9.0
-      },
+       "swing": 4.3
+      }
+     ],
+     "bye": [
       {
        "week": 14,
        "rootFor": "0011",
        "against": "0002",
-       "swing": 8.8
+       "swing": 68.7
+      },
+      {
+       "week": 14,
+       "rootFor": "0009",
+       "against": "0004",
+       "swing": 2.9
       }
      ],
      "seed1": []
@@ -949,48 +922,33 @@
    },
    "0002": {
     "playoff": 100.0,
-    "bye": 38.6,
-    "seed1": 9.7,
+    "bye": 78.0,
+    "seed1": 47.4,
     "division": 100.0,
     "seeds": [
-     9.7,
-     28.9,
-     61.4,
+     47.4,
+     30.6,
+     22.0,
      0.0,
      0.0,
      0.0,
      0.0
     ],
-    "projW": 9.4,
-    "sosRank": 11,
+    "projW": 9.7,
+    "sosRank": 12,
     "ownGames": [
-     {
-      "week": 13,
-      "opp": "0008",
-      "winProb": 68,
-      "ifWin": [
-       100.0,
-       53.9,
-       14.1
-      ],
-      "ifLoss": [
-       100.0,
-       5.5,
-       0.0
-      ]
-     },
      {
       "week": 14,
       "opp": "0011",
-      "winProb": 70,
+      "winProb": 75,
       "ifWin": [
        100.0,
-       53.0,
-       13.9
+       100.0,
+       63.5
       ],
       "ifLoss": [
        100.0,
-       5.4,
+       13.0,
        0.0
       ]
      }
@@ -999,89 +957,56 @@
      "playoff": [],
      "bye": [
       {
-       "week": 13,
+       "week": 14,
        "rootFor": "0012",
-       "against": "0004",
-       "swing": 30.1
-      },
-      {
-       "week": 13,
-       "rootFor": "0003",
-       "against": "0007",
-       "swing": 12.1
+       "against": "0001",
+       "swing": 12.9
       },
       {
        "week": 14,
        "rootFor": "0009",
        "against": "0004",
-       "swing": 29.9
+       "swing": 6.0
       }
      ],
      "seed1": [
       {
-       "week": 13,
-       "rootFor": "0003",
-       "against": "0007",
-       "swing": 18.1
-      },
-      {
-       "week": 13,
-       "rootFor": "0012",
-       "against": "0004",
-       "swing": 9.8
-      },
-      {
        "week": 14,
-       "rootFor": "0009",
-       "against": "0004",
-       "swing": 11.5
+       "rootFor": "0007",
+       "against": "0010",
+       "swing": 74.9
       }
      ]
     }
    },
    "0003": {
-    "playoff": 36.6,
-    "bye": 1.2,
-    "seed1": 0.1,
-    "division": 2.1,
+    "playoff": 60.8,
+    "bye": 0.0,
+    "seed1": 0.0,
+    "division": 0.0,
     "seeds": [
-     0.1,
-     1.1,
-     0.9,
-     12.8,
-     18.0,
-     3.7,
-     63.4
+     0.0,
+     0.0,
+     0.0,
+     35.6,
+     25.2,
+     0.0,
+     39.2
     ],
-    "projW": 7.9,
-    "sosRank": 3,
+    "projW": 8.6,
+    "sosRank": 8,
     "ownGames": [
-     {
-      "week": 13,
-      "opp": "0007",
-      "winProb": 35,
-      "ifWin": [
-       70.5,
-       3.4,
-       0.2
-      ],
-      "ifLoss": [
-       18.6,
-       0.0,
-       0.0
-      ]
-     },
      {
       "week": 14,
       "opp": "0005",
-      "winProb": 60,
+      "winProb": 63,
       "ifWin": [
-       53.4,
-       2.0,
-       0.1
+       96.5,
+       0.0,
+       0.0
       ],
       "ifLoss": [
-       11.4,
+       0.6,
        0.0,
        0.0
       ]
@@ -1090,129 +1015,83 @@
     "watch": {
      "playoff": [
       {
-       "week": 13,
-       "rootFor": "0005",
-       "against": "0010",
-       "swing": 19.8
+       "week": 14,
+       "rootFor": "0009",
+       "against": "0004",
+       "swing": 4.1
       },
       {
        "week": 14,
        "rootFor": "0012",
        "against": "0001",
-       "swing": 15.6
-      },
+       "swing": 3.2
+      }
+     ],
+     "bye": [],
+     "seed1": []
+    }
+   },
+   "0004": {
+    "playoff": 75.0,
+    "bye": 4.6,
+    "seed1": 0.0,
+    "division": 20.0,
+    "seeds": [
+     0.0,
+     4.6,
+     15.4,
+     32.7,
+     17.8,
+     4.6,
+     25.0
+    ],
+    "projW": 8.5,
+    "sosRank": 4,
+    "ownGames": [
+     {
+      "week": 14,
+      "opp": "0009",
+      "winProb": 52,
+      "ifWin": [
+       100.0,
+       8.8,
+       0.0
+      ],
+      "ifLoss": [
+       48.4,
+       0.0,
+       0.0
+      ]
+     }
+    ],
+    "watch": {
+     "playoff": [
       {
        "week": 14,
-       "rootFor": "0004",
-       "against": "0009",
-       "swing": 10.0
+       "rootFor": "0005",
+       "against": "0003",
+       "swing": 38.9
       }
      ],
      "bye": [
       {
-       "week": 13,
-       "rootFor": "0005",
-       "against": "0010",
-       "swing": 3.0
+       "week": 14,
+       "rootFor": "0011",
+       "against": "0002",
+       "swing": 18.0
       },
       {
        "week": 14,
-       "rootFor": "0010",
-       "against": "0007",
-       "swing": 3.4
+       "rootFor": "0012",
+       "against": "0001",
+       "swing": 10.8
       }
      ],
      "seed1": []
     }
    },
-   "0004": {
-    "playoff": 99.5,
-    "bye": 62.5,
-    "seed1": 24.7,
-    "division": 80.7,
-    "seeds": [
-     24.7,
-     37.8,
-     18.3,
-     8.7,
-     7.4,
-     2.7,
-     0.5
-    ],
-    "projW": 9.3,
-    "sosRank": 8,
-    "ownGames": [
-     {
-      "week": 13,
-      "opp": "0012",
-      "winProb": 73,
-      "ifWin": [
-       100.0,
-       76.5,
-       33.4
-      ],
-      "ifLoss": [
-       98.2,
-       24.6,
-       1.3
-      ]
-     },
-     {
-      "week": 14,
-      "opp": "0009",
-      "winProb": 56,
-      "ifWin": [
-       100.0,
-       85.3,
-       43.0
-      ],
-      "ifLoss": [
-       98.9,
-       33.4,
-       1.4
-      ]
-     }
-    ],
-    "watch": {
-     "playoff": [],
-     "bye": [
-      {
-       "week": 13,
-       "rootFor": "0008",
-       "against": "0002",
-       "swing": 26.4
-      },
-      {
-       "week": 13,
-       "rootFor": "0009",
-       "against": "0001",
-       "swing": 6.5
-      },
-      {
-       "week": 14,
-       "rootFor": "0011",
-       "against": "0002",
-       "swing": 24.7
-      }
-     ],
-     "seed1": [
-      {
-       "week": 13,
-       "rootFor": "0003",
-       "against": "0007",
-       "swing": 29.6
-      },
-      {
-       "week": 14,
-       "rootFor": "0010",
-       "against": "0007",
-       "swing": 29.6
-      }
-     ]
-    }
-   },
    "0005": {
-    "playoff": 0.9,
+    "playoff": 0.0,
     "bye": 0.0,
     "seed1": 0.0,
     "division": 0.0,
@@ -1221,34 +1100,19 @@
      0.0,
      0.0,
      0.0,
-     0.9,
      0.0,
-     99.1
+     0.0,
+     100.0
     ],
-    "projW": 6.8,
+    "projW": 6.4,
     "sosRank": 5,
     "ownGames": [
      {
-      "week": 13,
-      "opp": "0010",
-      "winProb": 39,
-      "ifWin": [
-       2.2,
-       0.0,
-       0.0
-      ],
-      "ifLoss": [
-       0.0,
-       0.0,
-       0.0
-      ]
-     },
-     {
       "week": 14,
       "opp": "0003",
-      "winProb": 40,
+      "winProb": 37,
       "ifWin": [
-       2.2,
+       0.0,
        0.0,
        0.0
       ],
@@ -1260,14 +1124,7 @@
      }
     ],
     "watch": {
-     "playoff": [
-      {
-       "week": 14,
-       "rootFor": "0012",
-       "against": "0001",
-       "swing": 2.7
-      }
-     ],
+     "playoff": [],
      "bye": [],
      "seed1": []
     }
@@ -1286,28 +1143,13 @@
      0.0,
      100.0
     ],
-    "projW": 3.1,
-    "sosRank": 12,
+    "projW": 3.5,
+    "sosRank": 11,
     "ownGames": [
-     {
-      "week": 13,
-      "opp": "0011",
-      "winProb": 53,
-      "ifWin": [
-       0.0,
-       0.0,
-       0.0
-      ],
-      "ifLoss": [
-       0.0,
-       0.0,
-       0.0
-      ]
-     },
      {
       "week": 14,
       "opp": "0008",
-      "winProb": 54,
+      "winProb": 55,
       "ifWin": [
        0.0,
        0.0,
@@ -1328,92 +1170,46 @@
    },
    "0007": {
     "playoff": 100.0,
-    "bye": 67.3,
-    "seed1": 52.3,
-    "division": 73.6,
+    "bye": 63.1,
+    "seed1": 15.8,
+    "division": 63.2,
     "seeds": [
-     52.3,
-     15.0,
-     6.3,
-     16.2,
-     6.5,
-     3.7,
+     15.8,
+     47.3,
+     0.2,
+     8.9,
+     19.3,
+     8.6,
      0.0
     ],
-    "projW": 9.3,
+    "projW": 8.6,
     "sosRank": 6,
     "ownGames": [
      {
-      "week": 13,
-      "opp": "0003",
-      "winProb": 65,
-      "ifWin": [
-       100.0,
-       76.0,
-       69.6
-      ],
-      "ifLoss": [
-       100.0,
-       50.7,
-       19.6
-      ]
-     },
-     {
       "week": 14,
       "opp": "0010",
-      "winProb": 65,
+      "winProb": 63,
       "ifWin": [
        100.0,
-       93.1,
-       76.3
+       99.7,
+       24.9
       ],
       "ifLoss": [
        100.0,
-       19.2,
-       7.5
+       0.0,
+       0.0
       ]
      }
     ],
     "watch": {
      "playoff": [],
-     "bye": [
-      {
-       "week": 13,
-       "rootFor": "0005",
-       "against": "0010",
-       "swing": 19.8
-      },
-      {
-       "week": 13,
-       "rootFor": "0008",
-       "against": "0002",
-       "swing": 9.5
-      },
-      {
-       "week": 14,
-       "rootFor": "0009",
-       "against": "0004",
-       "swing": 11.7
-      }
-     ],
+     "bye": [],
      "seed1": [
-      {
-       "week": 13,
-       "rootFor": "0008",
-       "against": "0002",
-       "swing": 13.0
-      },
-      {
-       "week": 14,
-       "rootFor": "0009",
-       "against": "0004",
-       "swing": 13.6
-      },
       {
        "week": 14,
        "rootFor": "0011",
        "against": "0002",
-       "swing": 10.8
+       "swing": 62.4
       }
      ]
     }
@@ -1432,28 +1228,13 @@
      0.0,
      100.0
     ],
-    "projW": 3.8,
-    "sosRank": 9,
+    "projW": 3.5,
+    "sosRank": 10,
     "ownGames": [
-     {
-      "week": 13,
-      "opp": "0002",
-      "winProb": 32,
-      "ifWin": [
-       0.0,
-       0.0,
-       0.0
-      ],
-      "ifLoss": [
-       0.0,
-       0.0,
-       0.0
-      ]
-     },
      {
       "week": 14,
       "opp": "0006",
-      "winProb": 46,
+      "winProb": 45,
       "ifWin": [
        0.0,
        0.0,
@@ -1473,48 +1254,33 @@
     }
    },
    "0009": {
-    "playoff": 87.2,
-    "bye": 0.6,
+    "playoff": 80.6,
+    "bye": 0.0,
     "seed1": 0.0,
-    "division": 6.0,
+    "division": 0.0,
     "seeds": [
      0.0,
-     0.6,
-     5.4,
-     4.1,
-     11.6,
-     65.5,
-     12.8
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     80.6,
+     19.4
     ],
-    "projW": 6.9,
-    "sosRank": 1,
+    "projW": 6.5,
+    "sosRank": 3,
     "ownGames": [
-     {
-      "week": 13,
-      "opp": "0001",
-      "winProb": 47,
-      "ifWin": [
-       91.9,
-       1.3,
-       0.0
-      ],
-      "ifLoss": [
-       83.1,
-       0.0,
-       0.0
-      ]
-     },
      {
       "week": 14,
       "opp": "0004",
-      "winProb": 44,
+      "winProb": 48,
       "ifWin": [
-       93.9,
-       1.4,
+       90.6,
+       0.0,
        0.0
       ],
       "ifLoss": [
-       82.0,
+       71.2,
        0.0,
        0.0
       ]
@@ -1523,22 +1289,22 @@
     "watch": {
      "playoff": [
       {
-       "week": 13,
-       "rootFor": "0007",
-       "against": "0003",
-       "swing": 21.2
-      },
-      {
        "week": 14,
        "rootFor": "0005",
        "against": "0003",
-       "swing": 14.4
+       "swing": 30.9
       },
       {
        "week": 14,
        "rootFor": "0007",
        "against": "0010",
-       "swing": 7.3
+       "swing": 22.1
+      },
+      {
+       "week": 14,
+       "rootFor": "0001",
+       "against": "0012",
+       "swing": 6.7
       }
      ],
      "bye": [],
@@ -1546,48 +1312,33 @@
     }
    },
    "0010": {
-    "playoff": 86.5,
-    "bye": 23.2,
-    "seed1": 12.9,
-    "division": 24.4,
+    "playoff": 87.7,
+    "bye": 36.8,
+    "seed1": 36.7,
+    "division": 36.8,
     "seeds": [
-     12.9,
-     10.2,
-     1.2,
-     30.3,
-     27.5,
-     4.4,
-     13.5
+     36.7,
+     0.0,
+     0.0,
+     18.2,
+     31.9,
+     0.8,
+     12.3
     ],
-    "projW": 9.0,
-    "sosRank": 4,
+    "projW": 9.4,
+    "sosRank": 1,
     "ownGames": [
-     {
-      "week": 13,
-      "opp": "0005",
-      "winProb": 61,
-      "ifWin": [
-       98.0,
-       35.8,
-       21.2
-      ],
-      "ifLoss": [
-       69.0,
-       3.8,
-       0.2
-      ]
-     },
      {
       "week": 14,
       "opp": "0007",
-      "winProb": 35,
+      "winProb": 37,
       "ifWin": [
        100.0,
-       66.3,
-       37.0
+       100.0,
+       99.9
       ],
       "ifLoss": [
-       79.3,
+       80.6,
        0.0,
        0.0
       ]
@@ -1596,52 +1347,26 @@
     "watch": {
      "playoff": [
       {
-       "week": 13,
-       "rootFor": "0007",
-       "against": "0003",
-       "swing": 13.4
-      },
-      {
-       "week": 13,
+       "week": 14,
        "rootFor": "0009",
-       "against": "0001",
-       "swing": 4.9
+       "against": "0004",
+       "swing": 23.8
       },
       {
        "week": 14,
        "rootFor": "0005",
        "against": "0003",
-       "swing": 13.5
-      }
-     ],
-     "bye": [
-      {
-       "week": 13,
-       "rootFor": "0003",
-       "against": "0007",
-       "swing": 5.6
+       "swing": 19.6
       },
       {
        "week": 14,
-       "rootFor": "0011",
-       "against": "0002",
-       "swing": 2.9
-      }
-     ],
-     "seed1": [
-      {
-       "week": 13,
        "rootFor": "0012",
-       "against": "0004",
-       "swing": 12.5
-      },
-      {
-       "week": 14,
-       "rootFor": "0009",
-       "against": "0004",
-       "swing": 15.9
+       "against": "0001",
+       "swing": 16.7
       }
-     ]
+     ],
+     "bye": [],
+     "seed1": []
     }
    },
    "0011": {
@@ -1658,28 +1383,13 @@
      0.0,
      100.0
     ],
-    "projW": 5.8,
-    "sosRank": 10,
+    "projW": 5.3,
+    "sosRank": 7,
     "ownGames": [
-     {
-      "week": 13,
-      "opp": "0006",
-      "winProb": 47,
-      "ifWin": [
-       0.0,
-       0.0,
-       0.0
-      ],
-      "ifLoss": [
-       0.0,
-       0.0,
-       0.0
-      ]
-     },
      {
       "week": 14,
       "opp": "0002",
-      "winProb": 30,
+      "winProb": 25,
       "ifWin": [
        0.0,
        0.0,
@@ -1712,28 +1422,13 @@
      0.0,
      100.0
     ],
-    "projW": 3.6,
+    "projW": 4.3,
     "sosRank": 2,
     "ownGames": [
      {
-      "week": 13,
-      "opp": "0004",
-      "winProb": 27,
-      "ifWin": [
-       0.0,
-       0.0,
-       0.0
-      ],
-      "ifLoss": [
-       0.0,
-       0.0,
-       0.0
-      ]
-     },
-     {
       "week": 14,
       "opp": "0001",
-      "winProb": 30,
+      "winProb": 27,
       "ifWin": [
        0.0,
        0.0,
@@ -2258,39 +1953,51 @@
    124.8,
    "0010",
    131.6
-  ]
- ],
- "upcoming": [
+  ],
   [
    13,
    "0009",
-   "0001"
+   126.1,
+   "0001",
+   146.0
   ],
   [
    13,
    "0012",
-   "0004"
+   84.1,
+   "0004",
+   78.0
   ],
   [
    13,
    "0005",
-   "0010"
+   81.2,
+   "0010",
+   106.5
   ],
   [
    13,
    "0007",
-   "0003"
+   102.1,
+   "0003",
+   118.1
   ],
   [
    13,
    "0002",
-   "0008"
+   159.0,
+   "0008",
+   64.3
   ],
   [
    13,
    "0006",
-   "0011"
-  ],
+   87.9,
+   "0011",
+   59.4
+  ]
+ ],
+ "upcoming": [
   [
    14,
    "0002",
@@ -2437,7 +2144,7 @@
   "Picks 7-12 are projected by seed until the playoffs are played."
  ],
  "prevDraftOrder": {
-  "week": 11,
+  "week": 12,
   "order": [
    "0011",
    "0008",
@@ -2445,120 +2152,120 @@
    "0005",
    "0012",
    "0003",
-   "0001",
    "0009",
+   "0001",
    "0010",
+   "0002",
    "0004",
-   "0007",
-   "0002"
+   "0007"
   ]
  },
  "prev": {
-  "week": 11,
+  "week": 12,
   "teams": {
-   "0002": {
+   "0007": {
     "rank": 1,
     "seed": 1,
-    "pwrRank": 6,
-    "pwr": 36.15,
-    "allPlayW": 55,
-    "playoff": 100.0,
-    "bye": 61.9,
-    "division": 100.0,
-    "seed1": 36.5,
-    "seed6": 0.0
-   },
-   "0007": {
-    "rank": 2,
-    "seed": 2,
     "pwrRank": 1,
-    "pwr": 43.17,
-    "allPlayW": 89,
-    "playoff": 99.5,
-    "bye": 52.2,
-    "division": 67.9,
-    "seed1": 28.0,
-    "seed6": 7.8
+    "pwr": 44.34,
+    "allPlayW": 100,
+    "playoff": 100.0,
+    "bye": 67.3,
+    "division": 73.6,
+    "seed1": 52.3,
+    "seed6": 3.7
    },
    "0004": {
-    "rank": 3,
-    "seed": 3,
+    "rank": 2,
+    "seed": 2,
     "pwrRank": 3,
-    "pwr": 38.29,
-    "allPlayW": 87,
-    "playoff": 99.3,
-    "bye": 49.4,
-    "division": 70.1,
-    "seed1": 22.9,
-    "seed6": 5.1
+    "pwr": 39.49,
+    "allPlayW": 93,
+    "playoff": 99.5,
+    "bye": 62.5,
+    "division": 80.7,
+    "seed1": 24.7,
+    "seed6": 2.7
    },
    "0010": {
-    "rank": 4,
+    "rank": 3,
     "seed": 4,
     "pwrRank": 5,
-    "pwr": 36.43,
-    "allPlayW": 72,
-    "playoff": 80.0,
-    "bye": 18.4,
-    "division": 26.4,
-    "seed1": 8.7,
-    "seed6": 5.2
+    "pwr": 37.83,
+    "allPlayW": 82,
+    "playoff": 86.5,
+    "bye": 23.2,
+    "division": 24.4,
+    "seed1": 12.9,
+    "seed6": 4.4
    },
-   "0009": {
-    "rank": 5,
-    "seed": 5,
-    "pwrRank": 4,
-    "pwr": 38.16,
-    "allPlayW": 78,
-    "playoff": 86.0,
-    "bye": 8.7,
-    "division": 16.0,
-    "seed1": 2.7,
-    "seed6": 42.1
+   "0002": {
+    "rank": 4,
+    "seed": 3,
+    "pwrRank": 7,
+    "pwr": 35.89,
+    "allPlayW": 57,
+    "playoff": 100.0,
+    "bye": 38.6,
+    "division": 100.0,
+    "seed1": 9.7,
+    "seed6": 0.0
    },
    "0001": {
-    "rank": 6,
-    "seed": 6,
+    "rank": 5,
+    "seed": 5,
     "pwrRank": 2,
-    "pwr": 39.71,
-    "allPlayW": 78,
-    "playoff": 88.2,
-    "bye": 6.2,
-    "division": 14.0,
-    "seed1": 0.9,
-    "seed6": 25.4
+    "pwr": 41.27,
+    "allPlayW": 86,
+    "playoff": 89.3,
+    "bye": 6.7,
+    "division": 13.2,
+    "seed1": 0.3,
+    "seed6": 20.1
    },
    "0003": {
-    "rank": 7,
+    "rank": 6,
     "seed": null,
-    "pwrRank": 7,
-    "pwr": 35.36,
-    "allPlayW": 70,
-    "playoff": 43.9,
-    "bye": 3.1,
-    "division": 5.6,
-    "seed1": 0.4,
-    "seed6": 13.9
+    "pwrRank": 6,
+    "pwr": 36.31,
+    "allPlayW": 75,
+    "playoff": 36.6,
+    "bye": 1.2,
+    "division": 2.1,
+    "seed1": 0.1,
+    "seed6": 3.7
+   },
+   "0009": {
+    "rank": 7,
+    "seed": 6,
+    "pwrRank": 4,
+    "pwr": 38.19,
+    "allPlayW": 85,
+    "playoff": 87.2,
+    "bye": 0.6,
+    "division": 6.0,
+    "seed1": 0.0,
+    "seed6": 65.5
    },
    "0005": {
     "rank": 8,
     "seed": null,
     "pwrRank": 8,
-    "pwr": 28.78,
-    "allPlayW": 59,
-    "playoff": 2.7,
+    "pwr": 29.65,
+    "allPlayW": 63,
+    "playoff": 0.9,
     "bye": 0.0,
     "division": 0.0,
     "seed1": 0.0,
-    "seed6": 0.4
+    "seed6": 0.0
    },
    "0011": {
     "rank": 9,
     "seed": null,
     "pwrRank": 9,
-    "pwr": 28.04,
+    "pwr": 27.8,
     "allPlayW": 24,
-    "playoff": 0.4,
+    "playoff": 0.0,
     "bye": 0.0,
     "division": 0.0,
     "seed1": 0.0,
@@ -2569,7 +2276,7 @@
     "seed": null,
     "pwrRank": 11,
     "pwr": 24.14,
-    "allPlayW": 29,
+    "allPlayW": 30,
     "playoff": 0.0,
     "bye": 0.0,
     "division": 0.0,
@@ -2580,8 +2287,8 @@
     "rank": 11,
     "seed": null,
     "pwrRank": 10,
-    "pwr": 26.42,
-    "allPlayW": 53,
+    "pwr": 26.14,
+    "allPlayW": 56,
     "playoff": 0.0,
     "bye": 0.0,
     "division": 0.0,
@@ -2592,8 +2299,8 @@
     "rank": 12,
     "seed": null,
     "pwrRank": 12,
-    "pwr": 23.28,
-    "allPlayW": 30,
+    "pwr": 23.81,
+    "allPlayW": 39,
     "playoff": 0.0,
     "bye": 0.0,
     "division": 0.0,
@@ -2602,7 +2309,7 @@
    }
   }
  },
- "fetched": "2026-12-07T17:46:48+00:00",
+ "fetched": "2026-12-08T05:41:34+00:00",
  "champ": {
   "f": "0009",
   "year": 2025

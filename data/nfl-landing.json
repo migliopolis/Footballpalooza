@@ -1,14 +1,14 @@
 {
  "source": "NFL Mock Draft Database",
  "url": "https://www.nflmockdraftdatabase.com/mock-drafts/2027/consensus-mock-draft-2027",
- "asOf": "2026-12-07",
+ "asOf": "2026-12-08",
  "note": "Projected NFL landing spot per rookie. consensus = the team at his pick in the 1-week consensus mock (round 1); recent = the team holding his median pick in mocks from the last two weeks (Tankathon order); most = the team he is most often mocked to.",
  "players": {
   "Jeremiah Smith": {
    "team": "LAC",
    "pick": 1,
    "basis": "consensus",
-   "mocks": 4,
+   "mocks": 2,
    "mostMocked": "LAC"
   },
   "Jadan Baugh": {
@@ -22,14 +22,14 @@
    "team": "TB",
    "pick": 9,
    "basis": "consensus",
-   "mocks": 6,
+   "mocks": 4,
    "mostMocked": "TB"
   },
   "Drew Mestemaker": {
    "team": "MIA",
    "pick": 2,
    "basis": "consensus",
-   "mocks": 4,
+   "mocks": 2,
    "mostMocked": "MIA"
   },
   "Ahmad Hardy": {
@@ -43,7 +43,7 @@
    "team": "ARI",
    "pick": 7,
    "basis": "consensus",
-   "mocks": 5,
+   "mocks": 4,
    "mostMocked": "CLE"
   },
   "Kewan Lacy": {
@@ -57,7 +57,7 @@
    "team": "NYJ",
    "pick": 4,
    "basis": "consensus",
-   "mocks": 5,
+   "mocks": 3,
    "mostMocked": "NYJ"
   },
   "KJ Duff": {
@@ -78,8 +78,8 @@
    "team": "WSH",
    "pick": 15,
    "basis": "consensus",
-   "mocks": 7,
-   "mostMocked": "KC"
+   "mocks": 6,
+   "mostMocked": "LV"
   },
   "Nate Frazier": {
    "team": "PHI",
@@ -99,14 +99,14 @@
    "team": "ATL",
    "pick": 6,
    "basis": "consensus",
-   "mocks": 7,
+   "mocks": 5,
    "mostMocked": "ARI"
   },
   "Trey'Dez Green": {
    "team": "DET",
    "pick": 27,
    "basis": "consensus",
-   "mocks": 10,
+   "mocks": 8,
    "mostMocked": "CAR"
   },
   "Ryan Wingo": {
@@ -243,7 +243,7 @@
    "mostMocked": "CLE"
   },
   "LaNorris Sellers": {
-   "team": "CLE",
+   "team": "DAL",
    "pick": 20,
    "basis": "recent",
    "mocks": 5,
@@ -306,11 +306,11 @@
    "mostMocked": "MIN"
   },
   "Wayshawn Parker": {
-   "team": "SEA",
+   "team": "JAX",
    "pick": null,
    "basis": "most",
    "mocks": 0,
-   "mostMocked": "SEA"
+   "mostMocked": "JAX"
   },
   "Omarion Miller": {
    "team": "LV",
@@ -341,11 +341,11 @@
    "mostMocked": "MIN"
   },
   "DeSean Bishop": {
-   "team": "CLE",
+   "team": "PHI",
    "pick": null,
    "basis": "most",
    "mocks": 0,
-   "mostMocked": "CLE"
+   "mostMocked": "PHI"
   },
   "Quintrevion Wisner": {
    "team": "JAX",

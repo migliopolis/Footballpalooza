@@ -181,15 +181,6 @@
    "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
   },
   {
-   "mfl": "16804",
-   "mflName": "Austin Reed",
-   "pos": "QB",
-   "team": "FA",
-   "fbp": null,
-   "espn": "4368343",
-   "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
-  },
-  {
    "mfl": "15696",
    "mflName": "Bailey Zappe",
    "pos": "QB",
@@ -703,12 +694,30 @@
    "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
   },
   {
+   "mfl": "17069",
+   "mflName": "Jaydon Blue",
+   "pos": "RB",
+   "team": "PHI",
+   "fbp": null,
+   "espn": "4685279",
+   "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
+  },
+  {
    "mfl": "14017",
    "mflName": "Jeffery Wilson",
    "pos": "RB",
    "team": "MIA",
    "fbp": null,
    "espn": "3122976",
+   "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
+  },
+  {
+   "mfl": "15262",
+   "mflName": "Jermar Jefferson",
+   "pos": "RB",
+   "team": "ARI",
+   "fbp": null,
+   "espn": "4374033",
    "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
   },
   {
@@ -1438,15 +1447,6 @@
    "team": "FA",
    "fbp": null,
    "espn": "15795",
-   "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
-  },
-  {
-   "mfl": "14847",
-   "mflName": "Devin Duvernay",
-   "pos": "WR",
-   "team": "FA",
-   "fbp": null,
-   "espn": "4039050",
    "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
   },
   {
