@@ -1,7 +1,6 @@
 ---
 title: Spit on that thang: Hauk Tua still alive
 kicker: Week 13 recap
-draft: yes
 author: sal
 season: 2026
 week: 13
@@ -38,19 +37,23 @@ It wasn't enough, and that's the painful part. Justin Herbert, back from his con
 
 The defending champions started the season 5-1-1. They've gone 1-5 since, with three straight losses, and they're 6-6-1. They still hold the 6 seed on all-play wins, and the computer still has them at 81%, down from 87%. But it isn't in their hands. If Hauk Tua lose, Mailing are in. If Hauk Tua win, one of the 8-5 teams gets pushed down into the race for the 6 seed, and it comes down to all-play wins. Fully Cooked have 95 and Thots 96 to Mailing's 94. FROBOT have 106, and if they're the team pushed down, Mailing are out. Mailing play at Fully Cooked on Sunday, and they'll be watching the Magi.
 
-## The late risers
+For Thots, it's four straight wins after three straight losses had them at 4-5. Rome Odunze scored 29.9, Matthew Golden 25.6 and Christian McCaffrey 24.8. With Fully Cooked's loss, Thots lead the West on points, 1,634.3 to 1,597.1, and their chances at the division went from 13% to 80%.
+
+## Hold Timers keep rising
 
 ### Hold Timers 106.5, The Fist of the Magi 81.2
 
-Hold Timers were 2-3 after five weeks. They've gone 7-1 since. Bo Nix completed 23 of 27 passes for 258 yards and three touchdowns, 22.4, and Drake London had 22.8. They left 22.9 from Keenan Allen and 19.0 from the Bears defense on the bench and won by 25.3 anyway.
+Hold Timers were 2-3 after five weeks. They've gone 7-1 since. Bo Nix completed 23 of 27 passes for 258 yards and three touchdowns, 22.4, and Drake London had 22.8. The Seahawks defense added 16.0. They left 22.9 from Keenan Allen and 19.0 from the Bears defense on the bench and won by 25.3 anyway.
 
 They're 9-4, with four straight wins, and they lead the Central by a game over FROBOT and Hauk Tua. They have more points than Bullish, so they're the 1 seed. Win at FROBOT on Sunday, and they have the division, a bye and, 99.9% of the time, the 1 seed. Lose, and they're at 81%, probably a wild card. The Magi are out.
 
+## Fully Cooked slip
+
 ### Sour Grapes 84.1, Fully Cooked 78.0
 
-Thots lost three straight in the middle of the season and fell to 4-5. They've won four straight since. They didn't even need to beat Fully Cooked this week, because Sour Grapes did it for them. Fully Cooked scored 78.0, their lowest of the season. George Pickens, Malik Nabers and Nico Collins scored 14.5 between them, and Joe Milton's 9.8 started while Patrick Mahomes scored 13.2 on the bench. Josh Downs led 3-9 Sour Grapes with 17.8.
+Fully Cooked were the 2 seed and 73% favorites against a 3-9 team. They scored 78.0, their lowest of the season. George Pickens, Malik Nabers and Nico Collins scored 14.5 between them, and Joe Milton's 9.8 started while Patrick Mahomes scored 13.2 on the bench. Their best possible lineup, 93.3, would have won. Josh Downs led Sour Grapes with 17.8.
 
-Thots and Fully Cooked are both 8-5, and Thots lead the West on points, 1,634.3 to 1,597.1. In Thots' win over Mailing, Rome Odunze scored 29.9, Matthew Golden 25.6 and Christian McCaffrey 24.8. Thots' chances at the West went from 13% to 80%. Fully Cooked's went from 81% to 20%, and their bye odds from 63% to 5%. They're still 100% in with a win over Mailing.
+Fully Cooked's chances at the West went from 81% to 20%, and their bye odds from 63% to 5%. They're still 100% in with a win over Mailing on Sunday, and 48% with a loss.
 
 ## Bullish, a win from a bye
 
