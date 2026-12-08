@@ -10,9 +10,9 @@ focus: 53% 4%
 caption: Brock Purdy, 308 yards and four touchdowns for Hauk Tua against FROBOT
 credit: USA TODAY Sports
 share: assets/columns/2026-week-13-recap-purdy-share.jpg
-teaser: Hauk Tua traded Jahmyr Gibbs and Justin Jefferson, watched them score 64.4 points for other teams, and beat FROBOT anyway. Now one win puts them in. Mailing's title defense is in trouble, Hold Timers and Thots lead their divisions, and Bullish are a win from a bye.
+teaser: Hauk Tua traded Jahmyr Gibbs and Justin Jefferson, watched them score 64.4 points for other teams, and beat FROBOT anyway. Now a win almost certainly puts them in. Mailing's title defense is in trouble, Hold Timers and Thots lead their divisions, and Bullish are a win from a bye.
 ---
-In the last week, Hauk Tua traded Jahmyr Gibbs and Justin Jefferson. On Sunday, Gibbs scored 23.5 points for Bullish on da Bears and Jefferson scored 40.9 for Mailing It In. That's 64.4 points from two players Hauk Tua don't have anymore. Hauk Tua beat MR. FROBOT by 16 anyway, and now a win over the Magi on Sunday would put them in the playoffs.
+In the last week, Hauk Tua traded Jahmyr Gibbs and Justin Jefferson. On Sunday, Gibbs scored 23.5 points for Bullish on da Bears and Jefferson scored 40.9 for Mailing It In. That's 64.4 points from two players Hauk Tua don't have anymore. Hauk Tua beat MR. FROBOT by 16 anyway, and now a win over the Magi on Sunday would almost certainly put them in the playoffs.
 
 ## Hauk Tua aren't done
 
@@ -22,7 +22,7 @@ Brock Purdy was part of what Hauk Tua got for Gibbs. On Sunday he went 25 of 34 
 
 FROBOT came in with six straight wins and three new players from the deadline, and they were 65% favorites. DeVonta Smith caught a touchdown in his first FROBOT game, 16.0. CeeDee Lamb had 20.9 and Bucky Irving 20.8. Joe Burrow threw for 306 yards with no touchdowns, 10.2. Their best possible lineup was 113.0, so it wasn't a lineup mistake. Hauk Tua were just better.
 
-That's three straight wins for Hauk Tua, and they're 8-5. Here's why they aren't done. The 6 seed is out of reach, since Mailing lead them in all-play wins, 94 to 83. But seeds 4 and 5 go to the two best records outside the division winners. Beat the Magi, and Hauk Tua are 9-5, and 9-5 gets a wild card. There's one catch. If FROBOT, Fully Cooked and Thots & Players also win, three teams finish 9-5 for two wild cards, and it goes to total points. Hauk Tua lead Hold Timers there by 8.7.
+That's three straight wins for Hauk Tua, and they're 8-5. Here's why they aren't done. The 6 seed is all but out of reach, since Mailing lead them in all-play wins, 94 to 83. But seeds 4 and 5 go to the two best records outside the division winners. Beat the Magi, and Hauk Tua are 9-5, and 9-5 almost always gets a wild card. There's one catch, and it can knock them out. If FROBOT, Fully Cooked and Thots & Players also win, FROBOT take the Central on points, and three teams finish 9-5 for two wild cards: Hauk Tua, Hold Timers and whichever of Fully Cooked and Thots doesn't win the West. It goes to total points. The West team should stay ahead, so it comes down to Hauk Tua and Hold Timers, and Hauk Tua lead by 8.7. If Hold Timers outscore Hauk Tua by more than 8.7 on Sunday, Hauk Tua win and miss the playoffs.
 
 The computer has Hauk Tua at 61%, up from 37% a week ago. They're 96.5% with a win and 0.6% with a loss. When I said last week that you don't trade the MVP front-runner in December if you like your chances, I didn't figure on Purdy.
 
@@ -36,7 +36,7 @@ Mailing traded for Jefferson to win this game, and he gave them everything. He w
 
 It wasn't enough, and that's the painful part. Justin Herbert, back from his concussion, threw two interceptions and scored 5.0. Tommy DeVito scored 21.7 on the bench. Jaxon Smith-Njigba had 5.2. Mailing's best possible lineup was 149.3. Thots scored 146.0.
 
-The defending champions started the season 5-1-1. They've gone 1-5 since, with three straight losses, and they're 6-6-1. They still hold the 6 seed on all-play wins, and the computer still has them at 81%, down from 87%. But it isn't in their hands. If Hauk Tua lose, Mailing are in. If Hauk Tua win, one of the 8-5 teams gets pushed down into the race for the 6 seed, and it comes down to all-play wins. Fully Cooked have 95 and Thots 96 to Mailing's 94. FROBOT have 106, and if they're the team pushed down, Mailing are out. Mailing play at Fully Cooked on Sunday, and they'll be watching the Magi.
+The defending champions started the season 5-1-1. They've gone 1-5 since, with three straight losses, and they're 6-6-1. They still hold the 6 seed on all-play wins, and the computer still has them at 81%, down from 87%. But it isn't in their hands. If Hauk Tua lose, Mailing are almost certainly in. If Hauk Tua win, one of the 8-5 teams gets pushed down into the race for the 6 seed, and it comes down to all-play wins. Fully Cooked have 95 and Thots 96 to Mailing's 94. FROBOT have 106, and if they're the team pushed down, Mailing are out. Mailing play at Fully Cooked on Sunday, and they'll be watching the Magi.
 
 For Thots, it's four straight wins after three straight losses had them at 4-5. Rome Odunze scored 29.9, Matthew Golden 25.6 and Christian McCaffrey 24.8. With Fully Cooked's loss, Thots lead the West on points, 1,634.3 to 1,597.1, and their chances at the division went from 13% to 80%.
 
@@ -89,3 +89,18 @@ On the Rookie Team, Eli Raridon's 14.1 put him in at tight end over Kenyon Sadiq
 Hauk Tua at The Fist of the Magi. Mailing It In at Fully Cooked. Hold Timers at MR. FROBOT. Bullish at Wholey Club. Sour Grapes at Thots & Players. JCC at Son of Tinactin, for picks 2 and 3. I'll have the preview Wednesday.
 
 *Numbers are through Week 13, from the league hub's standings, playoff simulation, draft order and awards as of Monday night. Seeding rules from the by-laws. Stat lines from nflverse.*
+
+
+**Correction, Dec 8:** An earlier version of this article said a win over the Magi would put Hauk Tua in the playoffs, and that a Hauk Tua loss would put Mailing It In in. Neither is guaranteed.
+
+Hauk Tua can win and miss: if FROBOT, Fully Cooked and Thots & Players also win, Hauk Tua and Hold Timers are left on total points for the last wild card, and Hold Timers would need to outscore Hauk Tua by more than 8.7. The computer has that happening in about 3% of the simulations where Hauk Tua win.
+
+Mailing can miss even if Hauk Tua lose: if Fully Cooked or Thots & Players also lose and fall behind Hauk Tua on total points, that team drops into the race for the 6 seed, and it can finish with more all-play wins than Mailing. That's about 1 in 1,000.
+
+The article has been corrected. Here's what changed:
+
+- Teaser: <del>Now one win puts them in.</del> <ins>Now a win almost certainly puts them in.</ins>
+- Opening: <del>a win over the Magi on Sunday would put them in the playoffs.</del> <ins>a win over the Magi on Sunday would almost certainly put them in the playoffs.</ins>
+- Hauk Tua aren't done: <del>The 6 seed is out of reach</del> <ins>The 6 seed is all but out of reach</ins>
+- Hauk Tua aren't done: <del>9-5 gets a wild card. There's one catch.</del> <ins>9-5 almost always gets a wild card. There's one catch, and it can knock them out.</ins> The rest of that paragraph now names the three teams and adds: <ins>If Hold Timers outscore Hauk Tua by more than 8.7 on Sunday, Hauk Tua win and miss the playoffs.</ins>
+- Mailing's defense in trouble: <del>If Hauk Tua lose, Mailing are in.</del> <ins>If Hauk Tua lose, Mailing are almost certainly in.</ins>

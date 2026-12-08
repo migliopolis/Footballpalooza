@@ -915,6 +915,8 @@ details.all summary small{color:var(--muted);font-weight:400;margin-left:6px}
 .col-body{font-family:Georgia,'Times New Roman',serif;font-size:1.06rem;line-height:1.65}
 .col-body h2{font:700 1.3rem var(--display);text-transform:uppercase;margin:28px 0 8px}
 .col-body h3{font:700 1rem var(--body);margin:20px 0 4px}
+.col-body del{color:var(--muted);text-decoration-thickness:1px}
+.col-body ins{text-decoration:none;background:var(--sky-soft);padding:0 2px;border-radius:3px}
 .col-body p{margin:0 0 14px}
 .col-body ul{padding-left:20px;margin:0 0 14px}
 .col-body li{margin:4px 0}
