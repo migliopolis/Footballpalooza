@@ -3596,6 +3596,7 @@ html.lb-open{overflow:hidden}
 /* Press Box: breaking news tag (columns with breaking: yes, for two days) */
 .col-brk{display:inline-block;font:700 .62rem var(--body);letter-spacing:.07em;text-transform:uppercase;color:#fff;background:var(--red);border-radius:3px;padding:2px 6px;margin:0 6px 3px 0;vertical-align:middle;animation:col-brk 1.6s ease-in-out 3}
 .col-kick .col-brk{margin-bottom:0}
+.col-draft{display:inline-block;align-self:flex-start;font:700 .62rem var(--body);letter-spacing:.07em;text-transform:uppercase;color:#fff;background:#9a6a00;border-radius:3px;padding:2px 6px;margin:0 6px 3px 0;vertical-align:middle}
 .tk-brk{font:700 .66em var(--body);letter-spacing:.06em;text-transform:uppercase;color:#fff;background:var(--red);border-radius:3px;padding:1px 5px;margin-right:6px}
 @keyframes col-brk{50%{opacity:.55}}
 @media (prefers-reduced-motion:reduce){.col-brk{animation:none}}

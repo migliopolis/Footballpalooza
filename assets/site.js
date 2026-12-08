@@ -3,7 +3,7 @@
 (() => {
   // Site version shown in the header. Add 0.0001 with every push Paul approves (see claude/github-push-setup.md),
   // and update the matching ?v= stamps on the script and stylesheet links in index.html so phones fetch fresh files.
-  const VERSION = '0.0334';
+  const VERSION = '0.0335';
   window.FBP = Object.assign(window.FBP || {}, { version: VERSION });
   // Share button in the header: the phone's own share sheet (Web Share API) for the page you're on;
   // where there's no share sheet (most desktop browsers), copy the link instead
@@ -552,13 +552,14 @@ window.FBP = Object.assign(window.FBP || {}, { champChip: id => champChip(id), c
   function navPrev() { return typeof navStack !== 'undefined' && navStack.length > 1; }
   function pageColumn(slug) {
     if (!state.columns) { loadColumns(); return '<p class="loading">Loading the column…</p>'; }
-    const C = state.columns.columns, c = C.find(x => x.slug === slug) || C[0];
+    const C = state.columns.columns, D = state.columns.drafts || [];
+    const draft = D.find(x => x.slug === slug), c = draft || C.find(x => x.slug === slug) || C[0];
     if (!c) return '<p class="error">No column yet.</p>';
     const a = state.columns.columnists[c.author] || { name: c.author };
     const more = C.filter(x => x.slug !== c.slug).slice(0, 6);
     return `<article class="col-page">
-      ${navPrev() ? '<a class="col-back" href="#press" data-nav-back>← Back</a>' : '<a class="col-back" href="#press">← Press Box</a>'}
-      <p class="col-kick">${brkTag(c)}From the press box · ${esc(c.kicker)}</p>
+      ${navPrev() ? `<a class="col-back" href="${draft ? '#beta/columns' : '#press'}" data-nav-back>← Back</a>` : draft ? '<a class="col-back" href="#beta/columns">← Beta</a>' : '<a class="col-back" href="#press">← Press Box</a>'}
+      <p class="col-kick">${draft ? '<span class="col-draft">Draft</span>' : brkTag(c)}From the press box · ${esc(c.kicker)}</p>
       <h1 class="col-h1">${esc(c.title)}</h1>
       ${c.image ? `<figure class="col-hero"><img src="${esc(c.image)}" alt="${esc(c.caption || '')}"${colPos(c)}>${c.caption || c.credit ? `<figcaption>${esc(c.caption || '')}${c.credit ? ` <span>${esc(c.credit)}</span>` : ''}</figcaption>` : ''}</figure>` : ''}
       <div class="col-byline">${colAvatar(a, true)}<span><b>${(a.profile || []).length ? `<a href="#press/staff/${esc(c.author)}">${esc(a.name)}</a>` : esc(a.name)}</b><small>${esc(a.title || '')} · ${colDate(c.date)} · ${c.minutes} min read</small></span></div>

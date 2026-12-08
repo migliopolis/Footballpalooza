@@ -4,6 +4,8 @@ Each column is a markdown file with a short header between --- lines:
   title, kicker (e.g. "Week 8 preview"), breaking (yes: a red Breaking news tag for the first two days), author (key in data/columns/columnists.json),
   season, week, date (YYYY-MM-DD), teaser
   and optionally a lead photo: image (path, e.g. assets/columns/x.jpg), caption, credit
+  draft: yes keeps a column off League Now, the Press Box and the ticker; it's listed under Beta > Columns for proofing
+  (columns.json "drafts"). Delete the line to publish it.
 A line "@by <key>" starts a section by another columnist (multi-voice pieces like the trade desk).
 FBP team names in game headers (### lines) and table cells get the team's logo in front (data/teams.json).
 Run after adding or editing a column: python scripts/build_columns.py  (needs `pip install markdown`)
@@ -58,15 +60,18 @@ def parse(path, people={}, logos={}):
                 season=int(meta.get('season', 0) or 0), week=int(meta.get('week', 0) or 0), date=meta.get('date', ''),
                 teaser=meta.get('teaser', ''), image=meta.get('image', ''), caption=meta.get('caption', ''),
                 credit=meta.get('credit', ''), focus=meta.get('focus', ''),
-                breaking=meta.get('breaking', '').lower() in ('yes', 'true', '1'), minutes=max(1, round(words / 230)), html=html)
+                breaking=meta.get('breaking', '').lower() in ('yes', 'true', '1'),
+                draft=meta.get('draft', '').lower() in ('yes', 'true', '1'), minutes=max(1, round(words / 230)), html=html)
 
 
 def main():
     people = json.load(open(os.path.join(DIR, 'columnists.json')))
     logos = team_logos()
-    cols = sorted((parse(p, people, logos) for p in glob.glob(os.path.join(DIR, '*.md'))), key=lambda c: (c['date'], c['slug']), reverse=True)
-    json.dump(dict(columnists=people, columns=cols), open(os.path.join(ROOT, 'data', 'columns.json'), 'w'), indent=1, ensure_ascii=False)
-    print(f'columns.json: {len(cols)} column(s)')
+    every = sorted((parse(p, people, logos) for p in glob.glob(os.path.join(DIR, '*.md'))), key=lambda c: (c['date'], c['slug']), reverse=True)
+    cols = [c for c in every if not c['draft']]
+    drafts = [c for c in every if c['draft']]
+    json.dump(dict(columnists=people, columns=cols, drafts=drafts), open(os.path.join(ROOT, 'data', 'columns.json'), 'w'), indent=1, ensure_ascii=False)
+    print(f'columns.json: {len(cols)} column(s), {len(drafts)} draft(s)')
 
 
 if __name__ == '__main__':

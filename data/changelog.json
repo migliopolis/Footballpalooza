@@ -2,6 +2,18 @@
   "note": "Settings > Change log. One entry for every five site versions (66-70, 71-75, ...), newest first.",
   "entries": [
     {
+      "from": "0.0331",
+      "to": "0.0335",
+      "dates": "Dec 4–8, 2026",
+      "items": [
+        "League Now › NFL Depth Charts: ESPN's live depth charts with FBP owners, by team (NFC and AFC division rows) or by position.",
+        "Site-wide: tap an FBP team logo to go to that team's page, or a player headshot to go to his Player Page, wherever the picture doesn't already do something else.",
+        "Team pages: the home map sits beside the team name and numbers on wide screens, and taller under them on phones.",
+        "Trade block TRADE chips are hidden now that the trade deadline has passed.",
+        "Beta › Columns: Press Box drafts show up here for a proofread before they go on League Now, the Press Box and the ticker."
+      ]
+    },
+    {
       "from": "0.0326",
       "to": "0.0330",
       "dates": "Nov 29–Dec 2, 2026",

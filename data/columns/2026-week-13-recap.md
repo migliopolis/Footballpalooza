@@ -1,6 +1,7 @@
 ---
 title: Spit on that thang: Hauk Tua still alive
 kicker: Week 13 recap
+draft: yes
 author: sal
 season: 2026
 week: 13

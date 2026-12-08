@@ -104,7 +104,8 @@ window.FBPBeta = (function () {
   }
   /* ---------- Beta landing: a button per experiment ---------- */
   const sub = () => location.hash.slice(1).split('/')[1] || '';
-  const BETA = [['cards', 'Player Cards', 'A trading card for every player, built on the FBP OVR.'],
+  const BETA = [['columns', 'Columns', 'Press Box drafts to proof before they go on the main page.'],
+    ['cards', 'Player Cards', 'A trading card for every player, built on the FBP OVR.'],
     ['shade', 'Scoreboard Shade', 'The Scoreboard with new row colors to try: orange for a game on, green for the ball, red for the red zone, grey when it’s over.'],
     ['turkey', 'Thanksgiving', 'The Scoreboard dressed for the holiday weekend: a banner, turkeys on players in the holiday games and the Turkey Leg Award, live.'],
     ['power', 'Power Rankings', 'Now and Future side by side: who’s built to win this season, and who’s set up for next, with projected keepers.'],
@@ -122,8 +123,28 @@ window.FBPBeta = (function () {
     if (s0 === 'turkey') return betaHead('turkey') + (window.FBPLive ? FBPLive.render(Object.assign({}, ctx, { turkey: true })) : '<p class="error">The Scoreboard didn’t load.</p>');
     if (s0 === 'offseason') return betaHead('offseason') + (window.FBPOffseason ? FBPOffseason.render(Object.assign({}, ctx, { base: '#beta/offseason' }), location.hash.slice(1).split('/').slice(1)) : '<p class="error">The Off-Season page didn’t load.</p>');
     if (s0 === 'power') return betaHead('power') + (window.FBPPower ? FBPPower.render(ctx) : '<p class="error">The Power Rankings didn’t load.</p>');
+    if (s0 === 'columns') return betaHead('columns') + renderDrafts();
     if (s0 !== 'cards') return betaHead('') + `<div class="bt-grid">${BETA.map(([k, l, d]) => `<a class="bt-btn" href="#beta/${k}"><b>${l}</b><span>${d}</span></a>`).join('')}</div>`;
     return betaHead('cards') + renderCards(ctx);
+  }
+  /* ---------- Columns: Press Box drafts (front matter draft: yes) from data/columns.json "drafts" ---------- */
+  let CJ = null, cjLoading = false, cjFailed = false;
+  function renderDrafts() {
+    if (!CJ) {
+      if (!cjLoading && !cjFailed) { cjLoading = true;
+        FBPU.json('data/columns.json').then(j => { CJ = j || {}; cjLoading = false; redraw(); }, () => { cjFailed = true; cjLoading = false; redraw(); }); }
+      return cjFailed ? '<p class="error">The columns didn’t load. Refresh the page to try again.</p>' : '<p class="loading">Loading drafts…</p>';
+    }
+    const D = CJ.drafts || [], W = CJ.columnists || {};
+    const pos = c => c.focus && /^[\d.]+% [\d.]+%$/.test(c.focus) ? ` style="object-position:${c.focus}"` : '';
+    const card = c => { const a = W[c.author] || { name: c.author };
+      return `<a class="pb-card${c.image ? ' has-img' : ''}" href="#now/column/${esc(c.slug)}">
+        ${c.image ? `<span class="pb-img"><img src="${esc(c.image)}" alt="" loading="lazy"${pos(c)}></span>` : ''}
+        <span class="pb-txt"><span class="col-draft">Draft</span><span class="col-hkick">${esc(c.kicker)}</span><b>${esc(c.title)}</b>${c.teaser ? `<span class="pb-teas">${esc(c.teaser)}</span>` : ''}
+        <span class="pb-by"><span>${esc(a.name)} · ${esc(new Date(c.date + 'T12:00:00').toLocaleDateString('en-US', { month: 'short', day: 'numeric' }))} · ${c.minutes} min read</span></span></span></a>`; };
+    return `<section class="pb bt-cols"><h2 class="bc-h">Columns</h2>
+ <p class="bc-intro">Press Box drafts waiting for a proofread. They aren’t on League Now, the Press Box or the ticker until they’re published.</p>
+ ${D.length ? `<div class="pb-list">${D.map(card).join('')}</div>` : '<p class="bc-none">No drafts right now.</p>'}</section>`;
   }
   function renderCards(ctx) {
     if (!D) { load(); return failed ? '<p class="error">The player cards didn’t load. Refresh the page to try again.</p>' : '<p class="loading">Loading player cards…</p>'; }
