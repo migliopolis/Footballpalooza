@@ -9,6 +9,7 @@ image: assets/columns/2026-week-13-recap-purdy.jpg
 focus: 53% 4%
 caption: Brock Purdy, 308 yards and four touchdowns for Hauk Tua against FROBOT
 credit: USA TODAY Sports
+share: assets/columns/2026-week-13-recap-purdy-share.jpg
 teaser: Hauk Tua traded Jahmyr Gibbs and Justin Jefferson, watched them score 64.4 points for other teams, and beat FROBOT anyway. Now one win puts them in. Mailing's title defense is in trouble, Hold Timers and Thots lead their divisions, and Bullish are a win from a bye.
 ---
 In the last week, Hauk Tua traded Jahmyr Gibbs and Justin Jefferson. On Sunday, Gibbs scored 23.5 points for Bullish on da Bears and Jefferson scored 40.9 for Mailing It In. That's 64.4 points from two players Hauk Tua don't have anymore. Hauk Tua beat MR. FROBOT by 16 anyway, and now a win over the Magi on Sunday would put them in the playoffs.

@@ -92,7 +92,7 @@ def routes():
         r[f'reference/s-{y}'] = (f'{y} Season', f'The {y} Footballpalooza season.')
     for c in cols.get('columns') or []:
         who = ((cols.get('columnists') or {}).get(c.get('author')) or {}).get('name', '')
-        r[f"now/column/{c['slug']}"] = (('Breaking News: ' if breaking(c) else '') + c['title'], (c.get('teaser') or '') + (f' By {who}.' if who else ''), c.get('image') or '')
+        r[f"now/column/{c['slug']}"] = (('Breaking News: ' if breaking(c) else '') + c['title'], (c.get('teaser') or '') + (f' By {who}.' if who else ''), c.get('share') or c.get('image') or '')
     return r
 
 

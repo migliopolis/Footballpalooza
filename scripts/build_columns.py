@@ -3,7 +3,8 @@
 Each column is a markdown file with a short header between --- lines:
   title, kicker (e.g. "Week 8 preview"), breaking (yes: a red Breaking news tag for the first two days), author (key in data/columns/columnists.json),
   season, week, date (YYYY-MM-DD), teaser
-  and optionally a lead photo: image (path, e.g. assets/columns/x.jpg), caption, credit
+  and optionally a lead photo: image (path, e.g. assets/columns/x.jpg), caption, credit,
+  and share: a 1200x630 version for link previews when the lead photo is tall (share pages use it instead)
   draft: yes keeps a column off League Now, the Press Box and the ticker; it's listed under Beta > Columns for proofing
   (columns.json "drafts"). Delete the line to publish it.
 A line "@by <key>" starts a section by another columnist (multi-voice pieces like the trade desk).
@@ -59,7 +60,7 @@ def parse(path, people={}, logos={}):
     return dict(slug=slug, title=meta.get('title', slug), kicker=meta.get('kicker', ''), author=meta.get('author', ''),
                 season=int(meta.get('season', 0) or 0), week=int(meta.get('week', 0) or 0), date=meta.get('date', ''),
                 teaser=meta.get('teaser', ''), image=meta.get('image', ''), caption=meta.get('caption', ''),
-                credit=meta.get('credit', ''), focus=meta.get('focus', ''),
+                credit=meta.get('credit', ''), focus=meta.get('focus', ''), share=meta.get('share', ''),
                 breaking=meta.get('breaking', '').lower() in ('yes', 'true', '1'),
                 draft=meta.get('draft', '').lower() in ('yes', 'true', '1'), minutes=max(1, round(words / 230)), html=html)
 
