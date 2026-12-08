@@ -1,6 +1,6 @@
 {
  "season": "FOOTBALLPALOOZA 2026",
- "generated": "2026-12-08T05:49:46+00:00",
+ "generated": "2026-12-08T17:22:31+00:00",
  "weeksPlayed": 13,
  "lastRegularSeasonWeek": 14,
  "divisions": [
@@ -33,7 +33,7 @@
    "allPlayL": 54,
    "allPlayT": 0,
    "streak": "W4",
-   "pwr": 37.83,
+   "pwr": 40.1,
    "divRecord": "4-1-0",
    "gb": 0.0,
    "avgPf": 117.8,
@@ -53,7 +53,7 @@
     "division": null,
     "bye": null
    },
-   "pwrRank": 5
+   "pwrRank": 3
   },
   {
    "id": "0002",
@@ -70,7 +70,7 @@
    "allPlayL": 74,
    "allPlayT": 1,
    "streak": "W1",
-   "pwr": 35.89,
+   "pwr": 38.84,
    "divRecord": "5-0-0",
    "gb": 0.0,
    "avgPf": 112.1,
@@ -90,7 +90,7 @@
     "division": 12,
     "bye": null
    },
-   "pwrRank": 7
+   "pwrRank": 4
   },
   {
    "id": "0007",
@@ -107,7 +107,7 @@
    "allPlayL": 37,
    "allPlayT": 0,
    "streak": "L1",
-   "pwr": 44.34,
+   "pwr": 43.55,
    "divRecord": "3-2-0",
    "gb": 1.0,
    "avgPf": 131.2,
@@ -127,7 +127,7 @@
     "division": null,
     "bye": null
    },
-   "pwrRank": 1
+   "pwrRank": 2
   },
   {
    "id": "0001",
@@ -144,7 +144,7 @@
    "allPlayL": 47,
    "allPlayT": 0,
    "streak": "W4",
-   "pwr": 41.27,
+   "pwr": 43.78,
    "divRecord": "4-1-0",
    "gb": 0.0,
    "avgPf": 125.7,
@@ -164,7 +164,7 @@
     "division": null,
     "bye": null
    },
-   "pwrRank": 2
+   "pwrRank": 1
   },
   {
    "id": "0004",
@@ -181,7 +181,7 @@
    "allPlayL": 47,
    "allPlayT": 1,
    "streak": "L1",
-   "pwr": 39.49,
+   "pwr": 38.61,
    "divRecord": "2-3-0",
    "gb": 0.0,
    "avgPf": 122.9,
@@ -201,7 +201,7 @@
     "division": null,
     "bye": null
    },
-   "pwrRank": 3
+   "pwrRank": 5
   },
   {
    "id": "0003",
@@ -218,7 +218,7 @@
    "allPlayL": 60,
    "allPlayT": 0,
    "streak": "W3",
-   "pwr": 36.31,
+   "pwr": 38.17,
    "divRecord": "2-3-0",
    "gb": 1.0,
    "avgPf": 118.5,
@@ -238,7 +238,7 @@
     "division": null,
     "bye": null
    },
-   "pwrRank": 6
+   "pwrRank": 7
   },
   {
    "id": "0009",
@@ -255,7 +255,7 @@
    "allPlayL": 48,
    "allPlayT": 1,
    "streak": "L3",
-   "pwr": 38.19,
+   "pwr": 38.45,
    "divRecord": "3-2-0",
    "gb": 1.5,
    "avgPf": 121.8,
@@ -275,7 +275,7 @@
     "division": null,
     "bye": null
    },
-   "pwrRank": 4
+   "pwrRank": 6
   },
   {
    "id": "0005",
@@ -292,7 +292,7 @@
    "allPlayL": 77,
    "allPlayT": 0,
    "streak": "L1",
-   "pwr": 29.65,
+   "pwr": 29.01,
    "divRecord": "1-4-0",
    "gb": 3.0,
    "avgPf": 106.9,
@@ -329,7 +329,7 @@
    "allPlayL": 119,
    "allPlayT": 0,
    "streak": "L3",
-   "pwr": 27.8,
+   "pwr": 27.14,
    "divRecord": "3-2-0",
    "gb": 4.0,
    "avgPf": 87.0,
@@ -349,7 +349,7 @@
     "division": null,
     "bye": null
    },
-   "pwrRank": 9
+   "pwrRank": 10
   },
   {
    "id": "0012",
@@ -366,7 +366,7 @@
    "allPlayL": 83,
    "allPlayT": 0,
    "streak": "W1",
-   "pwr": 26.14,
+   "pwr": 27.72,
    "divRecord": "1-4-0",
    "gb": 4.0,
    "avgPf": 101.9,
@@ -386,7 +386,7 @@
     "division": null,
     "bye": null
    },
-   "pwrRank": 10
+   "pwrRank": 9
   },
   {
    "id": "0008",
@@ -403,7 +403,7 @@
    "allPlayL": 111,
    "allPlayT": 1,
    "streak": "L5",
-   "pwr": 24.14,
+   "pwr": 23.78,
    "divRecord": "0-5-0",
    "gb": 5.5,
    "avgPf": 87.7,
@@ -423,7 +423,7 @@
     "division": null,
     "bye": null
    },
-   "pwrRank": 11
+   "pwrRank": 12
   },
   {
    "id": "0006",
@@ -440,7 +440,7 @@
    "allPlayL": 99,
    "allPlayT": 0,
    "streak": "W1",
-   "pwr": 23.81,
+   "pwr": 25.49,
    "divRecord": "2-3-0",
    "gb": 6.0,
    "avgPf": 92.4,
@@ -460,7 +460,7 @@
     "division": null,
     "bye": null
    },
-   "pwrRank": 12
+   "pwrRank": 11
   }
  ],
  "seeds": [
@@ -2309,7 +2309,7 @@
    }
   }
  },
- "fetched": "2026-12-08T05:46:57+00:00",
+ "fetched": "2026-12-08T17:19:54+00:00",
  "champ": {
   "f": "0009",
   "year": 2025

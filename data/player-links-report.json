@@ -1,9 +1,9 @@
 {
  "summary": {
   "linked": 953,
-  "mfl": 939,
+  "mfl": 941,
   "spellingFixed": 51,
-  "name": 14,
+  "name": 12,
   "unmatched": 3,
   "rosteredLinked": 260,
   "rosteredTotal": 260
@@ -121,16 +121,6 @@
    "how": "name"
   },
   {
-   "mfl": "17840",
-   "mflName": "Josh Kelly",
-   "pos": "WR",
-   "team": "HOU",
-   "fbp": null,
-   "espn": "4575558",
-   "espnName": "Josh Kelly",
-   "how": "name"
-  },
-  {
    "mfl": "16189",
    "mflName": "Marvin Mims",
    "pos": "WR",
@@ -138,16 +128,6 @@
    "fbp": null,
    "espn": "4686472",
    "espnName": "Marvin Mims Jr.",
-   "how": "name"
-  },
-  {
-   "mfl": "17841",
-   "mflName": "Nick DeGennaro",
-   "pos": "WR",
-   "team": "WAS",
-   "fbp": null,
-   "espn": "4692796",
-   "espnName": "Nick DeGennaro",
    "how": "name"
   }
  ],
