@@ -1389,7 +1389,7 @@
      "id": "14800",
      "name": "J.K. Dobbins",
      "pos": "RB",
-     "nfl": "FA",
+     "nfl": "JAC",
      "espn": "4241985",
      "team": "0006",
      "pts": 30.3,
@@ -2151,7 +2151,7 @@
    ]
   }
  ],
- "generated": "2026-12-09T02:55:14+00:00",
+ "generated": "2026-12-09T17:04:37+00:00",
  "basis": {
   "throughWeek": 12,
   "teams": [

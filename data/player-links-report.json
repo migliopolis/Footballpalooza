@@ -5,8 +5,8 @@
   "spellingFixed": 52,
   "name": 12,
   "unmatched": 3,
-  "rosteredLinked": 260,
-  "rosteredTotal": 260
+  "rosteredLinked": 259,
+  "rosteredTotal": 259
  },
  "mismatch": [],
  "byName": [
@@ -392,15 +392,6 @@
    "team": "FA",
    "fbp": null,
    "espn": "4240021",
-   "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
-  },
-  {
-   "mfl": "16612",
-   "mflName": "Carson Steele",
-   "pos": "RB",
-   "team": "FA",
-   "fbp": null,
-   "espn": "4714365",
    "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
   },
   {
@@ -1511,15 +1502,6 @@
    "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
   },
   {
-   "mfl": "15434",
-   "mflName": "Ihmir Smith-Marsette",
-   "pos": "WR",
-   "team": "CAR",
-   "fbp": null,
-   "espn": "4240573",
-   "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
-  },
-  {
    "mfl": "17091",
    "mflName": "Ja'Corey Brooks",
    "pos": "WR",
@@ -1769,6 +1751,15 @@
    "team": "FA",
    "fbp": null,
    "espn": "4570242",
+   "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
+  },
+  {
+   "mfl": "15109",
+   "mflName": "Nick Westbrook-Ikhine",
+   "pos": "WR",
+   "team": "FA",
+   "fbp": null,
+   "espn": "3929785",
    "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
   },
   {
