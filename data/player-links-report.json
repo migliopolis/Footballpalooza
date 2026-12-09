@@ -2,7 +2,7 @@
  "summary": {
   "linked": 953,
   "mfl": 941,
-  "spellingFixed": 51,
+  "spellingFixed": 52,
   "name": 12,
   "unmatched": 3,
   "rosteredLinked": 260,
@@ -167,15 +167,6 @@
    "team": "NYJ",
    "fbp": null,
    "espn": "4250360",
-   "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
-  },
-  {
-   "mfl": "12621",
-   "mflName": "Brandon Allen",
-   "pos": "QB",
-   "team": "FA",
-   "fbp": null,
-   "espn": "2574511",
    "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
   },
   {
@@ -908,15 +899,6 @@
    "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
   },
   {
-   "mfl": "17307",
-   "mflName": "Ulysses Bentley",
-   "pos": "RB",
-   "team": "NOS",
-   "fbp": null,
-   "espn": "4426689",
-   "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
-  },
-  {
    "mfl": "14798",
    "mflName": "Zack Moss",
    "pos": "RB",
@@ -1121,6 +1103,15 @@
    "team": "NOS",
    "fbp": null,
    "espn": "4250764",
+   "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
+  },
+  {
+   "mfl": "15991",
+   "mflName": "Tanner Conner",
+   "pos": "TE",
+   "team": "NEP",
+   "fbp": null,
+   "espn": "4047422",
    "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
   },
   {

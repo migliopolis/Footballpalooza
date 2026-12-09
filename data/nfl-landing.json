@@ -1,7 +1,7 @@
 {
  "source": "NFL Mock Draft Database",
  "url": "https://www.nflmockdraftdatabase.com/mock-drafts/2027/consensus-mock-draft-2027",
- "asOf": "2026-12-08",
+ "asOf": "2026-12-09",
  "note": "Projected NFL landing spot per rookie. consensus = the team at his pick in the 1-week consensus mock (round 1); recent = the team holding his median pick in mocks from the last two weeks (Tankathon order); most = the team he is most often mocked to.",
  "players": {
   "Jeremiah Smith": {
@@ -15,7 +15,7 @@
    "team": "NYG",
    "pick": 22,
    "basis": "consensus",
-   "mocks": 5,
+   "mocks": 4,
    "mostMocked": "JAX"
   },
   "Charlie Becker": {
@@ -92,7 +92,7 @@
    "team": "MIN",
    "pick": 28,
    "basis": "consensus",
-   "mocks": 3,
+   "mocks": 2,
    "mostMocked": "NYJ"
   },
   "Arch Manning": {
@@ -176,7 +176,7 @@
    "team": "SF",
    "pick": 32,
    "basis": "consensus",
-   "mocks": 6,
+   "mocks": 5,
    "mostMocked": "KC"
   },
   "Raleek Brown": {
@@ -306,11 +306,11 @@
    "mostMocked": "MIN"
   },
   "Wayshawn Parker": {
-   "team": "JAX",
+   "team": "TEN",
    "pick": null,
    "basis": "most",
    "mocks": 0,
-   "mostMocked": "JAX"
+   "mostMocked": "TEN"
   },
   "Omarion Miller": {
    "team": "LV",
