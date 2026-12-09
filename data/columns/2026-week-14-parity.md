@@ -4,8 +4,7 @@ kicker: By the numbers
 author: devin
 season: 2026
 week: 14
-date: 2026-12-09
-draft: yes
+date: 2026-12-08
 image: assets/columns/2026-week-14-parity-pileup.jpg
 focus: 50% 30%
 caption: Josh Allen's fourth-down push against the Patriots comes up short in the pile
