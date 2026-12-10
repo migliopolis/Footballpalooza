@@ -1,6 +1,18 @@
 {
- "fetched": "2026-12-10T07:05:05+00:00",
+ "fetched": "2026-12-10T17:06:46+00:00",
  "transactions": [
+  {
+   "franchise": "0006",
+   "timestamp": "1796922000",
+   "transaction": "15749,|0.00|0503,",
+   "type": "BBID_WAIVER"
+  },
+  {
+   "franchise": "0004",
+   "timestamp": "1796922000",
+   "transaction": "0513,|2.00|0505,",
+   "type": "BBID_WAIVER"
+  },
   {
    "franchise": "0006",
    "timestamp": "1796835600",

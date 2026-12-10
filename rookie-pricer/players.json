@@ -16,7 +16,7 @@
    "pos": "RB",
    "school": "Florida",
    "adp": 3.9,
-   "nflPick": 22
+   "nflPick": 23
   },
   {
    "name": "Drew Mestemaker",
@@ -37,7 +37,7 @@
    "pos": "WR",
    "school": "Texas",
    "adp": 5.1,
-   "nflPick": 26
+   "nflPick": 29
   },
   {
    "name": "Charlie Becker",
@@ -51,14 +51,14 @@
    "pos": "QB",
    "school": "Miami",
    "adp": 7.7,
-   "nflPick": 6
+   "nflPick": 27
   },
   {
    "name": "Dante Moore",
    "pos": "QB",
    "school": "Oregon",
    "adp": 9.4,
-   "nflPick": 28
+   "nflPick": 24
   },
   {
    "name": "CJ Carr",
@@ -107,7 +107,7 @@
    "pos": "WR",
    "school": "Alabama",
    "adp": 14.7,
-   "nflPick": 24
+   "nflPick": 33
   },
   {
    "name": "Nate Frazier",
@@ -128,7 +128,7 @@
    "pos": "TE",
    "school": "LSU",
    "adp": 17.2,
-   "nflPick": 29
+   "nflPick": 25
   },
   {
    "name": "Deuce Alexander",
@@ -142,7 +142,7 @@
    "pos": "QB",
    "school": "Missouri",
    "adp": 21.9,
-   "nflPick": 8
+   "nflPick": 6
   },
   {
    "name": "Justice Haynes",
@@ -198,7 +198,7 @@
    "pos": "WR",
    "school": "Arizona State",
    "adp": 24.1,
-   "nflPick": 21
+   "nflPick": 18
   },
   {
    "name": "Ryan Wingo",

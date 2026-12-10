@@ -5,8 +5,8 @@
   "spellingFixed": 52,
   "name": 12,
   "unmatched": 3,
-  "rosteredLinked": 259,
-  "rosteredTotal": 259
+  "rosteredLinked": 260,
+  "rosteredTotal": 260
  },
  "mismatch": [],
  "byName": [
@@ -1748,7 +1748,7 @@
    "mfl": "15109",
    "mflName": "Nick Westbrook-Ikhine",
    "pos": "WR",
-   "team": "FA",
+   "team": "IND",
    "fbp": null,
    "espn": "3929785",
    "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
