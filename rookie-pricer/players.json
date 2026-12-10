@@ -1,7 +1,7 @@
 {
  "season": 2027,
  "mode": "projected",
- "asOf": "2026-12-09",
+ "asOf": "2026-12-10",
  "note": "NFL picks are projections from NFL Mock Draft Database consensus mock (1 week) and recent mocks; NFL Mock Draft Database consensus big board. Rookie-draft order (adp) is averaged from NFL Mock Draft Database superflex rookie rankings; DLF superflex rookie mock (round 1 only); RotoBaller superflex mock. Newer sources count more.",
  "players": [
   {
@@ -93,7 +93,7 @@
    "pos": "TE",
    "school": "Oregon",
    "adp": 14.5,
-   "nflPick": 28
+   "nflPick": 31
   },
   {
    "name": "Nick Marsh",
@@ -142,7 +142,7 @@
    "pos": "QB",
    "school": "Missouri",
    "adp": 21.9,
-   "nflPick": 10
+   "nflPick": 8
   },
   {
    "name": "Justice Haynes",
