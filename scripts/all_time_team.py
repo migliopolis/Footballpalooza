@@ -74,6 +74,41 @@ def seasons(d):
         for r in lst:
             rows.append(dict(r, year=int(y), ppg=round(r['pts'] / r['starts'], 1), champTeam=ch if r['champ'] else None,
                              titleMvp=r.get('titlePts') is not None))
+    rows.extend(live_season(d, {r['year'] for r in rows}))
+    return rows
+
+
+def live_season(d, have):
+    """The season in progress, regular-season weeks played so far (data/mfl), so a season that has already earned
+    a spot shows up before it ends. It can't have a title or an MVP yet, and it's marked live with its last week."""
+    meta = _load(DATA / 'mfl' / '_meta.json') or {}
+    y = int(meta.get('season') or 0)
+    if not y or y in have:
+        return []
+    wr = (_load(DATA / 'mfl' / 'weeklyResults.json') or {}).get('weeks') or {}
+    pl = (_load(DATA / 'mfl' / 'players.json') or {}).get('players') or {}
+    league = (_load(DATA / 'mfl' / 'league.json') or {}).get('league') or {}
+    reg = int(league.get('lastRegularSeasonWeek') or 14)
+    tot, st, byt, first, last_wk = defaultdict(float), defaultdict(int), defaultdict(float), {}, 0
+    for w, frs in sorted(wr.items(), key=lambda x: int(x[0])):
+        if int(w) > reg or not any(t.get('s') for t in frs.values()):
+            continue
+        last_wk = max(last_wk, int(w))
+        for fr, t in frs.items():
+            for pid, pts in t.get('s', []):
+                tot[pid] += pts; st[pid] += 1; byt[(pid, fr)] += pts
+                first.setdefault((pid, fr), int(w))
+    rows = []
+    for pid in tot:
+        i = pl.get(pid) or []
+        i = {'name': i[0], 'position': i[1], 'team': i[2] if len(i) > 2 else ''} if isinstance(i, list) else i
+        pos = 'DEF' if i.get('position') == 'Def' else i.get('position', '')
+        team = max((v, fr) for (p, fr), v in byt.items() if p == pid)[1]
+        teams = [fr for (p, fr), _ in sorted(((k, v) for k, v in first.items() if k[0] == pid), key=lambda x: x[1])]
+        rows.append({'id': pid, 'name': i.get('name', pid), 'pos': pos, 'nfl': i.get('team', ''), 'year': y,
+                     'team': team, 'teams': teams, 'pts': round(tot[pid], 1), 'starts': st[pid],
+                     'ppg': round(tot[pid] / st[pid], 1), 'champ': False, 'champTeam': None, 'mvp': False,
+                     'titleMvp': False, 'titlePts': None, 'live': True, 'thruWeek': last_wk})
     return rows
 
 
@@ -92,7 +127,7 @@ def apply(d):
         r = next((r for r in rows if (r['id'], r['year']) not in used and r['pos'] in ok), None)
         if r:
             used.add((r['id'], r['year'])); team.append(dict(r, slot=slot))
-    years = sorted({int(y) for y in (d.get('championships') or {})})
+    years = sorted({int(y) for y in (d.get('championships') or {})} | {r['year'] for r in team})
     d['all_time_team'] = {'team': team, 'minStarts': MIN_STARTS,
                           'years': [years[0], years[-1]] if years else [], 'inducted': 2026}
     # a small list of the Hall of Fame seasons for the Awards page, which shows them in diamond among that year's
