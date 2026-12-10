@@ -5,7 +5,6 @@ author: sal
 season: 2026
 week: 14
 date: 2026-12-10
-draft: yes
 image: assets/columns/2026-week-14-awards-gibbs.jpg
 focus: 66% 18%
 caption: Jahmyr Gibbs, who needs 1.3 points to own the best season in FBP history
@@ -28,11 +27,11 @@ He's also on the 2023 All-FBP Rookie Team. Hold that thought.
 
 Every season since 2020, at least one 1st-team All-FBP spot has changed hands in the final week. Patrick Mahomes passed Kyler Murray at quarterback in 2020. Josh Allen passed Tom Brady in 2021. Justin Jefferson moved up at receiver in 2022 and again in 2024. Last year it was the Seattle defense. Six straight seasons. Here's where it could happen Sunday:
 
-- **Quarterback.** Dak Prescott (Sour Grapes) has 271.0. Josh Allen (Thots & Players) has 260.5, 10.5 back, with one fewer start. Sour Grapes play Thots & Players on Sunday, so this one gets settled head to head, in the same box score.
-- **Flex.** Bijan Robinson (Mailing It In) holds it with 239.2. Right behind him are Ja'Marr Chase (Bullish) and Amon-Ra St. Brown (Hold Timers) at 233.6, Javonte Williams (FROBOT) at 232.3, Bucky Irving (FROBOT) at 228.6 and Chuba Hubbard (Sour Grapes) at 225.9. That's five players within 13.3 points of him. St. Brown, Williams and Irving are all in Hold Timers at FROBOT.
+- **Quarterback.** Dak Prescott (Sour Grapes) has 271.0, and that's where he'll finish: the Cowboys are on bye. Josh Allen (Thots & Players) has 260.5, so he needs 10.6 points on Sunday to take the spot. He'll be trying to do it against Sour Grapes, Prescott's own team.
+- **Flex.** Bijan Robinson (Mailing It In) holds it with 239.2. Right behind him are Ja'Marr Chase (Bullish) and Amon-Ra St. Brown (Hold Timers) at 233.6, Bucky Irving (FROBOT) at 228.6 and Chuba Hubbard (Sour Grapes) at 225.9. That's four players within 13.3 points of him. Javonte Williams (FROBOT) is right there too at 232.3, but he's a Cowboy, so he's stuck on bye. St. Brown and Irving are both in Hold Timers at FROBOT.
 - **Defense.** The Broncos (Fist of the Magi) have 154.0. The Vikings (Thots & Players) have 146.0, 8.0 back.
 
-The rest of the 1st team should hold. Gibbs and McCaffrey have the running back spots, Jaxon Smith-Njigba and CeeDee Lamb are both past 290 at receiver, and Trey McBride leads the tight ends by 48.3.
+The rest of the 1st team should hold. Gibbs and McCaffrey have the running back spots, Jaxon Smith-Njigba and CeeDee Lamb are both past 290 at receiver, and Trey McBride leads the tight ends by 48.3. Lamb and McBride are on bye this week, and it doesn't matter.
 
 ## The Rookie Team, and what it tells you
 
