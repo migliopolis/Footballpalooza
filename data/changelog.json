@@ -2,6 +2,19 @@
   "note": "Settings > Change log. One entry for every five site versions (66-70, 71-75, ...), newest first.",
   "entries": [
     {
+      "from": "0.0336",
+      "to": "0.0340",
+      "dates": "Dec 8–11, 2026",
+      "items": [
+        "Press Box: article corrections show what was removed struck through and what was added highlighted.",
+        "Reference › HOF: the All-Time FBP Team now counts the season in progress, marked In progress, so Jahmyr Gibbs's 2026 season is on it.",
+        "Team pages: State of the Team shows the 2027 auction budget, including auction cash moved in trades, and links to that team's trades.",
+        "League Now › Transactions: a link can open straight to one team's trades.",
+        "Trading Floor: On the Block and Targets are cleared now that the trade deadline has passed. Trading reopens at the start of the new league year and runs until keeper deadlines are due.",
+        "Site-wide: page views are counted (no cookies, nothing personal), and the header no longer flashes an old version number on reload."
+      ]
+    },
+    {
       "from": "0.0331",
       "to": "0.0335",
       "dates": "Dec 4–8, 2026",

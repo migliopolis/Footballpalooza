@@ -57,7 +57,11 @@ window.FBPTrade = (function () {
   }
 
   /* ---------- views ---------- */
+  // after the deadline, On the Block and Targets are cleared until trading reopens
+  const closed = () => D.deadline && Date.parse(D.deadline) <= Date.now();
+  const closedNote = what => `<div class="tf-empty"><p>The trade deadline has passed, so ${what} is cleared for the rest of the season.</p><p class="tf-sub">Players can be traded again from the start of the new league year until keeper deadlines are due.</p></div>`;
   function vBlock() {
+    if (closed()) return closedNote('the trade block');
     if (!D.blockOn) return `<div class="tf-empty"><p>The trade block reads MFL’s <b>Trade Bait</b> list, which every owner can fill in from his team page in MFL. It switches on with the next data refresh.</p></div>`;
     if (!D.block.length) return `<div class="tf-empty"><p>Nobody’s on the block right now.</p><p class="tf-sub">To put a player or pick on the block, open your team in MFL and use <b>Trade Bait</b>. It shows up here on the next refresh.</p></div>`;
     // newest first: the team that most recently updated its block (MFL Trade Bait) leads
@@ -68,6 +72,7 @@ window.FBPTrade = (function () {
   }
 
   function vTargets() {
+    if (closed()) return closedNote('the targets list');
     const T = D.targets;
     const good = T.goodOnNonContenders.filter(posOk);
     const box = (T.outsideBox || []).filter(posOk);

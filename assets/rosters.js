@@ -774,7 +774,7 @@ window.FBPRosters = (function () {
         ${t.cap27 != null ? `<li><b>2027:</b> keeping its ${t.keepN} players rated 75+ would cost $${Math.round(t.keepCost)} against a $${t.cap27} budget (${t.room27 >= 0 ? '$' + Math.round(t.room27) + ' to spare' : '$' + Math.round(-t.room27) + ' over'})</li>` : ''}
         ${pk ? `<li><b>Picks</b> ${pk}${(t.picks || []).some(p => p.from !== f) ? ' <small>(* acquired)</small>' : ''}</li>` : ''}
         ${budLine(f)}</ul>
-      <a class="ro-tfl" href="#now/trade">Trading Floor ›</a></div>`;
+      <a class="ro-tfl" href="#now/transactions/${f}/trades">Trades ›</a></div>`;
   }
 
   // Transactions: this season's waiver claims, free-agent pickups, drops and trades (data/trading-floor.json, from MFL)

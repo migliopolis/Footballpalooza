@@ -42,8 +42,19 @@ window.FBPTransactions = (function () {
   const day = ts => ts ? new Date(ts * 1000).toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric' }) : 'The auction';
   const time = ts => ts ? new Date(ts * 1000).toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit' }) : '';
 
+  // a link straight to one team's trades: #now/transactions/<franchise>/trades (applied once per link)
+  let linked = '';
+  function fromHash() {
+    const m = location.hash.match(/^#now\/transactions\/(\d{4})(?:\/(trades))?/);
+    if (!m) {   // back on the plain page: the owner's own saved filters, not the linked team's
+      if (linked) { linked = ''; S.f = ''; S.show = 'tx'; try { Object.assign(S, JSON.parse(localStorage.getItem('fbp-tx') || '{}')); } catch (e) {} }
+      return;
+    }
+    if (m[0] === linked) return;
+    linked = m[0]; S.f = m[1]; if (m[2]) S.show = 'T'; S.y = ''; S.q = ''; S.shown = 150;
+  }
   function render(ctx) {
-    X = ctx; load();
+    X = ctx; load(); fromHash();
     if (failed) return '<p class="error">Transactions didn’t load. Refresh the page to try again.</p>';
     if (!D) return '<p class="loading">Loading transactions…</p>';
     const yrs = Object.keys(D.years).sort((a, b) => b - a);
