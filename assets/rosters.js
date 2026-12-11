@@ -749,6 +749,17 @@ window.FBPRosters = (function () {
         <p class="ro-f2l">${F.seasons} season${F.seasons === 1 ? '' : 's'}${F.first ? ' since ' + F.first : ''} · ${F.starts} starts${rec ? ' · ' + rec : ''}${F.pps != null ? ` · <b title="FBP career, every team, regular season and playoffs">${F.pps.toFixed(1)} a start</b> career` : ''}${r.gp ? ` · ${(r.pts / r.gp).toFixed(1)} a game this year` : ''}</p>
         ${hons || now ? `<div class="ro-f2c">${hons}${now}</div>` : ''}</div></section>`;
   }
+  // 2027 auction budget: the default plus auction cash moved in trades and any adjustments (data/budgets.json)
+  function budLine(f) {
+    const B = espn('BUD', 'data/budgets.json'); if (!B || B.failed) return '';
+    const base = B.default || 200, adj = [];
+    (B.adjustments || []).filter(x => x.team === f).forEach(x => adj.push({ amt: Number(x.amount || 0), note: x.note || '' }));
+    (B.trades || []).forEach(tr => { if (tr.cash && f in tr.cash) adj.push({ amt: Number(tr.cash[f]), note: (tr.terms || []).join('; ') }); });
+    const na = (B.adjustments || []).filter(x => x.team === f).length, nt = adj.length - na;
+    const net = adj.reduce((s, x) => s + x.amt, 0), m = n => (n < 0 ? '−$' : '+$') + Math.abs(n);
+    const tip = adj.map(x => `${m(x.amt)}: ${x.note}`).join('\n\n');
+    return `<li${tip ? ` title="${X.esc(tip)}"` : ''}><b>${B.season || 2027} auction budget</b> $${base + net}${adj.length ? ` <small>(${m(net)} ${nt ? `from ${nt} trade${nt > 1 ? 's' : ''}` : ''}${nt && na ? ' and ' : ''}${na ? 'adjustments' : ''})</small>` : ` <small>(the standard $${base})</small>`}</li>`;
+  }
   // State of the Team: where the trade deadline finds them (data/trading-floor.json)
   function outlook(f) {
     const D = espn('TF', 'data/trading-floor.json'), t = D && !D.failed ? (D.teams || {})[f] : null; if (!t || !t.outlook) return '';
@@ -761,7 +772,8 @@ window.FBPRosters = (function () {
     return `<div class="ro-outl"><p><span class="tf-out ${OUTC[t.outlook]}">${esc(t.outlook)}</span> <b>${Math.round(t.playoff)}% playoff odds</b>: ${why}.${dl ? ` Trade deadline ${dl}.` : ''}</p>
       <ul>${t.deep && t.deep.length ? `<li><b>Deep</b> at ${list(t.deep)}${t.thin && t.thin.length ? `; <b>thin</b> at ${list(t.thin)}` : ''}</li>` : t.thin && t.thin.length ? `<li><b>Thin</b> at ${list(t.thin)}</li>` : ''}
         ${t.cap27 != null ? `<li><b>2027:</b> keeping its ${t.keepN} players rated 75+ would cost $${Math.round(t.keepCost)} against a $${t.cap27} budget (${t.room27 >= 0 ? '$' + Math.round(t.room27) + ' to spare' : '$' + Math.round(-t.room27) + ' over'})</li>` : ''}
-        ${pk ? `<li><b>Picks</b> ${pk}${(t.picks || []).some(p => p.from !== f) ? ' <small>(* acquired)</small>' : ''}</li>` : ''}</ul>
+        ${pk ? `<li><b>Picks</b> ${pk}${(t.picks || []).some(p => p.from !== f) ? ' <small>(* acquired)</small>' : ''}</li>` : ''}
+        ${budLine(f)}</ul>
       <a class="ro-tfl" href="#now/trade">Trading Floor ›</a></div>`;
   }
 
