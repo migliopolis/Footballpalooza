@@ -1,13 +1,13 @@
 {
  "season": 2027,
  "mode": "projected",
- "asOf": "2026-12-10",
+ "asOf": "2026-12-11",
  "board": {
   "name": "Mike Kashuba's 2027 Rookie Draft Superflex Big Board 4.0 (Footballguys)",
   "url": "https://www.footballguys.com/article/2027-dynasty-rookie-rankings-big-board-v4",
   "date": "2026-10-21"
  },
- "note": "Rookie order: Mike Kashuba's 2027 Rookie Draft Superflex Big Board 4.0 (Footballguys). Projected NFL picks: the Rookie Pricer's sources (as of 2026-12-10); players no NFL source mentions price as undrafted.",
+ "note": "Rookie order: Mike Kashuba's 2027 Rookie Draft Superflex Big Board 4.0 (Footballguys). Projected NFL picks: the Rookie Pricer's sources (as of 2026-12-11); players no NFL source mentions price as undrafted.",
  "players": [
   {
    "rank": 1,
@@ -49,7 +49,7 @@
    "name": "Darian Mensah",
    "pos": "QB",
    "school": "Miami",
-   "nflPick": 27
+   "nflPick": 28
   },
   {
    "rank": 7,
@@ -77,14 +77,14 @@
    "name": "Cam Coleman",
    "pos": "WR",
    "school": "Texas",
-   "nflPick": 29
+   "nflPick": 28
   },
   {
    "rank": 11,
    "name": "Nick Marsh",
    "pos": "WR",
    "school": "Indiana",
-   "nflPick": 14
+   "nflPick": 18
   },
   {
    "rank": 12,
@@ -105,14 +105,14 @@
    "name": "Arch Manning",
    "pos": "QB",
    "school": "Texas",
-   "nflPick": 17
+   "nflPick": 16
   },
   {
    "rank": 15,
    "name": "Trey'Dez Green",
    "pos": "TE",
    "school": "LSU",
-   "nflPick": 25
+   "nflPick": 29
   },
   {
    "rank": 16,
@@ -175,7 +175,7 @@
    "name": "Wyatt Young",
    "pos": "WR",
    "school": "Oklahoma State",
-   "nflPick": 32
+   "nflPick": 96
   },
   {
    "rank": 25,
@@ -203,7 +203,7 @@
    "name": "Reed Harris",
    "pos": "WR",
    "school": "Arizona State",
-   "nflPick": 18
+   "nflPick": 14
   },
   {
    "rank": 29,
@@ -273,7 +273,7 @@
    "name": "LaNorris Sellers",
    "pos": "QB",
    "school": "South Carolina",
-   "nflPick": 97
+   "nflPick": 25
   },
   {
    "rank": 39,

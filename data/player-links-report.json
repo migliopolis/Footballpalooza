@@ -1655,6 +1655,15 @@
    "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
   },
   {
+   "mfl": "14118",
+   "mflName": "Lil'Jordan Humphrey",
+   "pos": "WR",
+   "team": "DEN",
+   "fbp": null,
+   "espn": "4039057",
+   "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
+  },
+  {
    "mfl": "17314",
    "mflName": "Luke Floriea",
    "pos": "WR",
@@ -1742,15 +1751,6 @@
    "team": "FA",
    "fbp": null,
    "espn": "4570242",
-   "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
-  },
-  {
-   "mfl": "15109",
-   "mflName": "Nick Westbrook-Ikhine",
-   "pos": "WR",
-   "team": "IND",
-   "fbp": null,
-   "espn": "3929785",
    "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
   },
   {
