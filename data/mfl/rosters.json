@@ -1678,20 +1678,20 @@
      },
      {
       "contractInfo": "",
-      "contractStatus": "",
-      "contractYear": "",
-      "drafted": "BB $0",
-      "id": "12678",
-      "salary": "",
-      "status": "ROSTER"
-     },
-     {
-      "contractInfo": "",
       "contractStatus": "1.09 2025",
       "contractYear": "2/5",
       "drafted": "Trade",
       "id": "17068",
       "salary": "8",
+      "status": "ROSTER"
+     },
+     {
+      "contractInfo": "",
+      "contractStatus": "",
+      "contractYear": "",
+      "drafted": "Draft 4.12 $1 (2024)",
+      "id": "16684",
+      "salary": "",
       "status": "ROSTER"
      },
      {
