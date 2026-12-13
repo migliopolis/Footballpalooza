@@ -668,7 +668,7 @@
         if (st) { out.push(['rv', 'Revenge game', `${short(p.id)} faces ${abbr(o.id)}, who ${st[6] === 'T' ? 'traded' : 'released'} him`]); break rv; } }
       const D = X.draftOrder || [], pk = id => (D.find(d => d.id === id) || {}).pick;
       if (pk(a.id) && pk(b.id) && pk(a.id) <= 6 && pk(b.id) <= 6 && Math.abs(pk(a.id) - pk(b.id)) <= 2)
-        out.push(['dr', pk(a.id) + pk(b.id) === 3 ? '1.01 Bowl' : 'Draft stakes', `${abbr(a.id)} pick ${pk(a.id)} and ${abbr(b.id)} pick ${pk(b.id)} in the draft order right now${pk(a.id) + pk(b.id) === 3 ? ': the loser has the inside track to the 1.01' : ''}`]);   // picks 1 and 2: the 1.01 Bowl
+        out.push(['dr', [a.id, b.id].sort().join() === '0006,0008' ? 'Toilet Bowl' : pk(a.id) + pk(b.id) === 3 ? '1.01 Bowl' : 'Draft stakes', `${abbr(a.id)} pick ${pk(a.id)} and ${abbr(b.id)} pick ${pk(b.id)} in the draft order right now${pk(a.id) + pk(b.id) === 3 ? ': the loser has the inside track to the 1.01' : ''}`]);   // picks 1 and 2: the 1.01 Bowl
       const da = (stand(a.id) || {}).divisionName, db = (stand(b.id) || {}).divisionName;
       if (da && da === db && !out.length) out.push(['dv', 'Division rivalry', `Both in the ${da}`]);   // only when nothing else applies
       return out; };
