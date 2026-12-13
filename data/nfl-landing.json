@@ -1,35 +1,35 @@
 {
  "source": "NFL Mock Draft Database",
  "url": "https://www.nflmockdraftdatabase.com/mock-drafts/2027/consensus-mock-draft-2027",
- "asOf": "2026-12-12",
+ "asOf": "2026-12-13",
  "note": "Projected NFL landing spot per rookie. consensus = the team at his pick in the 1-week consensus mock (round 1); recent = the team holding his median pick in mocks from the last two weeks (Tankathon order); most = the team he is most often mocked to.",
  "players": {
   "Jeremiah Smith": {
    "team": "LAC",
    "pick": 1,
    "basis": "consensus",
-   "mocks": 6,
+   "mocks": 10,
    "mostMocked": "LAC"
   },
   "Jadan Baugh": {
    "team": "CIN",
    "pick": 23,
    "basis": "consensus",
-   "mocks": 4,
+   "mocks": 6,
    "mostMocked": "MIN"
   },
   "Charlie Becker": {
    "team": "ARI",
    "pick": 7,
    "basis": "consensus",
-   "mocks": 6,
+   "mocks": 10,
    "mostMocked": "TB"
   },
   "Drew Mestemaker": {
    "team": "MIA",
    "pick": 2,
    "basis": "consensus",
-   "mocks": 6,
+   "mocks": 10,
    "mostMocked": "MIA"
   },
   "Ahmad Hardy": {
@@ -43,7 +43,7 @@
    "team": "MIN",
    "pick": 28,
    "basis": "consensus",
-   "mocks": 5,
+   "mocks": 9,
    "mostMocked": "CLE"
   },
   "Kewan Lacy": {
@@ -57,28 +57,28 @@
    "team": "NYJ",
    "pick": 4,
    "basis": "consensus",
-   "mocks": 6,
+   "mocks": 10,
    "mostMocked": "NYJ"
   },
   "KJ Duff": {
    "team": "KC",
    "pick": null,
    "basis": "most",
-   "mocks": 1,
+   "mocks": 3,
    "mostMocked": "KC"
   },
   "Cam Coleman": {
-   "team": "LV",
-   "pick": null,
-   "basis": "most",
-   "mocks": 3,
+   "team": "DEN",
+   "pick": 29,
+   "basis": "recent",
+   "mocks": 5,
    "mostMocked": "LV"
   },
   "Nick Marsh": {
    "team": "SEA",
    "pick": 18,
    "basis": "consensus",
-   "mocks": 4,
+   "mocks": 7,
    "mostMocked": "LV"
   },
   "Nate Frazier": {
@@ -92,21 +92,21 @@
    "team": "PIT",
    "pick": 24,
    "basis": "consensus",
-   "mocks": 3,
+   "mocks": 6,
    "mostMocked": "NYJ"
   },
   "Arch Manning": {
-   "team": "NE",
-   "pick": 16,
+   "team": "NYJ",
+   "pick": 12,
    "basis": "recent",
-   "mocks": 6,
+   "mocks": 8,
    "mostMocked": "ARI"
   },
   "Trey'Dez Green": {
    "team": "DEN",
    "pick": 29,
    "basis": "consensus",
-   "mocks": 4,
+   "mocks": 5,
    "mostMocked": "CAR"
   },
   "Ryan Wingo": {
@@ -127,7 +127,7 @@
    "team": "DEN",
    "pick": null,
    "basis": "most",
-   "mocks": 2,
+   "mocks": 4,
    "mostMocked": "DEN"
   },
   "Deuce Alexander": {
@@ -148,7 +148,7 @@
    "team": "KC",
    "pick": null,
    "basis": "most",
-   "mocks": 0,
+   "mocks": 2,
    "mostMocked": "KC"
   },
   "Trinidad Chambliss": {
@@ -176,7 +176,7 @@
    "team": "LV",
    "pick": 14,
    "basis": "consensus",
-   "mocks": 3,
+   "mocks": 4,
    "mostMocked": "KC"
   },
   "Raleek Brown": {
@@ -190,7 +190,7 @@
    "team": "ATL",
    "pick": 6,
    "basis": "consensus",
-   "mocks": 7,
+   "mocks": 9,
    "mostMocked": "ARI"
   },
   "Isaac Brown": {

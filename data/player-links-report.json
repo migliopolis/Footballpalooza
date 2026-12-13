@@ -2,11 +2,11 @@
  "summary": {
   "linked": 953,
   "mfl": 941,
-  "spellingFixed": 52,
+  "spellingFixed": 50,
   "name": 12,
   "unmatched": 3,
-  "rosteredLinked": 260,
-  "rosteredTotal": 260
+  "rosteredLinked": 259,
+  "rosteredTotal": 259
  },
  "mismatch": [],
  "byName": [
@@ -581,6 +581,15 @@
    "team": "FA",
    "fbp": null,
    "espn": "4245645",
+   "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
+  },
+  {
+   "mfl": "17821",
+   "mflName": "Gregory Desrosiers",
+   "pos": "RB",
+   "team": "NYG",
+   "fbp": null,
+   "espn": "4691889",
    "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
   },
   {
@@ -1655,15 +1664,6 @@
    "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
   },
   {
-   "mfl": "14118",
-   "mflName": "Lil'Jordan Humphrey",
-   "pos": "WR",
-   "team": "DEN",
-   "fbp": null,
-   "espn": "4039057",
-   "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
-  },
-  {
    "mfl": "17314",
    "mflName": "Luke Floriea",
    "pos": "WR",
@@ -1850,6 +1850,15 @@
    "team": "FA",
    "fbp": null,
    "espn": "4362630",
+   "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
+  },
+  {
+   "mfl": "17088",
+   "mflName": "Theo Wease",
+   "pos": "WR",
+   "team": "LAC",
+   "fbp": null,
+   "espn": "4426535",
    "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
   },
   {

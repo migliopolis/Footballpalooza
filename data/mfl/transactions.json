@@ -1,6 +1,19 @@
 {
- "fetched": "2026-12-12T17:06:47+00:00",
+ "fetched": "2026-12-13T07:00:53+00:00",
  "transactions": [
+  {
+   "franchise": "0001",
+   "timestamp": "1797134977",
+   "transaction": "|14071,",
+   "type": "FREE_AGENT"
+  },
+  {
+   "by_commish": "1",
+   "franchise": "0008",
+   "timestamp": "1797134611",
+   "transaction": "12678,|16684,",
+   "type": "FREE_AGENT"
+  },
   {
    "franchise": "0008",
    "timestamp": "1797094800",

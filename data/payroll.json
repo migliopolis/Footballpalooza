@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-12T17:09:58+00:00",
+ "generated": "2026-12-13T07:03:53+00:00",
  "first": 2019,
  "current": 2026,
  "totals": {
-  "paid": 18019,
-  "contracts": 1688,
+  "paid": 18005,
+  "contracts": 1687,
   "players": 604,
   "excludedWaivers": 224,
   "excludedDollars": 1402,
@@ -395,25 +395,6 @@
    "ptsPerDollar": 6.0
   },
   {
-   "id": "14071",
-   "name": "David Montgomery",
-   "pos": "RB",
-   "espn": "4035538",
-   "total": 179,
-   "seasons": 8,
-   "first": 2019,
-   "last": 2026,
-   "teams": [
-    "0012",
-    "0001",
-    "0010",
-    "0011"
-   ],
-   "peak": 50,
-   "peakYear": 2019,
-   "ptsPerDollar": 5.9
-  },
-  {
    "id": "13319",
    "name": "Aaron Jones Sr.",
    "pos": "RB",
@@ -468,6 +449,25 @@
    "peak": 42,
    "peakYear": 2026,
    "ptsPerDollar": 7.2
+  },
+  {
+   "id": "14071",
+   "name": "David Montgomery",
+   "pos": "RB",
+   "espn": "4035538",
+   "total": 165,
+   "seasons": 7,
+   "first": 2019,
+   "last": 2025,
+   "teams": [
+    "0012",
+    "0001",
+    "0010",
+    "0011"
+   ],
+   "peak": 50,
+   "peakYear": 2019,
+   "ptsPerDollar": 5.9
   },
   {
    "id": "13146",
@@ -1261,13 +1261,13 @@
   },
   {
    "year": 2026,
-   "total": 2324,
-   "contracts": 219,
+   "total": 2310,
+   "contracts": 218,
    "share": {
-    "RB": 45.4,
-    "WR": 38.9,
+    "RB": 45.1,
+    "WR": 39.2,
     "TE": 6.1,
-    "QB": 8.2,
+    "QB": 8.3,
     "DEF": 1.4
    },
    "top": [

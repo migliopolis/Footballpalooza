@@ -3,7 +3,7 @@
  "week": 14,
  "through": 13,
  "since": 2019,
- "generated": "2026-12-12T17:10:25+00:00",
+ "generated": "2026-12-13T07:04:14+00:00",
  "games": [
   {
    "away": "0010",
@@ -313,7 +313,7 @@
      "low": 98.0,
      "allPlay": "94-48-1",
      "winProb": 48,
-     "proj": 126.7,
+     "proj": 127.3,
      "projZero": 0,
      "lineup": [
       "16185",
@@ -1300,7 +1300,7 @@
      "low": 37.0,
      "allPlay": "44-99",
      "winProb": 55,
-     "proj": 69.1,
+     "proj": 71.2,
      "projZero": 1,
      "lineup": [
       "16152",
@@ -1320,7 +1320,7 @@
       "15798",
       "15284"
      ],
-     "guessProj": 69.1,
+     "guessProj": 71.2,
      "playoff": 0.0,
      "bye": 0.0,
      "ifWin": [
@@ -1348,8 +1348,8 @@
      "low": 64.3,
      "allPlay": "31-111-1",
      "winProb": 45,
-     "proj": 59.3,
-     "projZero": 0,
+     "proj": 52.3,
+     "projZero": 1,
      "lineup": [
       "16213",
       "16788",
