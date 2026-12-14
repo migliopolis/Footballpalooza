@@ -8,28 +8,28 @@
    "team": "MIA",
    "pick": 1,
    "basis": "recent",
-   "mocks": 14,
+   "mocks": 16,
    "mostMocked": "LAC"
   },
   "Jadan Baugh": {
-   "team": "PIT",
-   "pick": 23,
-   "basis": "recent",
-   "mocks": 9,
+   "team": "CIN",
+   "pick": 25,
+   "basis": "consensus",
+   "mocks": 11,
    "mostMocked": "MIN"
   },
   "Charlie Becker": {
    "team": "NYJ",
    "pick": 9,
    "basis": "recent",
-   "mocks": 13,
+   "mocks": 15,
    "mostMocked": "TB"
   },
   "Drew Mestemaker": {
-   "team": "TEN",
-   "pick": 2,
-   "basis": "recent",
-   "mocks": 14,
+   "team": "MIA",
+   "pick": 1,
+   "basis": "consensus",
+   "mocks": 16,
    "mostMocked": "MIA"
   },
   "Ahmad Hardy": {
@@ -40,10 +40,10 @@
    "mostMocked": "HOU"
   },
   "Darian Mensah": {
-   "team": "MIN",
-   "pick": 28,
+   "team": "CLE",
+   "pick": 17,
    "basis": "consensus",
-   "mocks": 11,
+   "mocks": 13,
    "mostMocked": "CLE"
   },
   "Kewan Lacy": {
@@ -54,16 +54,16 @@
    "mostMocked": "HOU"
   },
   "CJ Carr": {
-   "team": "NO",
-   "pick": 4,
-   "basis": "recent",
-   "mocks": 14,
+   "team": "ATL",
+   "pick": 5,
+   "basis": "consensus",
+   "mocks": 16,
    "mostMocked": "NYJ"
   },
   "KJ Duff": {
-   "team": "BUF",
-   "pick": 31,
-   "basis": "consensus",
+   "team": "KC",
+   "pick": null,
+   "basis": "most",
    "mocks": 3,
    "mostMocked": "KC"
   },
@@ -78,7 +78,7 @@
    "team": "LV",
    "pick": 14,
    "basis": "consensus",
-   "mocks": 10,
+   "mocks": 12,
    "mostMocked": "LV"
   },
   "Nate Frazier": {
@@ -89,16 +89,16 @@
    "mostMocked": "PHI"
   },
   "Dante Moore": {
-   "team": "PHI",
-   "pick": 24,
-   "basis": "recent",
-   "mocks": 8,
+   "team": "PIT",
+   "pick": 23,
+   "basis": "consensus",
+   "mocks": 9,
    "mostMocked": "NYJ"
   },
   "Arch Manning": {
-   "team": "TB",
-   "pick": 13,
-   "basis": "recent",
+   "team": "ARI",
+   "pick": 10,
+   "basis": "consensus",
    "mocks": 10,
    "mostMocked": "ARI"
   },
@@ -106,7 +106,7 @@
    "team": "DEN",
    "pick": 29,
    "basis": "consensus",
-   "mocks": 7,
+   "mocks": 8,
    "mostMocked": "CAR"
   },
   "Ryan Wingo": {
@@ -145,16 +145,16 @@
    "mostMocked": "DEN"
   },
   "Ryan Coleman-Williams": {
-   "team": "TEN",
-   "pick": 30,
-   "basis": "consensus",
+   "team": "KC",
+   "pick": null,
+   "basis": "most",
    "mocks": 2,
    "mostMocked": "KC"
   },
   "Trinidad Chambliss": {
-   "team": "CLE",
-   "pick": null,
-   "basis": "most",
+   "team": "MIN",
+   "pick": 28,
+   "basis": "consensus",
    "mocks": 4,
    "mostMocked": "CLE"
   },
@@ -173,10 +173,10 @@
    "mostMocked": "LAR"
   },
   "Reed Harris": {
-   "team": "NE",
-   "pick": 18,
+   "team": "SEA",
+   "pick": 22,
    "basis": "recent",
-   "mocks": 7,
+   "mocks": 9,
    "mostMocked": "KC"
   },
   "Raleek Brown": {
@@ -189,8 +189,8 @@
   "Austin Simmons": {
    "team": "NYJ",
    "pick": 6,
-   "basis": "recent",
-   "mocks": 13,
+   "basis": "consensus",
+   "mocks": 15,
    "mostMocked": "ARI"
   },
   "Isaac Brown": {
