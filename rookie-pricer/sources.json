@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "asOf": "2026-12-13",
+ "asOf": "2026-12-14",
  "mode": "projected",
  "settings": {
   "windowDays": 60,
@@ -331,7 +331,7 @@
  "nflSources": [
   {
    "name": "NFL Mock Draft Database consensus mock (1 week) and recent mocks",
-   "date": "2026-12-13",
+   "date": "2026-12-14",
    "url": "https://www.nflmockdraftdatabase.com/mock-drafts/2027/consensus-mock-draft-2027",
    "type": "mock",
    "weight": 3,
@@ -340,10 +340,11 @@
     "Drew Mestemaker": 2,
     "CJ Carr": 4,
     "Austin Simmons": 6,
-    "Charlie Becker": 7,
-    "Arch Manning": 12,
+    "Charlie Becker": 9,
+    "Arch Manning": 13,
     "Nick Marsh": 14,
-    "Jadan Baugh": 22,
+    "Reed Harris": 18,
+    "Jadan Baugh": 23,
     "Dante Moore": 24,
     "Darian Mensah": 28,
     "Cam Coleman": 29,
