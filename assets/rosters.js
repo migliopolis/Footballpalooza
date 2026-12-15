@@ -769,7 +769,9 @@ window.FBPRosters = (function () {
     const picks = {}; (t.picks || []).forEach(p => (picks[p.y] = picks[p.y] || []).push(rd(p.r) + (p.from !== f ? '*' : '')));
     const pk = Object.entries(picks).map(([y, a]) => `${y}: ${a.join(', ')}`).join(' · ');
     const dl = D.deadline ? new Date(D.deadline).toLocaleDateString([], { month: 'short', day: 'numeric' }) : '';
-    return `<div class="ro-outl"><p><span class="tf-out ${OUTC[t.outlook]}">${esc(t.outlook)}</span> <b>${Math.round(t.playoff)}% playoff odds</b>: ${why}.${dl ? ` Trade deadline ${dl}.` : ''}</p>
+    // after the deadline the buy/sell read is moot: just the roster, 2027 and pick lines
+    const past = D.deadline && Date.parse(D.deadline) <= Date.now();
+    return `<div class="ro-outl">${past ? '' : `<p><span class="tf-out ${OUTC[t.outlook]}">${esc(t.outlook)}</span> <b>${Math.round(t.playoff)}% playoff odds</b>: ${why}.${dl ? ` Trade deadline ${dl}.` : ''}</p>`}
       <ul>${t.deep && t.deep.length ? `<li><b>Deep</b> at ${list(t.deep)}${t.thin && t.thin.length ? `; <b>thin</b> at ${list(t.thin)}` : ''}</li>` : t.thin && t.thin.length ? `<li><b>Thin</b> at ${list(t.thin)}</li>` : ''}
         ${t.cap27 != null ? `<li><b>2027:</b> keeping its ${t.keepN} players rated 75+ would cost $${Math.round(t.keepCost)} against a $${t.cap27} budget (${t.room27 >= 0 ? '$' + Math.round(t.room27) + ' to spare' : '$' + Math.round(-t.room27) + ' over'})</li>` : ''}
         ${pk ? `<li><b>Picks</b> ${pk}${(t.picks || []).some(p => p.from !== f) ? ' <small>(* acquired)</small>' : ''}</li>` : ''}
@@ -954,7 +956,7 @@ window.FBPRosters = (function () {
       ${teamHead(t, pickd, ctx)}
       ${faceCard(t, ctx)}
       ${(t.note && t.note.body) || outlook(pickd) ? `<section class="card ro-card ro-note ro-fold${noteShut ? ' shut' : ''}"><button type="button" class="ro-tog" data-ro-fold="note" aria-expanded="${!noteShut}"><span class="ro-car" aria-hidden="true"></span><h2>State of the Team</h2></button>
-        <div class="ro-fb">${outlook(pickd)}${t.note && t.note.body ? `<p>${esc(t.note.body)}</p>` : ''}${t.note && (t.note.last || t.note.news) ? `<hr>${t.note.last ? `<p><b>Last week.</b> ${esc(t.note.last.replace(/^Week \d+: /, '').replace(/^./, c => c.toUpperCase()))}</p>` : ''}${t.note.news ? `<p><b>Team news.</b> ${esc(t.note.news)}</p>` : ''}` : ''}${t.note && t.note.next ? `<hr><p>${esc(t.note.next)}</p>` : ''}<small>Through week ${R.through} · from the standings, scores and the playoff simulation</small></div></section>` : ''}
+        <div class="ro-fb">${outlook(pickd)}${t.note && t.note.body ? `<p>${esc(t.note.body)}</p>` : ''}${t.note && t.note.history ? `<p class="ro-hist"><b>History.</b> ${esc(t.note.history)}</p>` : ''}${t.note && (t.note.last || t.note.news) ? `<hr>${t.note.last ? `<p><b>Last week.</b> ${esc(t.note.last.replace(/^Week \d+: /, '').replace(/^./, c => c.toUpperCase()))}</p>` : ''}${t.note.news ? `<p><b>Team news.</b> ${esc(t.note.news)}</p>` : ''}` : ''}${t.note && t.note.next ? `<hr><p>${esc(t.note.next)}</p>` : ''}<small>${R.noteFinal ? `Final ${esc(String(R.season || ''))} regular season · from the standings, scores and league history since 2019` : `Through week ${R.through} · from the standings, scores and the playoff simulation`}</small></div></section>` : ''}
       ${schedule(pickd, ctx, tmx)}
       ${weekly(t, esc, tmx)}
       ${moves(pickd, ctx)}

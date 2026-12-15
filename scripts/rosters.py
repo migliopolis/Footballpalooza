@@ -172,6 +172,8 @@ def next_line(mu, abbr_name):
     """the Up next line: the next opponent, the win chance, and what a win or a loss does to the playoff odds"""
     if not mu:
         return ''
+    if mu.get('po'):
+        return mu['po'].replace('{opp}', abbr_name(mu['opp'])) if mu.get('opp') else mu['po']
     opp = mu['opp']; p = mu['me']
     line = f"Up next: {abbr_name(opp)} in week {mu['week']}"
     if p.get('winProb') is not None:
@@ -183,7 +185,7 @@ def next_line(mu, abbr_name):
     return line
 
 
-def season_note(f, t, s, std, mu, started, names, abbr_name):
+def season_note(f, t, s, std, mu, started, names, abbr_name, final=None, hist=None):
     """State of the Team: a short paragraph on the season (facts, then a line or two of read on them) and, separately,
     the next game. Returns {'body': ..., 'next': ...}. The read comes from signals in the numbers (record vs. all-play,
     lineup efficiency, recent form, how much the lineup leans on one player, week-to-week swings), never put-downs."""
@@ -194,13 +196,30 @@ def season_note(f, t, s, std, mu, started, names, abbr_name):
     pf_rank = sorted(std, key=lambda x: -x['pf']).index(s) + 1
     seed = s.get('seed')
     where = (f"{ordinal(s['divisionRank'])} in the {s['divisionName']}" if s.get('divisionName') else '')
-    spot = f"the {seed} seed today" if seed else "outside the playoff picture today"
-    out = [f"{t['name']} {'are' if t['name'].endswith('s') and not t['name'].endswith('ss') else 'is'} {rec}, {where} and {spot}, "
-           f"with {s['pf']:,.1f} points ({ordinal(pf_rank)} in the league)."]
+    verb = 'are' if t['name'].endswith('s') and not t['name'].endswith('ss') else 'is'
+    if final:
+        sd = next((x for x in final['seeds'] if x['id'] == f), None)
+        if not sd:
+            spot = 'missed the playoffs'
+        elif sd['via'] == 'division':
+            spot = f"won the {s.get('divisionName', 'division')} for the {sd['seed']} seed" + (' and a first-round bye' if sd['seed'] <= 2 else '')
+            where = ''
+        elif sd['via'] == 'wild card':
+            spot = f"took a wild card as the {sd['seed']} seed"
+        else:
+            spot = f"took the {sd['seed']} seed on all-play wins"
+        out = [f"{t['name']} finished the regular season {rec}{', ' + where + ', and ' if where else ' and '}{spot}, with {s['pf']:,.1f} points ({ordinal(pf_rank)} in the league)."]
+    else:
+        spot = f"the {seed} seed today" if seed else "outside the playoff picture today"
+        out = [f"{t['name']} {verb} {rec}, {where} and {spot}, "
+               f"with {s['pf']:,.1f} points ({ordinal(pf_rank)} in the league)."]
     st = s.get('streak') or ''
     last3 = W[-3:]; l3 = sum(x['pts'] for x in last3) / len(last3)
     if st[:1] in 'WL' and st[1:].isdigit() and int(st[1:]) >= 2:
-        out.append(f"They've {'won' if st[0] == 'W' else 'lost'} {int(st[1:])} straight, averaging {l3:.1f} over the last three weeks.")
+        if final:
+            out.append(f"They finished on a {int(st[1:])}-game {'winning' if st[0] == 'W' else 'losing'} streak, averaging {l3:.1f} over the last three weeks.")
+        else:
+            out.append(f"They've {'won' if st[0] == 'W' else 'lost'} {int(st[1:])} straight, averaging {l3:.1f} over the last three weeks.")
     else:
         lw = W[-1]
         out.append(f"They {'won' if lw['res'] == 'W' else 'lost' if lw['res'] == 'L' else 'tied'} in week {lw['w']}, {lw['pts']:.1f} to {lw['oppPts']:.1f} against {abbr_name(lw['opp'])}, "
@@ -224,7 +243,12 @@ def season_note(f, t, s, std, mu, started, names, abbr_name):
     lead = names.get(top[0][0], '') if top else ''
     pick = lambda *v: v[int(f) % len(v)]   # two wordings per read, so teams with the same read don't sound alike
     reads = []
-    if luck >= 1.2:
+    inn = bool(final) and any(x['id'] == f for x in final['seeds'])
+    if final and luck >= 1.2:
+        reads.append((luck, "The record ran ahead of the scoring all year: they won more games than the points alone would predict."))
+    elif final and luck <= -1.2:
+        reads.append((-luck, "The scoring was better than the record all year" + (", which makes them a tougher out than their seed suggests." if inn else ", so the standings undersold this team.")))
+    elif luck >= 1.2:
         reads.append((luck, pick("The record has run ahead of the scoring, so the close ones have broken their way; keeping that up means the points need to catch up to the wins.",
                                  "They've won more than the points alone would predict. That's a credit to timing, and the next step is scoring like the record says.")))
     elif luck <= -1.2:
@@ -238,6 +262,8 @@ def season_note(f, t, s, std, mu, started, names, abbr_name):
                                                     "The bench has been outscoring some of the starters. The talent is on the roster; picking the right week for each player is the next gain.")))
     if n >= 4 and l3 - avg >= 10:
         reads.append(((l3 - avg) / 8, pick("The arrow is pointing up, with the last few weeks the best stretch of the year.", "They're playing their best football right now.")))
+    elif final and n >= 4 and avg - l3 >= 10:
+        reads.append(((avg - l3) / 8, "The last few weeks were quieter than the start" + (", so finding that early-season form again is the job in the playoffs." if inn else ", and the season faded down the stretch.")))
     elif n >= 4 and avg - l3 >= 10:
         reads.append(((avg - l3) / 8, pick("The last few weeks have been quieter than the start, so getting back to that early-season form is the job now.",
                                            "The early-season pace has cooled; a couple of strong weeks would get things back on track.")))
@@ -253,7 +279,113 @@ def season_note(f, t, s, std, mu, started, names, abbr_name):
     for _, line in sorted(reads, key=lambda r: -r[0])[:2]:
         out.append(line)
     nxt = next_line(mu, abbr_name)
-    return {'body': ' '.join(out), 'next': nxt}
+    res = {'body': ' '.join(out), 'next': nxt}
+    if hist:
+        res['history'] = hist
+    return res
+
+
+def history_notes(f, s, seeds, ref, season, std=None, games=None):
+    """Historical context for State of the Team: how this season stacks up against the franchise's own seasons and
+    every team-season since 2019 (record, scoring, all-play, playoff runs, titles). Returns the one or two most
+    notable lines, or '' when nothing stands out."""
+    yrs = sorted(y for y in (ref.get('standings_by_year') or {}) if y.isdigit() and int(y) < int(season))
+    if not yrs:
+        return ''
+    def row(x):
+        w, l, tie = int(x['h2hw']), int(x['h2hl']), int(x.get('h2ht') or 0)
+        apw, apl, apt = (int(v) for v in (x.get('all_play_wlt') or '0-0-0').split('-'))
+        g = w + l + tie
+        return {'w': w, 'l': l, 't': tie, 'g': g, 'pct': (w + tie / 2) / g if g else 0, 'ppg': float(x['pf']) / g if g else 0,
+                'ap': (apw + apt / 2) / (apw + apl + apt) if apw + apl + apt else 0}
+    past = {y: {x['franchise']: row(x) for x in ref['standings_by_year'][y]} for y in yrs}
+    g = s['w'] + s['l'] + s.get('t', 0)
+    apn = s['allPlayW'] + s['allPlayL'] + s.get('allPlayT', 0)
+    me = {'w': s['w'], 'l': s['l'], 't': s.get('t', 0), 'g': g, 'pct': (s['w'] + s.get('t', 0) / 2) / g if g else 0,
+          'ppg': s['pf'] / g if g else 0, 'ap': (s['allPlayW'] + s.get('allPlayT', 0) / 2) / apn if apn else 0}
+    recs = lambda r: f"{r['w']}-{r['l']}" + (f"-{r['t']}" if r['t'] else '')
+    mine = {y: past[y][f] for y in yrs if f in past[y]}
+    notes = []
+    # record against the franchise's own seasons
+    if mine:
+        best = max(mine.items(), key=lambda kv: kv[1]['pct']); worst = min(mine.items(), key=lambda kv: kv[1]['pct'])
+        if me['pct'] > best[1]['pct']:
+            notes.append((6, f"{recs(me)} is the franchise's best record since the league moved to MFL in 2019 (the old best: {recs(best[1])} in {best[0]})."))
+        elif me['pct'] < worst[1]['pct']:
+            notes.append((5, f"{recs(me)} is the franchise's worst record since 2019 (the old low: {recs(worst[1])} in {worst[0]})."))
+    # turnaround from last season, against every team-season since 2019
+    last = past[yrs[-1]].get(f)
+    if last:
+        jump = me['pct'] - last['pct']
+        swings = [past[y][x]['pct'] - past[yrs[i - 1]][x]['pct'] for i, y in enumerate(yrs) if i for x in past[y] if x in past[yrs[i - 1]]]
+        if jump > 0 and swings and jump > max(swings):
+            notes.append((7, f"Going from {recs(last)} to {recs(me)} is the biggest one-year turnaround in the league since 2019."))
+        elif jump < 0 and swings and jump < min(swings):
+            notes.append((6, f"Falling from {recs(last)} to {recs(me)} is the league's steepest one-year drop since 2019."))
+    # scoring and all-play against every team-season since 2019 (points per game, since season lengths differ)
+    allp = [(y, x, r) for y in yrs for x, r in past[y].items()]
+    for o in std or []:   # this season's other teams count too
+        if o['id'] != f:
+            og = o['w'] + o['l'] + o.get('t', 0); on = o['allPlayW'] + o['allPlayL'] + o.get('allPlayT', 0)
+            allp.append((season, o['id'], {'ppg': o['pf'] / og if og else 0, 'ap': (o['allPlayW'] + o.get('allPlayT', 0) / 2) / on if on else 0}))
+    allp_ap = [a for a in allp if a[2]['ap']]
+    n = len(allp) + 1
+    for key, what, fmt in (('ppg', 'points per game', lambda v: f"{v:.1f}"), ('ap', 'all-play win rate', lambda v: f"{v:.3f}".lstrip('0'))):
+        pool = allp if key == 'ppg' else allp_ap
+        n = len(pool) + 1
+        rank = 1 + sum(1 for _, _, r in pool if r[key] > me[key])
+        low = 1 + sum(1 for _, _, r in pool if r[key] < me[key])
+        if rank <= 3:
+            notes.append((5 - rank + (1 if key == 'ppg' else 0), f"Their {fmt(me[key])} {what} {'is the best' if rank == 1 else 'ranks ' + ordinal(rank)} of {n} team-seasons since 2019."))
+        elif low <= 3:
+            notes.append((5 - low, (f"Their {fmt(me[key])} {what} is the lowest of {n} team-seasons since 2019." if low == 1 else f"Their {fmt(me[key])} {what} ranks {ordinal(n - low + 1)} of {n} team-seasons since 2019, among the lowest in that time.")))
+    # playoff runs and droughts (6-team field each year: byes plus round-1 teams)
+    br = ref.get('playoff_brackets') or {}
+    made = {y: f in set(br[y].get('byes') or []) | {t_ for gm in br[y].get('round1_games') or [] for t_ in (gm['franchiseA'], gm['franchiseB'])} for y in yrs if y in br}
+    inn = any(x['id'] == f for x in seeds)
+    run = 0
+    for y in sorted(made, reverse=True):
+        if made[y]: run += 1
+        else: break
+    if inn and len(made) >= 3 and all(made.values()):
+        notes.append((6, f"They've made the playoffs every season since {min(made)}, {len(made) + 1} straight."))
+    elif inn and run >= 3:
+        notes.append((4, f"That's {run + 1} straight playoff trips."))
+    elif inn and made and not made[max(made)]:
+        prev_in = [y for y in made if made[y]]
+        if not prev_in:
+            notes.append((5, "It's their first playoff trip of the MFL era."))
+        elif int(season) - int(max(prev_in)) >= 3:
+            notes.append((4, f"It's their first playoff trip since {max(prev_in)}."))
+    elif not inn and run >= 3:
+        notes.append((4, f"It ends a run of {run} straight playoff trips."))
+    # titles
+    ch = {y: c.get('champion') for y, c in (ref.get('championships') or {}).items() if y.isdigit() and int(y) < int(season)}
+    won = sorted(y for y, c in ch.items() if c == f)
+    if inn and won:
+        last_y = max(ch)
+        if won[-1] == last_y:
+            notes.append((6, f"As the defending champions, they're trying to become the first team to win back-to-back titles since 2019"
+                             + (f" and to win their {ordinal(len(won) + 1)} title in {int(season) - int(won[0]) + 1} seasons ({', '.join(won)})." if len(won) > 1 else '.')))
+        else:
+            notes.append((3, f"They're chasing their {ordinal(len(won) + 1)} title since 2019 (they won in {', '.join(won)})."))
+    elif inn and not won and ch:
+        notes.append((2, "They're still looking for their first title of the MFL era."))
+    if games:
+        lastreg = {y: min((ref.get('playoff_weeks_by_year') or {}).get(y) or [99]) for y in yrs}
+        hist_sc = [float(gm['score' + k]) for y in yrs for gm in (ref.get('schedules_by_year') or {}).get(y) or []
+                   if int(gm['week']) < lastreg[y] for k in 'AB' if gm.get('score' + k) not in (None, '')]
+        cur_sc = [(sc, w_) for w_, a, sa, b, sb in games for sc, x in ((sa, a), (sb, b))]
+        mine_sc = [(sc, w_) for w_, a, sa, b, sb in games for sc, x in ((sa, a), (sb, b)) if x == f]
+        allsc = hist_sc + [sc for sc, _ in cur_sc]
+        if mine_sc and allsc:
+            lo = min(mine_sc); hi = max(mine_sc)
+            if lo[0] <= min(allsc):
+                notes.append((7, f"Their {lo[0]:.1f} in week {lo[1]} is the lowest score in any FBP game since 2019."))
+            if hi[0] >= max(allsc):
+                notes.append((7, f"Their {hi[0]:.1f} in week {hi[1]} is the highest score in any FBP game since 2019."))
+    notes.sort(key=lambda x: -x[0])
+    return ' '.join(t_ for _, t_ in notes[:2])
 
 
 NFL_NICK = {'Cardinals','Falcons','Ravens','Bills','Panthers','Bears','Bengals','Browns','Cowboys','Broncos','Lions','Packers','Texans','Colts','Jaguars','Chiefs','Raiders','Chargers','Rams','Dolphins','Vikings','Patriots','Saints','Giants','Jets','Eagles','Steelers','49ers','Seahawks','Buccaneers','Titans','Commanders'}
@@ -531,10 +663,31 @@ def main():
             nxt[f_] = {'week': g['week'], 'opp': g['opp'], 'me': {'winProb': g.get('winProb'), 'playoff': o.get('playoff'),
                                                                    'ifWin': g.get('ifWin'), 'ifLoss': g.get('ifLoss')}}
     std = ln['standings']
+    # once the regular season is over: final wording, history notes and the post-season's Up next
+    final = {'seeds': ln['seeds']} if played >= int(ln.get('lastRegularSeasonWeek') or 14) else None
+    ref = load(D('reference.json'), {}) or {}
+    season_yr = str(ln.get('season') or '')
+    season_yr = (re.search(r'\d{4}', season_yr) or re.search(r'\d{4}', '2026')).group(0)
+    if final:
+        P = (ln.get('playoffs') or {}).get('games') or []
+        pick = {d_['id']: d_['pick'] for d_ in ln.get('draftOrder') or []}
+        for f_ in st:
+            g = next((g for g in P if f_ in (g['a'], g['b']) and not g['done']), None)
+            if g and (g['a'] is None or g['b'] is None):
+                nxt[f_] = {'po': f"Up next: a first-round bye, then the semifinals in week {g['week']}."}
+            elif g:
+                o = g['a'] if g['b'] == f_ else g['b']
+                nxt[f_] = {'po': f"Up next: {g['label']} {'at' if g['a'] == f_ else 'against'} {{opp}} in week {g['week']}.", 'opp': o}
+            elif any(x['id'] == f_ for x in ln['seeds']) and any(g['a'] is None and g['b'] == f_ for g in P):
+                gw = next(g for g in P if g['b'] == f_ and g['a'] is None)
+                nxt[f_] = {'po': f"Up next: a first-round bye, then the semifinals in week {gw['week']}."}
+            elif not any(x['id'] == f_ for x in ln['seeds']):
+                nxt[f_] = {'po': f"The season's over. They pick {pick.get(f_, '?')} in the {ln.get('draftYear', '')} rookie draft, for now." if f_ in pick else "The season's over."}
     # written once a week: when a new week has been played. The daily refreshes keep that week's notes.
     prev = load(D('rosters.json'), {}) or {}
     tname = lambda x: (fr.get(x) or {}).get('name', x).strip()
-    if prev.get('noteWeek') == played:
+    NOTE_VER = 5   # bump to rewrite the notes mid-week (2: final regular-season wording and history notes)
+    if prev.get('noteWeek') == played and prev.get('noteVer') == NOTE_VER:
         for f, t in out_t.items():
             if (prev.get('teams') or {}).get(f, {}).get('note'):
                 t['note'] = prev['teams'][f]['note']
@@ -549,7 +702,8 @@ def main():
                 trades.append({'a': x['franchise'], 'b': x.get('franchise2'), 'toA': pl_(x.get('franchise2_gave_up', '')), 'toB': pl_(x.get('franchise1_gave_up', ''))})
         for f, t in out_t.items():
             if f in st:
-                note = season_note(f, t, st[f], std, nxt.get(f), started_by[f], names, tname)
+                note = season_note(f, t, st[f], std, nxt.get(f), started_by[f], names, tname, final,
+                                   history_notes(f, st[f], ln['seeds'], ref, season_yr, std, ln.get('games')) if final else None)
                 if note:
                     note.update(week_news(f, t, played, wr, names, espn, inj, trades, tname))
                     t['note'] = note
@@ -568,7 +722,7 @@ def main():
     face = face_of_franchise(cur, {f: [r['id'] for r in t['rows'] if r['pos'] != 'DEF'] for f, t in out_t.items()}, names, pos, espn)
     for f, v in face.items():
         out_t[f]['face'] = v
-    out = {'built': datetime.now(timezone.utc).isoformat(timespec='seconds'), 'season': cur, 'through': played, 'projWeek': int(pw), 'noteWeek': played,
+    out = {'built': datetime.now(timezone.utc).isoformat(timespec='seconds'), 'season': cur, 'through': played, 'projWeek': int(pw), 'noteWeek': played, 'noteVer': NOTE_VER, 'noteFinal': bool(final),
            'ecrUpdated': ecr.get('updated'), 'teams': out_t}
     with open(D('rosters.json'), 'w', encoding='utf-8') as fh:
         json.dump(out, fh, separators=(',', ':'), ensure_ascii=False)

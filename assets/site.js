@@ -3,7 +3,7 @@
 (() => {
   // Site version shown in the header. Add 0.0001 with every push Paul approves (see claude/github-push-setup.md),
   // and update the matching ?v= stamps on the script and stylesheet links in index.html so phones fetch fresh files.
-  const VERSION = '0.0343';
+  const VERSION = '0.0345';
   window.FBP = Object.assign(window.FBP || {}, { version: VERSION });
   // Share button in the header: the phone's own share sheet (Web Share API) for the page you're on;
   // where there's no share sheet (most desktop browsers), copy the link instead
@@ -543,7 +543,7 @@ window.FBP = Object.assign(window.FBP || {}, { champChip: id => champChip(id), c
     if (sub === 'depth') return headTxt + (window.FBPDepth ? FBPDepth.render({ teams: state.teams, esc, nameOf, myTeam: myTeam(), rerender: () => { if (location.hash.startsWith('#now/depth')) route(); } }, h2, h3) : '<p class="error">The depth charts didn’t load.</p>');
     if (sub === 'hospital') return headTxt + (window.FBPHospital ? FBPHospital.render({ teams: state.teams, esc, nameOf, myTeam: myTeam(), rerender: () => { if (location.hash.startsWith('#now/hospital')) route(); } }, h2) : '<p class="error">The hospital didn’t load.</p>');
     if (sub === 'column') return pageColumn(location.hash.split('/')[2] || '');
-    return headTxt + pressBox() + `
+    return headTxt + playoffBand() + pressBox() + `
       <section><h2 class="sec">Standings <small>division order uses the by-law tiebreaks</small></h2><div class="divs">${divTables}</div>
       ${d.standings.some(t => (t.eliminated && (t.eliminated.division || t.eliminated.wildCard || t.eliminated.allPlay)) || (t.clinched && t.clinched.playoff)) ? `<p class="rf-foot"><span class="ex in">✓In</span> <span class="ex in">✓Div</span> <span class="ex in">✓Bye</span> clinched a playoff spot, the division, a first-round bye. <span class="ex">✕Div</span> <span class="ex">✕WC</span> <span class="ex">✕6</span> that path to the playoffs is mathematically closed (division title, wild card, all-play 6 seed). <span class="ex out">Out</span> every path is closed. Tap or hover a tag for the week it happened.</p>` : ''}</section>`;
   }
@@ -574,6 +574,39 @@ window.FBP = Object.assign(window.FBP || {}, { champChip: id => champChip(id), c
   const brkTag = c => colBrk(c) ? '<span class="col-brk">Breaking news</span>' : '';
   // front page: the latest columns, newest first. The newest leads with its photo (about half the screen wide on a
   // phone); the next two sit underneath as compact one-line links.
+  /* All-Play after the regular season: the season's all-play standings, settled (the live tracker is for game weeks) */
+  function pageAllPlaySeason(nav) {
+    const d = state.now, seedOf = id => ((d.seeds || []).find(x => x.id === id) || {}).seed;
+    const rows = d.standings.slice().sort((a, b) => b.allPlayW - a.allPlayW || b.pf - a.pf);
+    const recTxt = t => `${t.w}-${t.l}${t.t ? '-' + t.t : ''}`;
+    const body = rows.map((t, i) => {
+      const gp = t.w + t.l + t.t, ap = t.allPlayW + t.allPlayL + t.allPlayT, pct = ap ? (t.allPlayW + 0.5 * t.allPlayT) / ap : 0;
+      const luck = (t.w + 0.5 * t.t) - pct * gp, lk = Math.round(luck * 10) / 10;
+      return `<tr class="st-go" data-go="#now/team/${t.id}" tabindex="0"><td>${i + 1}</td><td class="t">${chip(t.id, { after: seedOf(t.id) ? `<span class="ap-sd" title="Playoff seed">${seedOf(t.id)} seed</span>` : '' })}</td>
+        <td><b>${t.allPlayW}-${t.allPlayL}${t.allPlayT ? '-' + t.allPlayT : ''}</b></td><td>${recTxt(t)}</td><td class="hide-sm">${pct.toFixed(3).replace(/^0/, '')}</td>
+        <td class="hide-sm ${lk > 0.05 ? 'up' : lk < -0.05 ? 'dn' : ''}" title="Real wins minus the wins all-play expects">${lk > 0 ? '+' : ''}${lk.toFixed(1)}</td><td class="hide-sm">${pts(t.pf)}</td></tr>`;
+    }).join('');
+    return `<div class="pagehead"><h1>All-Play Standings</h1><span class="asof">${(String(d.season).match(/\d{4}/) || [''])[0]} regular season, final</span></div>${nav}
+      <section><div class="card tbl-wrap"><table class="tbl ap-season"><thead><tr><th>#</th><th class="t">Team</th><th title="All-play record: every week against all 11 others">All-play</th><th title="Head-to-head record">Record</th><th class="hide-sm">Pct</th><th class="hide-sm">Luck</th><th class="hide-sm">PF</th></tr></thead><tbody>${body}</tbody></table></div>
+      <p class="rf-foot">All-play counts a win against every team you outscored each week, so it rewards scoring, not the schedule. Luck is real wins minus the wins all-play expects: plus means the schedule helped. The live All-Play Tracker comes back next season.</p></section>`;
+  }
+
+  /* the post-season on the front page: this round's games, above the Press Box */
+  function playoffBand() {
+    const P = (state.now || {}).playoffs; if (!P || !P.games) return '';
+    const by = Object.fromEntries((state.now.standings || []).map(t => [t.id, t])), seedOf = id => ((state.now.seeds || []).find(x => x.id === id) || {}).seed;
+    if (P.champion) { const t = state.teams[P.champion] || {};
+      return `<section class="po-band"><h2 class="sec">${(String(state.now.season).match(/\d{4}/) || [''])[0]} FBP Champion</h2><a class="card po-champ" href="#now/team/${P.champion}">${t.logo ? `<img src="${t.logo}" alt="">` : ''}<b>${esc(nameOf(P.champion))}</b></a></section>`; }
+    const live = P.games.filter(g => g.a && g.b && !g.done && g.label !== '3rd-place game');
+    if (!live.length) return '';
+    const wk = live[0].week, games = P.games.filter(g => g.week === wk && g.a && g.b && (g.label !== '3rd-place game'));
+    const rnd = games[0].label === 'Championship' ? 'FBP Championship' : games[0].label === 'Semifinal' ? 'Semifinals' : 'Round 1';
+    const side = (id, sc) => { const t = state.teams[id] || {}, r = by[id] || {};
+      return `<div class="po-tm">${t.logo ? `<img src="${t.logo}" alt="" loading="lazy">` : `<span class="po-ab">${esc(t.abbr || '')}</span>`}<b>${esc(nameOf(id))}</b><small>${seedOf(id)} seed · ${r.w}-${r.l}${r.t ? '-' + r.t : ''}</small>${sc != null && sc > 0 ? `<em>${pts(sc)}</em>` : ''}</div>`; };
+    return `<section class="po-band"><h2 class="sec">The playoffs <small>Week ${wk} · ${rnd}</small></h2><div class="po-games">${games.map(g =>
+      `<a class="card po-g" href="#now/matchups">${side(g.a, g.sa)}<div class="po-vs"><span>at</span></div>${side(g.b, g.sb)}</a>`).join('')}</div></section>`;
+  }
+
   function pressBox() {
     if (!state.columns) { loadColumns(); return ''; }
     const C = state.columns.columns.slice(0, 3); if (!C.length) return '';
@@ -832,6 +865,8 @@ window.FBP = Object.assign(window.FBP || {}, { champChip: id => champChip(id), c
       const ticket = parts[1] === 'ticket', season = +(String((state.now || {}).season || '').match(/\d{4}/) || [new Date().getFullYear()])[0];
       const nav = `<nav class="rf-sub seg now-sub pg-nav">${[['', 'Scoreboard'], ['players', 'Players'], ['allplay', 'All-Play'], ['nfl', 'NFL <span class="lg-only">Scoreboard</span><span class="sm-only">Scores</span>'], ['ticket', '<span class="lg-only">Sunday </span>Ticket Helper']].map(([k, l]) => `<a href="#scores${k ? '/' + k : ''}"${(parts[1] || '') === k ? ' aria-current="page"' : ''}>${l}</a>`).join('')}</nav>`;
       const base = { teams: state.teams, esc, nameOf, nav, weeksPlayed: (state.now || {}).weeksPlayed || 0, season };
+      const nowD = state.now || {};
+      if (parts[1] === 'allplay' && nowD.weeksPlayed >= nowD.lastRegularSeasonWeek) { app.innerHTML = pageAllPlaySeason(nav); return; }
       app.innerHTML = parts[1] === 'nfl'
         ? (window.FBPNfl ? FBPNfl.render(Object.assign({}, base, { rerender: () => { if (location.hash.startsWith('#scores/nfl')) route(); } })) : '<p class="error">The NFL scoreboard didn’t load.</p>')
         : ticket
