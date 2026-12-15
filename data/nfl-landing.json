@@ -5,15 +5,15 @@
  "note": "Projected NFL landing spot per rookie. consensus = the team at his pick in the 1-week consensus mock (round 1); recent = the team holding his median pick in mocks from the last two weeks (Tankathon order); most = the team he is most often mocked to.",
  "players": {
   "Jeremiah Smith": {
-   "team": "MIA",
-   "pick": 1,
-   "basis": "recent",
+   "team": "LAC",
+   "pick": 3,
+   "basis": "consensus",
    "mocks": 18,
    "mostMocked": "LAC"
   },
   "Jadan Baugh": {
-   "team": "CIN",
-   "pick": 25,
+   "team": "NYG",
+   "pick": 20,
    "basis": "consensus",
    "mocks": 12,
    "mostMocked": "MIN"
@@ -40,8 +40,8 @@
    "mostMocked": "HOU"
   },
   "Darian Mensah": {
-   "team": "CLE",
-   "pick": 17,
+   "team": "ARI",
+   "pick": 10,
    "basis": "consensus",
    "mocks": 15,
    "mostMocked": "CLE"
@@ -75,8 +75,8 @@
    "mostMocked": "LV"
   },
   "Nick Marsh": {
-   "team": "LV",
-   "pick": 14,
+   "team": "SEA",
+   "pick": 23,
    "basis": "consensus",
    "mocks": 13,
    "mostMocked": "LV"
@@ -96,15 +96,15 @@
    "mostMocked": "ATL"
   },
   "Arch Manning": {
-   "team": "ARI",
-   "pick": 10,
-   "basis": "consensus",
+   "team": "DAL",
+   "pick": 16,
+   "basis": "recent",
    "mocks": 9,
    "mostMocked": "ARI"
   },
   "Trey'Dez Green": {
-   "team": "DEN",
-   "pick": 29,
+   "team": "MIN",
+   "pick": 28,
    "basis": "consensus",
    "mocks": 9,
    "mostMocked": "DEN"
@@ -126,7 +126,7 @@
   "Jamari Johnson": {
    "team": "DEN",
    "pick": 29,
-   "basis": "recent",
+   "basis": "consensus",
    "mocks": 5,
    "mostMocked": "DEN"
   },
@@ -152,8 +152,8 @@
    "mostMocked": "KC"
   },
   "Trinidad Chambliss": {
-   "team": "MIN",
-   "pick": 28,
+   "team": "PIT",
+   "pick": 22,
    "basis": "consensus",
    "mocks": 5,
    "mostMocked": "CLE"
@@ -173,9 +173,9 @@
    "mostMocked": "LAR"
   },
   "Reed Harris": {
-   "team": "NYG",
-   "pick": 20,
-   "basis": "recent",
+   "team": "NE",
+   "pick": 18,
+   "basis": "consensus",
    "mocks": 10,
    "mostMocked": "KC"
   },
