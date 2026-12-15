@@ -1,35 +1,35 @@
 {
  "source": "NFL Mock Draft Database",
  "url": "https://www.nflmockdraftdatabase.com/mock-drafts/2027/consensus-mock-draft-2027",
- "asOf": "2026-12-14",
+ "asOf": "2026-12-15",
  "note": "Projected NFL landing spot per rookie. consensus = the team at his pick in the 1-week consensus mock (round 1); recent = the team holding his median pick in mocks from the last two weeks (Tankathon order); most = the team he is most often mocked to.",
  "players": {
   "Jeremiah Smith": {
    "team": "MIA",
    "pick": 1,
    "basis": "recent",
-   "mocks": 16,
+   "mocks": 18,
    "mostMocked": "LAC"
   },
   "Jadan Baugh": {
    "team": "CIN",
    "pick": 25,
    "basis": "consensus",
-   "mocks": 11,
+   "mocks": 12,
    "mostMocked": "MIN"
   },
   "Charlie Becker": {
    "team": "NYJ",
    "pick": 9,
    "basis": "recent",
-   "mocks": 15,
+   "mocks": 17,
    "mostMocked": "TB"
   },
   "Drew Mestemaker": {
    "team": "MIA",
    "pick": 1,
    "basis": "consensus",
-   "mocks": 16,
+   "mocks": 18,
    "mostMocked": "MIA"
   },
   "Ahmad Hardy": {
@@ -43,7 +43,7 @@
    "team": "CLE",
    "pick": 17,
    "basis": "consensus",
-   "mocks": 13,
+   "mocks": 15,
    "mostMocked": "CLE"
   },
   "Kewan Lacy": {
@@ -57,7 +57,7 @@
    "team": "ATL",
    "pick": 5,
    "basis": "consensus",
-   "mocks": 16,
+   "mocks": 18,
    "mostMocked": "NYJ"
   },
   "KJ Duff": {
@@ -78,7 +78,7 @@
    "team": "LV",
    "pick": 14,
    "basis": "consensus",
-   "mocks": 12,
+   "mocks": 13,
    "mostMocked": "LV"
   },
   "Nate Frazier": {
@@ -89,25 +89,25 @@
    "mostMocked": "PHI"
   },
   "Dante Moore": {
-   "team": "PIT",
-   "pick": 23,
+   "team": "ATL",
+   "pick": 5,
    "basis": "consensus",
    "mocks": 9,
-   "mostMocked": "NYJ"
+   "mostMocked": "ATL"
   },
   "Arch Manning": {
    "team": "ARI",
    "pick": 10,
    "basis": "consensus",
-   "mocks": 10,
+   "mocks": 9,
    "mostMocked": "ARI"
   },
   "Trey'Dez Green": {
    "team": "DEN",
    "pick": 29,
    "basis": "consensus",
-   "mocks": 8,
-   "mostMocked": "CAR"
+   "mocks": 9,
+   "mostMocked": "DEN"
   },
   "Ryan Wingo": {
    "team": "LAR",
@@ -125,9 +125,9 @@
   },
   "Jamari Johnson": {
    "team": "DEN",
-   "pick": null,
-   "basis": "most",
-   "mocks": 4,
+   "pick": 29,
+   "basis": "recent",
+   "mocks": 5,
    "mostMocked": "DEN"
   },
   "Deuce Alexander": {
@@ -155,7 +155,7 @@
    "team": "MIN",
    "pick": 28,
    "basis": "consensus",
-   "mocks": 4,
+   "mocks": 5,
    "mostMocked": "CLE"
   },
   "Wyatt Young": {
@@ -173,32 +173,32 @@
    "mostMocked": "LAR"
   },
   "Reed Harris": {
-   "team": "SEA",
-   "pick": 22,
+   "team": "NYG",
+   "pick": 20,
    "basis": "recent",
-   "mocks": 9,
+   "mocks": 10,
    "mostMocked": "KC"
   },
   "Raleek Brown": {
-   "team": "CIN",
+   "team": "JAX",
    "pick": null,
    "basis": "most",
    "mocks": 0,
-   "mostMocked": "CIN"
+   "mostMocked": "JAX"
   },
   "Austin Simmons": {
    "team": "NYJ",
    "pick": 6,
    "basis": "consensus",
-   "mocks": 15,
+   "mocks": 17,
    "mostMocked": "ARI"
   },
   "Isaac Brown": {
-   "team": "HOU",
+   "team": "TEN",
    "pick": null,
    "basis": "most",
    "mocks": 0,
-   "mostMocked": "HOU"
+   "mostMocked": "TEN"
   },
   "DJ Vonnahme": {
    "team": "KC",
@@ -229,11 +229,11 @@
    "mostMocked": "LAR"
   },
   "Cam Cook": {
-   "team": "NE",
+   "team": "NYG",
    "pick": null,
    "basis": "most",
    "mocks": 0,
-   "mostMocked": "NE"
+   "mostMocked": "NYG"
   },
   "Drake Lindsey": {
    "team": "CLE",
@@ -250,11 +250,11 @@
    "mostMocked": "CLE"
   },
   "Carlos Hernandez": {
-   "team": "PHI",
+   "team": "NYJ",
    "pick": null,
    "basis": "most",
    "mocks": 0,
-   "mostMocked": "PHI"
+   "mostMocked": "NYJ"
   },
   "Que'Sean Brown": {
    "team": "CHI",
@@ -306,11 +306,11 @@
    "mostMocked": "MIN"
   },
   "Wayshawn Parker": {
-   "team": "PHI",
+   "team": "CIN",
    "pick": null,
    "basis": "most",
    "mocks": 0,
-   "mostMocked": "PHI"
+   "mostMocked": "CIN"
   },
   "Omarion Miller": {
    "team": "LV",
@@ -334,11 +334,11 @@
    "mostMocked": "PIT"
   },
   "Brendan Sorsby": {
-   "team": "IND",
+   "team": "PIT",
    "pick": null,
    "basis": "most",
    "mocks": 0,
-   "mostMocked": "IND"
+   "mostMocked": "PIT"
   },
   "DeSean Bishop": {
    "team": "PHI",

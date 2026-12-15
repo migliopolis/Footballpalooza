@@ -5,25 +5,30 @@
    {
     "slot": "QB",
     "player": {
-     "id": "12620",
-     "name": "Dak Prescott",
+     "id": "13589",
+     "name": "Josh Allen",
      "pos": "QB",
-     "nfl": "DAL",
-     "espn": "2577417",
-     "team": "0012",
-     "pts": 271.0,
+     "nfl": "BUF",
+     "espn": "3918298",
+     "team": "0001",
+     "pts": 295.6,
      "starts": 13,
-     "ppg": 20.8,
-     "salary": 9.0,
+     "ppg": 22.7,
+     "salary": 24.0,
      "contract": "2/3",
      "rookie": false,
+     "change": {
+      "dir": "up",
+      "text": "Up from 2nd Team · replaced Dak Prescott (now 2nd Team)",
+      "since": 13
+     },
      "honors": {
-      "first": 1,
-      "second": 0,
+      "first": 4,
+      "second": 1,
       "rookie": 0
      },
      "pace": {
-      "proj": 271.0,
+      "proj": 295.6,
       "record": false
      }
     }
@@ -49,8 +54,8 @@
       "rookie": 1
      },
      "pace": {
-      "proj": 382.3,
-      "record": true
+      "proj": 352.9,
+      "record": false
      }
     }
    },
@@ -63,9 +68,9 @@
      "nfl": "SFO",
      "espn": "3117251",
      "team": "0001",
-     "pts": 271.1,
-     "starts": 12,
-     "ppg": 22.6,
+     "pts": 284.7,
+     "starts": 13,
+     "ppg": 21.9,
      "salary": 51.0,
      "contract": "1/3",
      "rookie": false,
@@ -79,7 +84,7 @@
       "rookie": 0
      },
      "pace": {
-      "proj": 293.7,
+      "proj": 284.7,
       "record": false
      }
     }
@@ -93,9 +98,9 @@
      "nfl": "SEA",
      "espn": "4430878",
      "team": "0009",
-     "pts": 295.2,
-     "starts": 12,
-     "ppg": 24.6,
+     "pts": 337.3,
+     "starts": 13,
+     "ppg": 25.9,
      "salary": 34.0,
      "contract": "4/6",
      "rookie": false,
@@ -105,7 +110,7 @@
       "rookie": 0
      },
      "pace": {
-      "proj": 319.8,
+      "proj": 337.3,
       "record": false
      }
     }
@@ -165,245 +170,30 @@
    {
     "slot": "FLEX",
     "player": {
-     "id": "16161",
-     "name": "Bijan Robinson",
-     "pos": "RB",
-     "nfl": "ATL",
-     "espn": "4430807",
-     "team": "0009",
-     "pts": 239.2,
-     "starts": 12,
-     "ppg": 19.9,
-     "salary": 63.0,
-     "contract": "4/5",
-     "rookie": false,
-     "change": {
-      "dir": "up",
-      "text": "Up from 2nd Team · replaced Javonte Williams (now 2nd Team)",
-      "since": 12
-     },
-     "honors": {
-      "first": 2,
-      "second": 1,
-      "rookie": 1
-     },
-     "pace": {
-      "proj": 259.1,
-      "record": false
-     }
-    }
-   },
-   {
-    "slot": "DEF",
-    "player": {
-     "id": "0511",
-     "name": "Denver Broncos",
-     "pos": "DEF",
-     "nfl": "DEN",
-     "espn": "",
-     "team": "0005",
-     "pts": 154.0,
-     "starts": 12,
-     "ppg": 12.8,
-     "salary": 3.0,
-     "contract": "1/3",
-     "rookie": false,
-     "honors": {
-      "first": 1,
-      "second": 0,
-      "rookie": 0
-     },
-     "pace": {
-      "proj": 166.8,
-      "record": false
-     }
-    }
-   }
-  ],
-  "second": [
-   {
-    "slot": "QB",
-    "player": {
-     "id": "13589",
-     "name": "Josh Allen",
-     "pos": "QB",
-     "nfl": "BUF",
-     "espn": "3918298",
-     "team": "0001",
-     "pts": 260.5,
-     "starts": 12,
-     "ppg": 21.7,
-     "salary": 24.0,
-     "contract": "2/3",
-     "rookie": false,
-     "honors": {
-      "first": 3,
-      "second": 2,
-      "rookie": 0
-     },
-     "pace": {
-      "proj": 282.2,
-      "record": false
-     }
-    }
-   },
-   {
-    "slot": "RB",
-    "player": {
-     "id": "15256",
-     "name": "Javonte Williams",
-     "pos": "RB",
-     "nfl": "DAL",
-     "espn": "4361579",
-     "team": "0007",
-     "pts": 232.3,
-     "starts": 13,
-     "ppg": 17.9,
-     "salary": 18.0,
-     "contract": "2/3",
-     "rookie": false,
-     "change": {
-      "dir": "down",
-      "text": "Down from 1st Team",
-      "since": 12
-     },
-     "honors": {
-      "first": 0,
-      "second": 1,
-      "rookie": 1
-     },
-     "pace": {
-      "proj": 232.3,
-      "record": false
-     }
-    }
-   },
-   {
-    "slot": "RB",
-    "player": {
-     "id": "16598",
-     "name": "Bucky Irving",
-     "pos": "RB",
-     "nfl": "TBB",
-     "espn": "4596448",
-     "team": "0007",
-     "pts": 228.6,
-     "starts": 12,
-     "ppg": 19.1,
-     "salary": 14.0,
-     "contract": "3/3",
-     "rookie": false,
-     "honors": {
-      "first": 0,
-      "second": 1,
-      "rookie": 1
-     },
-     "pace": {
-      "proj": 247.7,
-      "record": false
-     }
-    }
-   },
-   {
-    "slot": "WR",
-    "player": {
-     "id": "15281",
-     "name": "Ja'Marr Chase",
-     "pos": "WR",
-     "nfl": "CIN",
-     "espn": "4362628",
-     "team": "0002",
-     "pts": 233.6,
-     "starts": 12,
-     "ppg": 19.5,
-     "salary": 62.0,
-     "contract": "1/3",
-     "rookie": false,
-     "honors": {
-      "first": 1,
-      "second": 2,
-      "rookie": 1
-     },
-     "pace": {
-      "proj": 253.1,
-      "record": false
-     }
-    }
-   },
-   {
-    "slot": "WR",
-    "player": {
-     "id": "15287",
-     "name": "Amon-Ra St. Brown",
-     "pos": "WR",
-     "nfl": "DET",
-     "espn": "4374302",
-     "team": "0010",
-     "pts": 233.6,
-     "starts": 12,
-     "ppg": 19.5,
-     "salary": 33.0,
-     "contract": "6/6",
-     "rookie": false,
-     "honors": {
-      "first": 0,
-      "second": 3,
-      "rookie": 0
-     },
-     "pace": {
-      "proj": 253.1,
-      "record": false
-     }
-    }
-   },
-   {
-    "slot": "TE",
-    "player": {
-     "id": "15798",
-     "name": "Isaiah Likely",
-     "pos": "TE",
-     "nfl": "NYG",
-     "espn": "4361050",
-     "team": "0006",
-     "pts": 170.1,
-     "starts": 11,
-     "ppg": 15.5,
-     "salary": 3.0,
-     "contract": "2/3",
-     "rookie": false,
-     "honors": {
-      "first": 0,
-      "second": 1,
-      "rookie": 0
-     },
-     "pace": {
-      "proj": 185.6,
-      "record": false
-     }
-    }
-   },
-   {
-    "slot": "FLEX",
-    "player": {
      "id": "15261",
      "name": "Chuba Hubbard",
      "pos": "RB",
      "nfl": "CAR",
      "espn": "4241416",
      "team": "0012",
-     "pts": 225.9,
-     "starts": 10,
-     "ppg": 22.6,
+     "pts": 265.4,
+     "starts": 11,
+     "ppg": 24.1,
      "salary": 15.0,
      "contract": "1/3",
      "rookie": false,
+     "change": {
+      "dir": "up",
+      "text": "Up from 2nd Team · replaced Bijan Robinson (now 2nd Team)",
+      "since": 13
+     },
      "honors": {
-      "first": 0,
-      "second": 1,
+      "first": 1,
+      "second": 0,
       "rookie": 0
      },
      "pace": {
-      "proj": 248.5,
+      "proj": 265.4,
       "record": false
      }
     }
@@ -417,11 +207,189 @@
      "nfl": "MIN",
      "espn": "",
      "team": "0001",
-     "pts": 146.0,
-     "starts": 9,
+     "pts": 162.0,
+     "starts": 10,
      "ppg": 16.2,
      "salary": 1.0,
      "contract": "1/3",
+     "rookie": false,
+     "change": {
+      "dir": "up",
+      "text": "Up from 2nd Team · replaced Denver Broncos (now 2nd Team)",
+      "since": 13
+     },
+     "honors": {
+      "first": 1,
+      "second": 0,
+      "rookie": 0
+     },
+     "pace": {
+      "proj": 162.0,
+      "record": false
+     }
+    }
+   }
+  ],
+  "second": [
+   {
+    "slot": "QB",
+    "player": {
+     "id": "12620",
+     "name": "Dak Prescott",
+     "pos": "QB",
+     "nfl": "DAL",
+     "espn": "2577417",
+     "team": "0012",
+     "pts": 271.0,
+     "starts": 14,
+     "ppg": 19.4,
+     "salary": 9.0,
+     "contract": "2/3",
+     "rookie": false,
+     "change": {
+      "dir": "down",
+      "text": "Down from 1st Team",
+      "since": 13
+     },
+     "honors": {
+      "first": 0,
+      "second": 1,
+      "rookie": 0
+     },
+     "pace": {
+      "proj": 271.0,
+      "record": false
+     }
+    }
+   },
+   {
+    "slot": "RB",
+    "player": {
+     "id": "16161",
+     "name": "Bijan Robinson",
+     "pos": "RB",
+     "nfl": "ATL",
+     "espn": "4430807",
+     "team": "0009",
+     "pts": 253.6,
+     "starts": 13,
+     "ppg": 19.5,
+     "salary": 63.0,
+     "contract": "4/5",
+     "rookie": false,
+     "change": {
+      "dir": "down",
+      "text": "Down from 1st Team",
+      "since": 13
+     },
+     "honors": {
+      "first": 1,
+      "second": 2,
+      "rookie": 1
+     },
+     "pace": {
+      "proj": 253.6,
+      "record": false
+     }
+    }
+   },
+   {
+    "slot": "RB",
+    "player": {
+     "id": "15715",
+     "name": "James Cook III",
+     "pos": "RB",
+     "nfl": "BUF",
+     "espn": "4379399",
+     "team": "0004",
+     "pts": 247.8,
+     "starts": 13,
+     "ppg": 19.1,
+     "salary": 38.0,
+     "contract": "5/6",
+     "rookie": false,
+     "change": {
+      "dir": "new",
+      "text": "New this week · replaced Chuba Hubbard (now 1st Team)",
+      "since": 13
+     },
+     "honors": {
+      "first": 0,
+      "second": 2,
+      "rookie": 0
+     },
+     "pace": {
+      "proj": 247.8,
+      "record": false
+     }
+    }
+   },
+   {
+    "slot": "WR",
+    "player": {
+     "id": "15287",
+     "name": "Amon-Ra St. Brown",
+     "pos": "WR",
+     "nfl": "DET",
+     "espn": "4374302",
+     "team": "0010",
+     "pts": 258.8,
+     "starts": 13,
+     "ppg": 19.9,
+     "salary": 33.0,
+     "contract": "6/6",
+     "rookie": false,
+     "honors": {
+      "first": 0,
+      "second": 3,
+      "rookie": 0
+     },
+     "pace": {
+      "proj": 258.8,
+      "record": false
+     }
+    }
+   },
+   {
+    "slot": "WR",
+    "player": {
+     "id": "15281",
+     "name": "Ja'Marr Chase",
+     "pos": "WR",
+     "nfl": "CIN",
+     "espn": "4362628",
+     "team": "0002",
+     "pts": 248.6,
+     "starts": 13,
+     "ppg": 19.1,
+     "salary": 62.0,
+     "contract": "1/3",
+     "rookie": false,
+     "honors": {
+      "first": 1,
+      "second": 2,
+      "rookie": 1
+     },
+     "pace": {
+      "proj": 248.6,
+      "record": false
+     }
+    }
+   },
+   {
+    "slot": "TE",
+    "player": {
+     "id": "15798",
+     "name": "Isaiah Likely",
+     "pos": "TE",
+     "nfl": "NYG",
+     "espn": "4361050",
+     "team": "0006",
+     "pts": 189.7,
+     "starts": 12,
+     "ppg": 15.8,
+     "salary": 3.0,
+     "contract": "2/3",
      "rookie": false,
      "honors": {
       "first": 0,
@@ -429,7 +397,64 @@
       "rookie": 0
      },
      "pace": {
-      "proj": 162.2,
+      "proj": 189.7,
+      "record": false
+     }
+    }
+   },
+   {
+    "slot": "FLEX",
+    "player": {
+     "id": "16598",
+     "name": "Bucky Irving",
+     "pos": "RB",
+     "nfl": "TBB",
+     "espn": "4596448",
+     "team": "0007",
+     "pts": 238.4,
+     "starts": 13,
+     "ppg": 18.3,
+     "salary": 14.0,
+     "contract": "3/3",
+     "rookie": false,
+     "honors": {
+      "first": 0,
+      "second": 1,
+      "rookie": 1
+     },
+     "pace": {
+      "proj": 238.4,
+      "record": false
+     }
+    }
+   },
+   {
+    "slot": "DEF",
+    "player": {
+     "id": "0511",
+     "name": "Denver Broncos",
+     "pos": "DEF",
+     "nfl": "DEN",
+     "espn": "",
+     "team": "0005",
+     "pts": 161.0,
+     "starts": 13,
+     "ppg": 12.4,
+     "salary": 3.0,
+     "contract": "1/3",
+     "rookie": false,
+     "change": {
+      "dir": "down",
+      "text": "Down from 1st Team",
+      "since": 13
+     },
+     "honors": {
+      "first": 0,
+      "second": 1,
+      "rookie": 0
+     },
+     "pace": {
+      "proj": 161.0,
       "record": false
      }
     }
@@ -451,7 +476,7 @@
      "salary": 6.0,
      "contract": "1/5",
      "rookie": true,
-     "allPts": 51.0,
+     "allPts": 61.3,
      "status": "TAXI_SQUAD",
      "pick": "1.08",
      "honors": {
@@ -476,7 +501,7 @@
      "salary": 3.0,
      "contract": "1/5",
      "rookie": true,
-     "allPts": 165.4,
+     "allPts": 175.2,
      "status": "TAXI_SQUAD",
      "pick": "2.06",
      "honors": {
@@ -501,7 +526,7 @@
      "salary": 3.0,
      "contract": "1/5",
      "rookie": true,
-     "allPts": 130.7,
+     "allPts": 141.6,
      "status": "TAXI_SQUAD",
      "pick": "2.01",
      "honors": {
@@ -526,7 +551,7 @@
      "salary": 12.0,
      "contract": "1/5",
      "rookie": true,
-     "allPts": 143.9,
+     "allPts": 167.1,
      "status": "TAXI_SQUAD",
      "pick": "1.03",
      "honors": {
@@ -551,7 +576,7 @@
      "salary": 8.0,
      "contract": "1/5",
      "rookie": true,
-     "allPts": 132.1,
+     "allPts": 149.5,
      "status": "TAXI_SQUAD",
      "pick": "1.06",
      "honors": {
@@ -579,11 +604,6 @@
      "allPts": 76.1,
      "status": "ROSTER",
      "pick": "3.03",
-     "change": {
-      "dir": "new",
-      "text": "New this week · replaced Kenyon Sadiq (off the list)",
-      "since": 12
-     },
      "honors": {
       "first": 0,
       "second": 0,
@@ -606,7 +626,7 @@
      "salary": 5.0,
      "contract": "1/5",
      "rookie": true,
-     "allPts": 111.1,
+     "allPts": 114.3,
      "status": "TAXI_SQUAD",
      "pick": "1.11",
      "honors": {
@@ -619,7 +639,7 @@
   ]
  },
  "ready": true,
- "throughWeek": 13,
+ "throughWeek": 14,
  "awards": [
   {
    "key": "mvp",
@@ -647,24 +667,24 @@
      "nfl": "SEA",
      "espn": "4430878",
      "team": "0009",
-     "pts": 295.2,
-     "starts": 12,
-     "ppg": 24.6,
+     "pts": 337.3,
+     "starts": 13,
+     "ppg": 25.9,
      "salary": 34.0,
      "contract": "4/6",
      "rookie": false
     },
     {
-     "id": "14832",
-     "name": "CeeDee Lamb",
-     "pos": "WR",
-     "nfl": "DAL",
-     "espn": "4241389",
-     "team": "0007",
-     "pts": 293.5,
+     "id": "13589",
+     "name": "Josh Allen",
+     "pos": "QB",
+     "nfl": "BUF",
+     "espn": "3918298",
+     "team": "0001",
+     "pts": 295.6,
      "starts": 13,
-     "ppg": 22.6,
-     "salary": 48.0,
+     "ppg": 22.7,
+     "salary": 24.0,
      "contract": "2/3",
      "rookie": false
     }
@@ -697,13 +717,13 @@
      "nfl": "KCC",
      "espn": "3139477",
      "team": "0004",
-     "pts": 209.6,
-     "starts": 11,
-     "ppg": 19.1,
+     "pts": 223.5,
+     "starts": 12,
+     "ppg": 18.6,
      "salary": 2.0,
      "contract": "1/3",
      "rookie": false,
-     "perDollar": 104.8,
+     "perDollar": 111.8,
      "mvps": [
       "2020"
      ]
@@ -715,13 +735,13 @@
      "nfl": "BUF",
      "espn": "4385690",
      "team": "0008",
-     "pts": 88.8,
-     "starts": 9,
-     "ppg": 9.9,
+     "pts": 96.6,
+     "starts": 10,
+     "ppg": 9.7,
      "salary": 1.0,
      "contract": "1/3",
      "rookie": false,
-     "perDollar": 88.8
+     "perDollar": 96.6
     }
    ]
   },
@@ -737,13 +757,13 @@
      "nfl": "HOU",
      "espn": "4432577",
      "team": "0012",
-     "pts": 241.3,
+     "pts": 254.6,
      "starts": 0,
      "ppg": 0,
      "salary": 2.0,
      "contract": "1/3",
      "rookie": false,
-     "benchWeeks": 13,
+     "benchWeeks": 14,
      "started": 0
     },
     {
@@ -753,30 +773,30 @@
      "nfl": "TEN",
      "espn": "4688380",
      "team": "0001",
-     "pts": 192.3,
+     "pts": 213.8,
      "starts": 0,
      "ppg": 0,
      "salary": 3.0,
      "contract": "2/6",
      "rookie": false,
-     "benchWeeks": 13,
+     "benchWeeks": 14,
      "started": 0
     },
     {
-     "id": "14782",
-     "name": "Jordan Love",
+     "id": "16148",
+     "name": "Bryce Young",
      "pos": "QB",
-     "nfl": "GBP",
-     "espn": "4036378",
+     "nfl": "CAR",
+     "espn": "4685720",
      "team": "0008",
-     "pts": 146.3,
-     "starts": 4,
-     "ppg": 20.5,
+     "pts": 148.6,
+     "starts": 2,
+     "ppg": 17.6,
      "salary": 4.0,
-     "contract": "2/3",
+     "contract": "1/3",
      "rookie": false,
-     "benchWeeks": 9,
-     "started": 4
+     "benchWeeks": 10,
+     "started": 2
     }
    ]
   },
@@ -792,7 +812,7 @@
      "nfl": "KCC",
      "espn": "4832955",
      "team": "0010",
-     "pts": 165.4,
+     "pts": 175.2,
      "starts": 0,
      "ppg": 0,
      "salary": 3.0,
@@ -807,7 +827,7 @@
      "nfl": "TEN",
      "espn": "4871023",
      "team": "0008",
-     "pts": 143.9,
+     "pts": 167.1,
      "starts": 0,
      "ppg": 0,
      "salary": 12.0,
@@ -822,7 +842,7 @@
      "nfl": "CLE",
      "espn": "4870653",
      "team": "0010",
-     "pts": 132.1,
+     "pts": 149.5,
      "starts": 0,
      "ppg": 0,
      "salary": 8.0,
@@ -861,9 +881,9 @@
      "nfl": "CAR",
      "espn": "4695883",
      "team": "0008",
-     "pts": 78.6,
-     "starts": 8,
-     "ppg": 9.8,
+     "pts": 95.6,
+     "starts": 9,
+     "ppg": 10.6,
      "salary": 11.0,
      "contract": "1/3",
      "rookie": false,
@@ -903,9 +923,9 @@
        "nfl": "NYG",
        "espn": "4361050",
        "team": "0006",
-       "pts": 170.1,
-       "starts": 11,
-       "ppg": 15.5,
+       "pts": 189.7,
+       "starts": 12,
+       "ppg": 15.8,
        "salary": 3.0,
        "contract": "2/3",
        "rookie": false
@@ -915,7 +935,7 @@
       "FP_0008_2027_3"
      ],
      "drafted": {},
-     "pts": 170.1,
+     "pts": 189.7,
      "became": {},
      "later": {
       "years": [
@@ -929,11 +949,11 @@
         "pos": "TE",
         "via": null,
         "pts": {
-         "2026": 170.1
+         "2026": 189.7
         }
        }
       ],
-      "total": 170.1
+      "total": 189.7
      }
     },
     "loser": {
@@ -977,7 +997,7 @@
       "total": 7.2
      }
     },
-    "margin": 162.9,
+    "margin": 182.5,
     "ts": 1788091652
    },
    "more": [
@@ -992,9 +1012,9 @@
         "nfl": "SFO",
         "espn": "3117251",
         "team": "0001",
-        "pts": 149.1,
-        "starts": 12,
-        "ppg": 22.6,
+        "pts": 162.7,
+        "starts": 13,
+        "ppg": 21.9,
         "salary": 51.0,
         "contract": "1/3",
         "rookie": false,
@@ -1006,7 +1026,7 @@
       ],
       "picks": [],
       "drafted": {},
-      "pts": 149.1,
+      "pts": 162.7,
       "became": {},
       "later": {
        "years": [
@@ -1020,11 +1040,11 @@
          "pos": "RB",
          "via": null,
          "pts": {
-          "2026": 149.1
+          "2026": 162.7
          }
         }
        ],
-       "total": 149.1
+       "total": 162.7
       }
      },
      "loser": {
@@ -1045,7 +1065,7 @@
        "total": 0
       }
      },
-     "margin": 149.1,
+     "margin": 162.7,
      "ts": 1792774937
     },
     {
@@ -1059,9 +1079,9 @@
         "nfl": "CIN",
         "espn": "4362628",
         "team": "0002",
-        "pts": 136.5,
-        "starts": 12,
-        "ppg": 19.5,
+        "pts": 151.5,
+        "starts": 13,
+        "ppg": 19.1,
         "salary": 62.0,
         "contract": "1/3",
         "rookie": false
@@ -1072,7 +1092,7 @@
        "FP_0007_2027_4"
       ],
       "drafted": {},
-      "pts": 136.5,
+      "pts": 151.5,
       "became": {},
       "later": {
        "years": [
@@ -1086,11 +1106,11 @@
          "pos": "WR",
          "via": null,
          "pts": {
-          "2026": 136.5
+          "2026": 151.5
          }
         }
        ],
-       "total": 136.5
+       "total": 151.5
       }
      },
      "loser": {
@@ -1112,7 +1132,7 @@
        "total": 0
       }
      },
-     "margin": 136.5,
+     "margin": 151.5,
      "ts": 1793097113
     },
     {
@@ -1126,9 +1146,9 @@
         "nfl": "BUF",
         "espn": "4379399",
         "team": "0004",
-        "pts": 107.5,
-        "starts": 12,
-        "ppg": 18.4,
+        "pts": 134.2,
+        "starts": 13,
+        "ppg": 19.1,
         "salary": 38.0,
         "contract": "5/6",
         "rookie": false
@@ -1136,7 +1156,7 @@
       ],
       "picks": [],
       "drafted": {},
-      "pts": 107.5,
+      "pts": 134.2,
       "became": {},
       "later": {
        "years": [
@@ -1150,11 +1170,11 @@
          "pos": "RB",
          "via": null,
          "pts": {
-          "2026": 107.5
+          "2026": 134.2
          }
         }
        ],
-       "total": 107.5
+       "total": 134.2
       }
      },
      "loser": {
@@ -1175,7 +1195,7 @@
        "total": 0
       }
      },
-     "margin": 107.5,
+     "margin": 134.2,
      "ts": 1792639617
     },
     {
@@ -1306,17 +1326,17 @@
    "teams": [
     {
      "team": "0010",
-     "stat": "9-4",
+     "stat": "10-4",
      "sub": ""
     },
     {
      "team": "0002",
-     "stat": "9-4",
+     "stat": "9-5",
      "sub": ""
     },
     {
-     "team": "0007",
-     "stat": "8-5",
+     "team": "0001",
+     "stat": "9-5",
      "sub": ""
     }
    ]
@@ -1328,18 +1348,18 @@
    "teams": [
     {
      "team": "0011",
-     "stat": "+22% win",
-     "sub": "5-8 record, should be about 2-11 · 24-119 all-play"
+     "stat": "+23% win",
+     "sub": "6-8 record, should be about 3-11 · 31-123 all-play"
     },
     {
      "team": "0002",
-     "stat": "+21% win",
-     "sub": "9-4 record, should be about 6-7 · 68-74 all-play"
+     "stat": "+17% win",
+     "sub": "9-5 record, should be about 7-7 · 73-80 all-play"
     },
     {
      "team": "0010",
-     "stat": "+7% win",
-     "sub": "9-4 record, should be about 8-5 · 89-54 all-play"
+     "stat": "+8% win",
+     "sub": "10-4 record, should be about 9-5 · 98-56 all-play"
     }
    ]
   },
@@ -1350,18 +1370,18 @@
    "teams": [
     {
      "team": "0009",
-     "stat": "-16% win",
-     "sub": "6-6-1 record, should be about 9-4 · 94-48 all-play"
+     "stat": "-15% win",
+     "sub": "7-6-1 record, should be about 10-4 · 105-48 all-play"
     },
     {
      "team": "0007",
-     "stat": "-13% win",
-     "sub": "8-5 record, should be about 10-3 · 106-37 all-play"
+     "stat": "-14% win",
+     "sub": "8-6 record, should be about 10-4 · 109-45 all-play"
     },
     {
      "team": "0012",
-     "stat": "-11% win",
-     "sub": "4-9 record, should be about 5-8 · 60-83 all-play"
+     "stat": "-10% win",
+     "sub": "4-10 record, should be about 5-9 · 60-94 all-play"
     }
    ]
   },
@@ -1377,28 +1397,13 @@
      "nfl": "PHI",
      "espn": "3929630",
      "team": "0002",
-     "pts": 96.7,
-     "starts": 10,
-     "ppg": 9.7,
+     "pts": 102.8,
+     "starts": 11,
+     "ppg": 9.3,
      "salary": 58.0,
      "contract": "1/3",
      "rookie": false,
-     "perDollar": 1.7
-    },
-    {
-     "id": "14800",
-     "name": "J.K. Dobbins",
-     "pos": "RB",
-     "nfl": "JAC",
-     "espn": "4241985",
-     "team": "0006",
-     "pts": 30.3,
-     "starts": 7,
-     "ppg": 4.3,
-     "salary": 16.0,
-     "contract": "1/3",
-     "rookie": false,
-     "perDollar": 1.9
+     "perDollar": 1.8
     },
     {
      "id": "15708",
@@ -1414,6 +1419,21 @@
      "contract": "1/3",
      "rookie": false,
      "perDollar": 2.2
+    },
+    {
+     "id": "14800",
+     "name": "J.K. Dobbins",
+     "pos": "RB",
+     "nfl": "JAC",
+     "espn": "4241985",
+     "team": "0006",
+     "pts": 41.0,
+     "starts": 8,
+     "ppg": 5.1,
+     "salary": 16.0,
+     "contract": "1/3",
+     "rookie": false,
+     "perDollar": 2.6
     }
    ]
   },
@@ -1423,49 +1443,49 @@
    "why": "Top starter score each week",
    "list": [
     {
-     "id": "14836",
-     "name": "Justin Jefferson",
+     "id": "16185",
+     "name": "Jaxon Smith-Njigba",
      "pos": "WR",
-     "nfl": "MIN",
-     "espn": "4262921",
+     "nfl": "SEA",
+     "espn": "4430878",
      "team": "0009",
-     "pts": 40.9,
+     "pts": 42.1,
+     "starts": 13,
+     "ppg": 25.9,
+     "salary": 34.0,
+     "contract": "4/6",
+     "rookie": false,
+     "week": 14
+    },
+    {
+     "id": "15261",
+     "name": "Chuba Hubbard",
+     "pos": "RB",
+     "nfl": "CAR",
+     "espn": "4241416",
+     "team": "0012",
+     "pts": 39.5,
      "starts": 11,
-     "ppg": 16.5,
-     "salary": 46.0,
+     "ppg": 24.1,
+     "salary": 15.0,
      "contract": "1/3",
      "rookie": false,
-     "week": 13
+     "week": 14
     },
     {
-     "id": "17082",
-     "name": "Pat Bryant",
-     "pos": "WR",
-     "nfl": "DEN",
-     "espn": "4600981",
-     "team": "0002",
-     "pts": 31.5,
-     "starts": 3,
-     "ppg": 17.8,
-     "salary": 1.0,
-     "contract": "2/6",
-     "rookie": false,
-     "week": 13
-    },
-    {
-     "id": "16616",
-     "name": "Rome Odunze",
-     "pos": "WR",
-     "nfl": "CHI",
-     "espn": "4431299",
+     "id": "13589",
+     "name": "Josh Allen",
+     "pos": "QB",
+     "nfl": "BUF",
+     "espn": "3918298",
      "team": "0001",
-     "pts": 29.9,
-     "starts": 3,
-     "ppg": 15.2,
-     "salary": 13.0,
-     "contract": "3/6",
+     "pts": 35.1,
+     "starts": 13,
+     "ppg": 22.7,
+     "salary": 24.0,
+     "contract": "2/3",
      "rookie": false,
-     "week": 13
+     "week": 14
     }
    ],
    "weeks": {
@@ -1478,8 +1498,8 @@
       "espn": "4431611",
       "team": "0002",
       "pts": 37.3,
-      "starts": 8,
-      "ppg": 19.8,
+      "starts": 9,
+      "ppg": 19.5,
       "salary": 9.0,
       "contract": "3/6",
       "rookie": false,
@@ -1493,8 +1513,8 @@
       "espn": "3918298",
       "team": "0001",
       "pts": 35.7,
-      "starts": 12,
-      "ppg": 21.7,
+      "starts": 13,
+      "ppg": 22.7,
       "salary": 24.0,
       "contract": "2/3",
       "rookie": false,
@@ -1508,8 +1528,8 @@
       "espn": "3043078",
       "team": "0005",
       "pts": 35.3,
-      "starts": 12,
-      "ppg": 15.8,
+      "starts": 13,
+      "ppg": 15.3,
       "salary": 44.0,
       "contract": "1/3",
       "rookie": false,
@@ -1525,8 +1545,8 @@
       "espn": "4430878",
       "team": "0009",
       "pts": 42.5,
-      "starts": 12,
-      "ppg": 24.6,
+      "starts": 13,
+      "ppg": 25.9,
       "salary": 34.0,
       "contract": "4/6",
       "rookie": false,
@@ -1540,8 +1560,8 @@
       "espn": "3918298",
       "team": "0001",
       "pts": 40.8,
-      "starts": 12,
-      "ppg": 21.7,
+      "starts": 13,
+      "ppg": 22.7,
       "salary": 24.0,
       "contract": "2/3",
       "rookie": false,
@@ -1587,8 +1607,8 @@
       "espn": "4430878",
       "team": "0009",
       "pts": 35.4,
-      "starts": 12,
-      "ppg": 24.6,
+      "starts": 13,
+      "ppg": 25.9,
       "salary": 34.0,
       "contract": "4/6",
       "rookie": false,
@@ -1602,8 +1622,8 @@
       "espn": "4430807",
       "team": "0009",
       "pts": 35.3,
-      "starts": 12,
-      "ppg": 19.9,
+      "starts": 13,
+      "ppg": 19.5,
       "salary": 63.0,
       "contract": "4/5",
       "rookie": false,
@@ -1619,8 +1639,8 @@
       "espn": "4685472",
       "team": "0001",
       "pts": 45.2,
-      "starts": 12,
-      "ppg": 15.5,
+      "starts": 13,
+      "ppg": 15.7,
       "salary": 18.0,
       "contract": "2/5",
       "rookie": false,
@@ -1713,8 +1733,8 @@
       "espn": "3117251",
       "team": "0012",
       "pts": 30.7,
-      "starts": 12,
-      "ppg": 22.6,
+      "starts": 13,
+      "ppg": 21.9,
       "salary": 51.0,
       "contract": "1/3",
       "rookie": false,
@@ -1732,8 +1752,8 @@
       "espn": "4595348",
       "team": "0004",
       "pts": 28.5,
-      "starts": 11,
-      "ppg": 14.5,
+      "starts": 12,
+      "ppg": 14.4,
       "salary": 21.0,
       "contract": "3/5",
       "rookie": false,
@@ -1747,8 +1767,8 @@
       "espn": "4567048",
       "team": "0004",
       "pts": 27.9,
-      "starts": 10,
-      "ppg": 21.5,
+      "starts": 11,
+      "ppg": 20.5,
       "salary": 66.0,
       "contract": "1/3",
       "rookie": false,
@@ -1764,8 +1784,8 @@
       "espn": "3916148",
       "team": "0009",
       "pts": 36.5,
-      "starts": 8,
-      "ppg": 15.2,
+      "starts": 9,
+      "ppg": 16.3,
       "salary": 15.0,
       "contract": "1/3",
       "rookie": false,
@@ -1779,8 +1799,8 @@
       "espn": "4430878",
       "team": "0009",
       "pts": 31.3,
-      "starts": 12,
-      "ppg": 24.6,
+      "starts": 13,
+      "ppg": 25.9,
       "salary": 34.0,
       "contract": "4/6",
       "rookie": false,
@@ -1794,8 +1814,8 @@
       "espn": "3915511",
       "team": "0007",
       "pts": 28.9,
-      "starts": 9,
-      "ppg": 24.3,
+      "starts": 10,
+      "ppg": 23.4,
       "salary": 14.0,
       "contract": "2/3",
       "rookie": false,
@@ -1811,8 +1831,8 @@
       "espn": "3915511",
       "team": "0007",
       "pts": 39.5,
-      "starts": 9,
-      "ppg": 24.3,
+      "starts": 10,
+      "ppg": 23.4,
       "salary": 14.0,
       "contract": "2/3",
       "rookie": false,
@@ -1826,8 +1846,8 @@
       "espn": "4239993",
       "team": "0007",
       "pts": 37.5,
-      "starts": 8,
-      "ppg": 20.6,
+      "starts": 9,
+      "ppg": 19.2,
       "salary": 23.0,
       "contract": "1/3",
       "rookie": false,
@@ -1858,8 +1878,8 @@
       "espn": "4567048",
       "team": "0004",
       "pts": 36.3,
-      "starts": 10,
-      "ppg": 21.5,
+      "starts": 11,
+      "ppg": 20.5,
       "salary": 66.0,
       "contract": "1/3",
       "rookie": false,
@@ -1873,8 +1893,8 @@
       "espn": "4036378",
       "team": "0008",
       "pts": 36.2,
-      "starts": 4,
-      "ppg": 20.5,
+      "starts": 5,
+      "ppg": 22.3,
       "salary": 4.0,
       "contract": "2/3",
       "rookie": false,
@@ -1905,8 +1925,8 @@
       "espn": "3117251",
       "team": "0001",
       "pts": 46.3,
-      "starts": 12,
-      "ppg": 22.6,
+      "starts": 13,
+      "ppg": 21.9,
       "salary": 51.0,
       "contract": "1/3",
       "rookie": false,
@@ -1939,8 +1959,8 @@
       "espn": "3139477",
       "team": "0004",
       "pts": 35.4,
-      "starts": 11,
-      "ppg": 19.1,
+      "starts": 12,
+      "ppg": 18.6,
       "salary": 2.0,
       "contract": "1/3",
       "rookie": false,
@@ -1959,8 +1979,8 @@
       "espn": "2577417",
       "team": "0012",
       "pts": 35.9,
-      "starts": 13,
-      "ppg": 20.8,
+      "starts": 14,
+      "ppg": 19.4,
       "salary": 9.0,
       "contract": "2/3",
       "rookie": false,
@@ -1989,8 +2009,8 @@
       "espn": "4890973",
       "team": "0005",
       "pts": 27.9,
-      "starts": 12,
-      "ppg": 16.0,
+      "starts": 13,
+      "ppg": 15.7,
       "salary": 38.0,
       "contract": "2/5",
       "rookie": false,
@@ -2021,8 +2041,8 @@
       "espn": "4241416",
       "team": "0012",
       "pts": 44.0,
-      "starts": 10,
-      "ppg": 22.6,
+      "starts": 11,
+      "ppg": 24.1,
       "salary": 15.0,
       "contract": "1/3",
       "rookie": false,
@@ -2036,8 +2056,8 @@
       "espn": "4241478",
       "team": "0006",
       "pts": 43.0,
-      "starts": 6,
-      "ppg": 18.2,
+      "starts": 7,
+      "ppg": 15.6,
       "salary": 16.0,
       "contract": "2/3",
       "rookie": false,
@@ -2053,8 +2073,8 @@
       "espn": "4262921",
       "team": "0009",
       "pts": 40.9,
-      "starts": 11,
-      "ppg": 16.5,
+      "starts": 12,
+      "ppg": 16.4,
       "salary": 46.0,
       "contract": "1/3",
       "rookie": false,
@@ -2068,7 +2088,7 @@
       "espn": "4600981",
       "team": "0002",
       "pts": 31.5,
-      "starts": 3,
+      "starts": 4,
       "ppg": 17.8,
       "salary": 1.0,
       "contract": "2/6",
@@ -2090,9 +2110,56 @@
       "rookie": false,
       "week": 13
      }
+    ],
+    "14": [
+     {
+      "id": "16185",
+      "name": "Jaxon Smith-Njigba",
+      "pos": "WR",
+      "nfl": "SEA",
+      "espn": "4430878",
+      "team": "0009",
+      "pts": 42.1,
+      "starts": 13,
+      "ppg": 25.9,
+      "salary": 34.0,
+      "contract": "4/6",
+      "rookie": false,
+      "week": 14
+     },
+     {
+      "id": "15261",
+      "name": "Chuba Hubbard",
+      "pos": "RB",
+      "nfl": "CAR",
+      "espn": "4241416",
+      "team": "0012",
+      "pts": 39.5,
+      "starts": 11,
+      "ppg": 24.1,
+      "salary": 15.0,
+      "contract": "1/3",
+      "rookie": false,
+      "week": 14
+     },
+     {
+      "id": "13589",
+      "name": "Josh Allen",
+      "pos": "QB",
+      "nfl": "BUF",
+      "espn": "3918298",
+      "team": "0001",
+      "pts": 35.1,
+      "starts": 13,
+      "ppg": 22.7,
+      "salary": 24.0,
+      "contract": "2/3",
+      "rookie": false,
+      "week": 14
+     }
     ]
    },
-   "week": 13
+   "week": 14
   },
   {
    "key": "high",
@@ -2122,8 +2189,8 @@
      "espn": "3117251",
      "team": "0001",
      "pts": 46.3,
-     "starts": 12,
-     "ppg": 22.6,
+     "starts": 13,
+     "ppg": 21.9,
      "salary": 51.0,
      "contract": "1/3",
      "rookie": false,
@@ -2141,8 +2208,8 @@
      "espn": "4685472",
      "team": "0001",
      "pts": 45.2,
-     "starts": 12,
-     "ppg": 15.5,
+     "starts": 13,
+     "ppg": 15.7,
      "salary": 18.0,
      "contract": "2/5",
      "rookie": false,
@@ -2151,9 +2218,9 @@
    ]
   }
  ],
- "generated": "2026-12-14T17:49:52+00:00",
+ "generated": "2026-12-15T05:29:48+00:00",
  "basis": {
-  "throughWeek": 12,
+  "throughWeek": 13,
   "teams": [
    [
     {
@@ -2188,8 +2255,8 @@
     },
     {
      "slot": "FLEX",
-     "id": "15256",
-     "name": "Javonte Williams"
+     "id": "16161",
+     "name": "Bijan Robinson"
     },
     {
      "slot": "DEF",
@@ -2205,23 +2272,23 @@
     },
     {
      "slot": "RB",
-     "id": "16161",
-     "name": "Bijan Robinson"
+     "id": "15256",
+     "name": "Javonte Williams"
     },
     {
      "slot": "RB",
-     "id": "15261",
-     "name": "Chuba Hubbard"
-    },
-    {
-     "slot": "WR",
-     "id": "15287",
-     "name": "Amon-Ra St. Brown"
+     "id": "16598",
+     "name": "Bucky Irving"
     },
     {
      "slot": "WR",
      "id": "15281",
      "name": "Ja'Marr Chase"
+    },
+    {
+     "slot": "WR",
+     "id": "15287",
+     "name": "Amon-Ra St. Brown"
     },
     {
      "slot": "TE",
@@ -2230,8 +2297,8 @@
     },
     {
      "slot": "FLEX",
-     "id": "16598",
-     "name": "Bucky Irving"
+     "id": "15261",
+     "name": "Chuba Hubbard"
     },
     {
      "slot": "DEF",
@@ -2258,18 +2325,18 @@
    },
    {
     "slot": "WR",
-    "id": "17501",
-    "name": "KC Concepcion"
-   },
-   {
-    "slot": "WR",
     "id": "17497",
     "name": "Carnell Tate"
    },
    {
+    "slot": "WR",
+    "id": "17501",
+    "name": "KC Concepcion"
+   },
+   {
     "slot": "TE",
-    "id": "17543",
-    "name": "Kenyon Sadiq"
+    "id": "17607",
+    "name": "Eli Raridon"
    },
    {
     "slot": "FLEX",
@@ -2294,10 +2361,10 @@
    "starts": 12
   },
   "WR": {
-   "name": "Cooper Kupp",
-   "year": 2021,
+   "name": "Jaxon Smith-Njigba",
+   "year": 2026,
    "team": "0009",
-   "pts": 335.4,
+   "pts": 337.3,
    "starts": 13
   },
   "TE": {
