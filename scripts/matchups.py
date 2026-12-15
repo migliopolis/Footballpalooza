@@ -24,7 +24,9 @@ J = lambda p: json.load(open(os.path.join(ROOT, 'data', p)))
 def main():
     now, ref = J('league-now.json'), J('reference.json')
     week = now['weeksPlayed'] + 1
-    if week > now['lastRegularSeasonWeek']:
+    # after the regular season: the playoff games of the coming week, if the bracket has them (league-now.json playoffs)
+    po = {(g['week'], frozenset((g['a'], g['b']))): g['label'] for g in ((now.get('playoffs') or {}).get('games') or []) if g['a'] and g['b']}
+    if week > now['lastRegularSeasonWeek'] and not any(w == week for w, _ in po):
         json.dump({'season': now['season'], 'week': None, 'games': []}, open(os.path.join(ROOT, 'data', 'matchups.json'), 'w'))
         return
     cur = int(ref['meta']['current_year'])
@@ -184,6 +186,8 @@ def main():
         close = .5 + .5 * (1 - abs(2 * p - 1))
         out.append(dict(away=a, home=b, teams={a: A, b: B}, series=series(a, b), swing=round(swing, 1),
                         gotwScore=round(stakes * quality * close, 1)))
+        if po.get((wk, frozenset((a, b)))):
+            out[-1]['round'] = po[(wk, frozenset((a, b)))]
     # commissioner's pick (data/gotw-override.json: {"season", "week", "away", "home", "note"}) beats the formula for that week
     try:
         ov = J('gotw-override.json')

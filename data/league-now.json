@@ -1,6 +1,6 @@
 {
  "season": "FOOTBALLPALOOZA 2026",
- "generated": "2026-12-15T05:29:43+00:00",
+ "generated": "2026-12-15T05:43:26+00:00",
  "weeksPlayed": 14,
  "lastRegularSeasonWeek": 14,
  "divisions": [
@@ -1433,7 +1433,94 @@
    152.5
   ]
  ],
- "upcoming": [],
+ "upcoming": [
+  [
+   15,
+   "0009",
+   "0002"
+  ],
+  [
+   15,
+   "0004",
+   "0007"
+  ]
+ ],
+ "playoffs": {
+  "weeks": [
+   15,
+   16,
+   17
+  ],
+  "games": [
+   {
+    "week": 15,
+    "a": "0009",
+    "b": "0002",
+    "label": "Round 1",
+    "sa": null,
+    "sb": null,
+    "done": false,
+    "winner": null,
+    "loser": null
+   },
+   {
+    "week": 15,
+    "a": "0004",
+    "b": "0007",
+    "label": "Round 1",
+    "sa": null,
+    "sb": null,
+    "done": false,
+    "winner": null,
+    "loser": null
+   },
+   {
+    "week": 16,
+    "a": null,
+    "b": "0010",
+    "label": "Semifinal",
+    "sa": null,
+    "sb": null,
+    "done": false,
+    "winner": null,
+    "loser": null
+   },
+   {
+    "week": 16,
+    "a": null,
+    "b": "0001",
+    "label": "Semifinal",
+    "sa": null,
+    "sb": null,
+    "done": false,
+    "winner": null,
+    "loser": null
+   },
+   {
+    "week": 17,
+    "a": null,
+    "b": null,
+    "label": "Championship",
+    "sa": null,
+    "sb": null,
+    "done": false,
+    "winner": null,
+    "loser": null
+   },
+   {
+    "week": 17,
+    "a": null,
+    "b": null,
+    "label": "3rd-place game",
+    "sa": null,
+    "sb": null,
+    "done": false,
+    "winner": null,
+    "loser": null
+   }
+  ],
+  "champion": null
+ },
  "homeWeeks": {
   "0001": [
    3,

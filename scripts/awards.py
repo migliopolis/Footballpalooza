@@ -416,6 +416,9 @@ def current(links):
             status[pl['id']] = pl.get('status', '')
     out = build(season, weeks, pinfo, links, owner, salary, contract, tx, st, slots, flex_ok, rostered_only=True, rookie_pts=rookie_pts,
                 moy=moy_context(season, weeks, pinfo))
+    # once the last regular-season week has been played, the regular-season awards are final
+    if out.get('ready') and int(out.get('throughWeek') or 0) >= reg:
+        out['final'] = True
     for a in out.get('awards', []):
         if a['key'] == 'rookie' and 'every point' in a.get('why', ''):
             a['note'] = 'New this season: all points count, not just starter points.'

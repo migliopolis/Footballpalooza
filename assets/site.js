@@ -3,7 +3,7 @@
 (() => {
   // Site version shown in the header. Add 0.0001 with every push Paul approves (see claude/github-push-setup.md),
   // and update the matching ?v= stamps on the script and stylesheet links in index.html so phones fetch fresh files.
-  const VERSION = '0.0342';
+  const VERSION = '0.0343';
   window.FBP = Object.assign(window.FBP || {}, { version: VERSION });
   // Share button in the header: the phone's own share sheet (Web Share API) for the page you're on;
   // where there's no share sheet (most desktop browsers), copy the link instead
@@ -396,7 +396,19 @@ window.FBP = Object.assign(window.FBP || {}, { champChip: id => champChip(id), c
     const g = (a, b, lbl) => `<div class="game">${lbl ? `<div class="lbl">${lbl}</div>` : ''}${[a, b].map(x =>
       x ? `<div class="row"><span class="sd">${x.seed}</span>${chip(x.id)}<span class="meta">${rec(by[x.id])} · ${pts(by[x.id].pf)}</span></div>` : `<div class="row"><span class="sd"></span><span class="tbd">Winner advances</span></div>`).join('')}</div>`;
     const S = n => seeds[n - 1];
-    const bracket = `<div class="bracket">
+    // once the post-season starts, the bracket fills in from the played games (data/league-now.json playoffs)
+    const PG = (d.playoffs && d.playoffs.games) || null;
+    const sd = id => id ? seeds.find(x => x.id === id) : null;
+    const gp = (x, lbl) => `<div class="game">${lbl ? `<div class="lbl">${lbl}</div>` : ''}${[x.b, x.a].map(id => {
+        const s = sd(id); if (!s) return `<div class="row"><span class="sd"></span><span class="tbd">Winner advances</span></div>`;
+        const sc = id === x.a ? x.sa : x.sb, won = x.done && x.winner === id;
+        return `<div class="row${x.done && !won ? ' lost' : ''}"><span class="sd">${s.seed}</span>${chip(id)}<span class="meta">${x.done || sc ? `${won ? '<b>' : ''}${pts(sc || 0)}${won ? '</b>' : ''}` : `${rec(by[id])} · ${pts(by[id].pf)}`}</span></div>`; }).join('')}</div>`;
+    const wkOf = i => PG ? PG[i].week : 15 + Math.floor(i / 2);
+    const bracket = PG ? `<div class="bracket">
+      <div class="round"><h3>Week ${wkOf(0)} · Round 1</h3>${gp(PG[0])}${gp(PG[1])}</div>
+      <div class="round"><h3>Week ${wkOf(2)} · Semifinals</h3>${gp(PG[2], PG[2].a ? '' : 'vs lowest seed left')}${gp(PG[3], PG[3].a ? '' : 'vs highest seed left')}</div>
+      <div class="round"><h3>Week ${wkOf(4)} · Finals</h3>${gp(PG[4], 'Championship')}${gp(PG[5], '3rd-place game')}</div>
+    </div>` : `<div class="bracket">
       <div class="round"><h3>Week 15 · Round 1</h3>${g(S(3), S(6))}${g(S(4), S(5))}</div>
       <div class="round"><h3>Week 16 · Semifinals</h3>${g(S(1), null, 'vs lowest seed left')}${g(S(2), null, 'vs highest seed left')}</div>
       <div class="round"><h3>Week 17 · Finals</h3>${g(null, null, 'Championship')}${g(null, null, '3rd-place game')}</div>
@@ -710,7 +722,8 @@ window.FBP = Object.assign(window.FBP || {}, { champChip: id => champChip(id), c
       </article>`;
     };
     const ord = FBPU.ord;
-    return `<section><h2 class="sec">Week ${M.week} matchups <small>biggest playoff stakes first · win chances from the playoff simulation</small></h2>
+    const rnd = (M.games || []).map(g => g.round).find(Boolean);
+    return `<section><h2 class="sec">Week ${M.week} ${rnd ? `· ${rnd === 'Championship' ? 'FBP Championship' : rnd + (rnd === 'Round 1' ? ' of the playoffs' : 's')}` : 'matchups'} <small>${rnd ? 'single elimination · higher seed at home' : 'biggest playoff stakes first · win chances from the playoff simulation'}</small></h2>
       <div class="mu-grid">${M.games.map(card).join('')}</div></section>`;
   }
 

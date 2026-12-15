@@ -102,7 +102,14 @@ window.FBPValues = (function () {
   function colors(fa, fb) {
     const dk = darkMode(), ok = c => c && lum(c) < 0.86 && (!dk || lum(c) > 0.16);
     const opts = f => [tm(f).primary, tm(f).secondary].filter(ok).concat([f === fa ? '#3b82c4' : '#c0504d']);
-    const A = opts(fa), B = opts(fb), ca = A[0], cb = B.find(c => dist(c, ca) > 70) || (ca === '#c0504d' ? '#3b82c4' : '#c0504d');
+    const A = opts(fa), B = opts(fb);
+    let ca = A[0], cb = B.find(c => dist(c, ca) > 70) || (ca === '#c0504d' ? '#3b82c4' : '#c0504d');
+    // never green next to yellow (Paul's rule): the yellow side moves to its next color that isn't green or yellow
+    const hue = c => { const v = hex(c); if (!v) return -1; const [r, g, b] = v.map(x => x / 255), mx = Math.max(r, g, b), mn = Math.min(r, g, b), d = mx - mn;
+      if (d < 0.15) return -1; const x = mx === r ? ((g - b) / d) % 6 : mx === g ? (b - r) / d + 2 : (r - g) / d + 4; return (x * 60 + 360) % 360; };
+    const Y = c => { const x = hue(c); return x >= 40 && x < 70; }, G = c => { const x = hue(c); return x >= 70 && x < 170; };
+    const fix = (L, other) => L.find(c => !Y(c) && !G(c) && dist(c, other) > 70) || '#6b7280';
+    if (Y(ca) && G(cb)) ca = fix(A, cb); else if (Y(cb) && G(ca)) cb = fix(B, ca);
     return [ca, cb];
   }
   // both rosters by value, best first, with gap bars underneath; lists: 'twirl' folds the players away (Matchups)

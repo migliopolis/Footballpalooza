@@ -302,6 +302,7 @@ def build(folder):
                 remaining.append((week, fs[0]['id'], fs[1]['id']))
 
     seeds, winners, div_rank = seed_league(teams, games, divisions)
+    playoffs = bracket(folder, seeds, last_reg, nfl_final) if weeks_played >= last_reg and len(seeds) >= 6 else None
 
     # home weeks per team, so schedules can say "vs" (home) or "@" (away)
     home_weeks = {t: [] for t in teams}
@@ -400,12 +401,58 @@ def build(folder):
         'odds': simulate(teams, games, [g for g in remaining if g[0] > weeks_played], divisions) if remaining else None,
         # every regular-season game: played [week, a, scoreA, b, scoreB] and still to play [week, a, b]
         'games': [list(g) for g in games],
-        'upcoming': [list(g) for g in remaining if g[0] > weeks_played],
+        'upcoming': [list(g) for g in remaining if g[0] > weeks_played]
+                    + [[g['week'], g['a'], g['b']] for g in (playoffs or {}).get('games', []) if not g.get('done') and g['a'] and g['b']],
+        # the post-season, once the regular season is over: every bracket game, played or still to come
+        'playoffs': playoffs,
         'homeWeeks': home_weeks,
         'notes': ['Division ties: 2026 uses total points; from 2027, head-to-head comes first.' if not DIV_HEAD_TO_HEAD
                   else 'Tiebreaks follow the 2027 by-laws and are computed here, not by MFL.',
                   'Picks 7-12 are projected by seed until the playoffs are played.'],
     }
+
+
+def bracket(folder, seeds, last_reg, nfl_final=None):
+    """The 6-team bracket from the final seeds: round 1 is 3 v 6 and 4 v 5, the semifinals put the 1 seed against the
+    lowest seed left and the 2 seed against the highest, and the last week has the title game and the 3rd-place game.
+    Scores are each team's starters in weeklyResults; a week counts once its NFL games are over. Higher seed is 'b' (home)
+    and advances on a tie."""
+    try:
+        wr = (load(folder, 'weeklyResults') or {}).get('weeks') or {}
+    except (OSError, ValueError):
+        wr = {}
+    seed = {x['id']: x['seed'] for x in seeds}
+    S = {x['seed']: x['id'] for x in seeds}
+    def score(week, fid):
+        t = (wr.get(str(week)) or {}).get(fid) or {}
+        st = t.get('s') or []
+        return round(sum(v for _, v in st), 1) if st else None
+    def game(week, x, y, label):
+        if x and y and seed[x] < seed[y]:
+            x, y = y, x
+        g = {'week': week, 'a': x, 'b': y, 'label': label, 'sa': None, 'sb': None, 'done': False, 'winner': None, 'loser': None}
+        if x and y:
+            g['sa'], g['sb'] = score(week, x), score(week, y)
+            if g['sa'] is not None and g['sb'] is not None and (nfl_final is None or week in nfl_final):
+                g['done'] = True
+                g['winner'], g['loser'] = (x, y) if g['sa'] > g['sb'] else (y, x)
+        return g
+    w1, w2, w3 = last_reg + 1, last_reg + 2, last_reg + 3
+    r1 = [game(w1, S[6], S[3], 'Round 1'), game(w1, S[5], S[4], 'Round 1')]
+    left = [g['winner'] for g in r1] if all(g['done'] for g in r1) else []
+    if left:
+        lo, hi = sorted(left, key=lambda t: seed[t], reverse=True)[0], sorted(left, key=lambda t: seed[t])[0]
+        semis = [game(w2, lo, S[1], 'Semifinal'), game(w2, hi, S[2], 'Semifinal')]
+    else:
+        semis = [game(w2, None, S[1], 'Semifinal'), game(w2, None, S[2], 'Semifinal')]
+    if all(g['done'] for g in semis):
+        fin = [game(w3, semis[0]['winner'], semis[1]['winner'], 'Championship'),
+               game(w3, semis[0]['loser'], semis[1]['loser'], '3rd-place game')]
+    else:
+        fin = [game(w3, None, None, 'Championship'), game(w3, None, None, '3rd-place game')]
+    games = r1 + semis + fin
+    champ = fin[0]['winner'] if fin[0]['done'] else None
+    return {'weeks': [w1, w2, w3], 'games': games, 'champion': champ}
 
 
 def snapshot(data):

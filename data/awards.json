@@ -26,10 +26,6 @@
       "first": 4,
       "second": 1,
       "rookie": 0
-     },
-     "pace": {
-      "proj": 295.6,
-      "record": false
      }
     }
    },
@@ -48,15 +44,15 @@
      "salary": 55.0,
      "contract": "4/5",
      "rookie": false,
+     "mvps": [
+      "2026"
+     ],
      "honors": {
       "first": 2,
       "second": 1,
       "rookie": 1
      },
-     "pace": {
-      "proj": 352.9,
-      "record": false
-     }
+     "mvp": true
     }
    },
    {
@@ -82,10 +78,6 @@
       "first": 4,
       "second": 1,
       "rookie": 0
-     },
-     "pace": {
-      "proj": 284.7,
-      "record": false
      }
     }
    },
@@ -108,10 +100,6 @@
       "first": 2,
       "second": 0,
       "rookie": 0
-     },
-     "pace": {
-      "proj": 337.3,
-      "record": false
      }
     }
    },
@@ -134,10 +122,6 @@
       "first": 2,
       "second": 1,
       "rookie": 1
-     },
-     "pace": {
-      "proj": 293.5,
-      "record": false
      }
     }
    },
@@ -160,10 +144,6 @@
       "first": 3,
       "second": 0,
       "rookie": 0
-     },
-     "pace": {
-      "proj": 218.4,
-      "record": false
      }
     }
    },
@@ -191,10 +171,6 @@
       "first": 1,
       "second": 0,
       "rookie": 0
-     },
-     "pace": {
-      "proj": 265.4,
-      "record": false
      }
     }
    },
@@ -222,10 +198,6 @@
       "first": 1,
       "second": 0,
       "rookie": 0
-     },
-     "pace": {
-      "proj": 162.0,
-      "record": false
      }
     }
    }
@@ -255,10 +227,6 @@
       "first": 0,
       "second": 1,
       "rookie": 0
-     },
-     "pace": {
-      "proj": 271.0,
-      "record": false
      }
     }
    },
@@ -286,10 +254,6 @@
       "first": 1,
       "second": 2,
       "rookie": 1
-     },
-     "pace": {
-      "proj": 253.6,
-      "record": false
      }
     }
    },
@@ -317,10 +281,6 @@
       "first": 0,
       "second": 2,
       "rookie": 0
-     },
-     "pace": {
-      "proj": 247.8,
-      "record": false
      }
     }
    },
@@ -343,10 +303,6 @@
       "first": 0,
       "second": 3,
       "rookie": 0
-     },
-     "pace": {
-      "proj": 258.8,
-      "record": false
      }
     }
    },
@@ -369,10 +325,6 @@
       "first": 1,
       "second": 2,
       "rookie": 1
-     },
-     "pace": {
-      "proj": 248.6,
-      "record": false
      }
     }
    },
@@ -395,10 +347,6 @@
       "first": 0,
       "second": 1,
       "rookie": 0
-     },
-     "pace": {
-      "proj": 189.7,
-      "record": false
      }
     }
    },
@@ -421,10 +369,6 @@
       "first": 0,
       "second": 1,
       "rookie": 1
-     },
-     "pace": {
-      "proj": 238.4,
-      "record": false
      }
     }
    },
@@ -452,10 +396,6 @@
       "first": 0,
       "second": 1,
       "rookie": 0
-     },
-     "pace": {
-      "proj": 161.0,
-      "record": false
      }
     }
    }
@@ -658,7 +598,11 @@
      "ppg": 29.4,
      "salary": 55.0,
      "contract": "4/5",
-     "rookie": false
+     "rookie": false,
+     "mvp": true,
+     "mvps": [
+      "2026"
+     ]
     },
     {
      "id": "16185",
@@ -1597,7 +1541,10 @@
       "salary": 55.0,
       "contract": "4/5",
       "rookie": false,
-      "week": 3
+      "week": 3,
+      "mvps": [
+       "2026"
+      ]
      },
      {
       "id": "16185",
@@ -1706,7 +1653,10 @@
       "salary": 55.0,
       "contract": "4/5",
       "rookie": false,
-      "week": 5
+      "week": 5,
+      "mvps": [
+       "2026"
+      ]
      },
      {
       "id": "16211",
@@ -1949,7 +1899,10 @@
       "salary": 55.0,
       "contract": "4/5",
       "rookie": false,
-      "week": 10
+      "week": 10,
+      "mvps": [
+       "2026"
+      ]
      },
      {
       "id": "13116",
@@ -2031,7 +1984,10 @@
       "salary": 55.0,
       "contract": "4/5",
       "rookie": false,
-      "week": 12
+      "week": 12,
+      "mvps": [
+       "2026"
+      ]
      },
      {
       "id": "15261",
@@ -2179,7 +2135,10 @@
      "salary": 55.0,
      "contract": "4/5",
      "rookie": false,
-     "week": 12
+     "week": 12,
+     "mvps": [
+      "2026"
+     ]
     },
     {
      "id": "13130",
@@ -2218,7 +2177,8 @@
    ]
   }
  ],
- "generated": "2026-12-15T05:29:48+00:00",
+ "final": true,
+ "generated": "2026-12-15T05:42:18+00:00",
  "basis": {
   "throughWeek": 13,
   "teams": [

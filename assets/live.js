@@ -154,6 +154,19 @@
   let tkCtx = null, tkWant = false;   // the ticker's Game Day sections: {weeksPlayed, season} from the site, and whether they're on
   const CX = () => X || tkCtx;
   const nextW = () => CX() && CX().weeksPlayed && CX().weeksPlayed < 17 ? CX().weeksPlayed + 1 : 0;
+  // the post-season: MFL's live scoring has no matchups in playoff weeks, just every team's lineup, so the bracket games
+  // come from data/league-now.json (playoffs) and the teams not playing drop out. Higher seed is home.
+  let PO = null;
+  function withBracket(d) {
+    const L = d.liveScoring;
+    if ((L.matchup || []).length || !PO) return d;
+    const gs = (PO.games || []).filter(g => +g.week === +L.week && g.a && g.b);
+    if (!gs.length) return d;
+    const fr = {}; [].concat(L.franchise || []).forEach(f => { fr[f.id] = f; });
+    const m = gs.map(g => ({ label: g.label, franchise: [Object.assign({}, fr[g.a] || { id: g.a, score: '0', players: { player: [] } }, { isHome: '0' }),
+                                                        Object.assign({}, fr[g.b] || { id: g.b, score: '0', players: { player: [] } }, { isHome: '1' })] }));
+    return { liveScoring: Object.assign({}, L, { matchup: m }) };
+  }
   function load() {
     if (loading) return;
     loading = true;
@@ -162,6 +175,7 @@
     Promise.all([
       fetch(src, { cache: 'no-cache' }).then(r => r.ok ? r.json() : null),
       players ? Promise.resolve(players) : FBPU.json('data/mfl/players.json'),
+      PO ? Promise.resolve() : FBPU.json('data/league-now.json').then(j => { PO = (j && j.playoffs) || { games: [] }; }).catch(() => { PO = { games: [] }; }),
       loadEspn(),
       rosters ? Promise.resolve() : FBPU.json('data/mfl/rosters.json').then(j => {
         rosters = {};
@@ -174,6 +188,7 @@
     ]).then(([d, p]) => {
       loading = false;
       if (!d || !d.liveScoring) { failed = !data; return; }
+      d = withBracket(d);
       data = d; stamp = new Date(); fillGuess();
       setTimeout(() => window.dispatchEvent(new Event('fbp-live')), 0);   // the ticker's Game Day sections redraw
       if (p && !players) players = p.fields ? Object.fromEntries(Object.entries(p.players).map(([k, v]) => [k, Object.fromEntries(p.fields.map((f, i) => [f, v[i]]))])) : p;
@@ -397,7 +412,9 @@
       const fr = f => { const t = wr[f.id] || {}, s = t.s || [], n = t.n || [];
         return { id: f.id, isHome: f.isHome, score: String(s.reduce((a, x) => a + x[1], 0)), gameSecondsRemaining: '0', playersYetToPlay: '0', playersCurrentlyPlaying: '0',
                  players: { player: [...s.map(([id, v]) => ({ id, status: 'starter', score: String(v), gameSecondsRemaining: '0' })), ...n.map(([id, v]) => ({ id, status: 'nonstarter', score: String(v), gameSecondsRemaining: '0' }))] } }; };
-      hist[w] = { liveScoring: { week: String(w), matchup: ((wk || {}).matchup || []).map(m => ({ franchise: m.franchise.map(fr) })) } };
+      const pm = ((wk || {}).matchup || []).length ? (wk.matchup) : ((PO || {}).games || []).filter(g => +g.week === +w && g.a && g.b)
+        .map(g => ({ label: g.label, franchise: [{ id: g.a, isHome: '0' }, { id: g.b, isHome: '1' }] }));
+      hist[w] = { liveScoring: { week: String(w), matchup: pm.map(m => ({ label: m.label, franchise: m.franchise.map(fr) })) } };
     });
   }
   // Quick points: MFL's live scoring lags ESPN's box scores by a minute or more, so between MFL updates a player's points
@@ -408,7 +425,7 @@
   function quick(d) {
     if (!d || !d.liveScoring || view || weekDone()) return d;
     const now = Date.now();
-    const L = d.liveScoring, out = { liveScoring: Object.assign({}, L, { matchup: (L.matchup || []).map(m => ({ franchise: m.franchise.map(f => {
+    const L = d.liveScoring, out = { liveScoring: Object.assign({}, L, { matchup: (L.matchup || []).map(m => ({ label: m.label, franchise: m.franchise.map(f => {
       let add = 0;
       const pl = (f.players.player || []).map(p => {
         if (!['QB', 'RB', 'WR', 'TE'].includes(pos(p.id)) || p.score == null || p.score === '') return p;
@@ -641,6 +658,16 @@
     const SB = { THOT: ['#111111', '#EEC816'] };
     const barColor = id => { const t = tm(id); if (SB[t.abbr]) return SB[t.abbr][0]; const c = [t.primary, t.secondary].filter(x => /^#[0-9a-f]{6}$/i.test(x || ''));
       return c.length ? c.sort((x, y) => Math.abs(lum(x) - 0.5) - Math.abs(lum(y) - 0.5))[0] : 'var(--muted)'; };
+    // two teams' bar colors, never green next to yellow (Paul's rule): the yellow side switches to its other color, or gray
+    const hue = h => { h = String(h).replace('#', ''); const [r, g, b] = [0, 2, 4].map(i => parseInt(h.slice(i, i + 2), 16) / 255), mx = Math.max(r, g, b), mn = Math.min(r, g, b);
+      if (!/^[0-9a-f]{6}$/i.test(h) || mx - mn < 0.15) return -1; const d = mx - mn; const x = mx === r ? ((g - b) / d) % 6 : mx === g ? (b - r) / d + 2 : (r - g) / d + 4; return (x * 60 + 360) % 360; };
+    const isY = c => { const x = hue(c); return x >= 40 && x < 70; }, isG = c => { const x = hue(c); return x >= 70 && x < 170; };
+    const barPair = (a, b) => {
+      let ca = barColor(a), cb = barColor(b);
+      const alt = (id, now) => { const t = tm(id); return [t.primary, t.secondary].find(x => /^#[0-9a-f]{6}$/i.test(x || '') && x !== now && !isY(x) && !isG(x)) || 'var(--muted)'; };
+      if (isY(ca) && isG(cb)) ca = alt(a, ca); else if (isY(cb) && isG(ca)) cb = alt(b, cb);
+      return [ca, cb];
+    };
     // last season's champion: a trophy on the logo's outer bottom corner (opposite the seed)
     const champIco = id => { const c = window.FBP && FBP.champ && FBP.champ(); return c && c.f === id ? `<span class="lv-champ" title="${c.year} FBP champion">🏆</span>` : ''; };
     const logo = id => tm(id).logo ? `<img class="lv-lg" src="${tm(id).logo}" alt="">` : `<span class="lv-lg">${esc(tm(id).abbr || '')}</span>`;
@@ -650,6 +677,8 @@
     // the past year), DRAFT STAKES (two bottom-six teams within two picks; the 1.01 BOWL for picks 1 and 2) and, when nothing else applies, DIVISION RIVALRY. Two show at most.
     const gameTags = (m, a, b, wk, gotw, mine) => {
       const out = [], abbr = id => tm(id).abbr || X.nameOf(id);
+      // post-season games carry their round from the bracket: that's the only label besides My matchup
+      if (m.label) { out.push(['gold', m.label === 'Championship' ? 'FBP Championship' : m.label, `${abbr(a.id)} (${seedOf(a.id)} seed) vs ${abbr(b.id)} (${seedOf(b.id)} seed)`]); if (mine) out.push(['mine', 'My matchup', 'Your team (Settings)']); return out; }
       const champ = !view && [seedOf(a.id), seedOf(b.id)].sort().join() === '1,2';
       if (champ) out.push(['gold', 'Championship preview', `The 1 and 2 seeds if the season ended today${gotw ? ', and the game of the week' : ''}`]);
       else if (gotw) out.push(['gold', 'Game of the week', 'Picked on the Matchups page']);
@@ -695,7 +724,8 @@
       const lab = v => done ? '' : wp == null ? '' : `${v}%`;
       const wtip = done ? tip : wp == null ? tip : `Chance to win from MFL’s projections: ${esc(X.nameOf(a.id))} ${wp}%, ${esc(X.nameOf(b.id))} ${100 - wp}%`;
       // one row: away % | bar | home %, and under it what the bar is ("Win chance") with how many are still to play
-      const bar = `<span class="lv-wp${done ? ' done' : ''}" role="img" aria-label="${wtip}" title="${wtip}"><b class="${wa > 50 ? 'up' : ''}">${lab(wa)}</b><span class="lv-tug"><i class="${wa < 50 ? 'trail' : ''}" style="width:${wa}%;background:${barColor(a.id)}"></i><i class="${wa > 50 ? 'trail' : ''}" style="width:${100 - wa}%;background:${barColor(b.id)}"></i>${done ? '' : '<em></em>'}</span><b class="${wa < 50 ? 'up' : ''}">${lab(100 - wa)}</b></span>`;
+      const [bca, bcb] = barPair(a.id, b.id);
+      const bar = `<span class="lv-wp${done ? ' done' : ''}" role="img" aria-label="${wtip}" title="${wtip}"><b class="${wa > 50 ? 'up' : ''}">${lab(wa)}</b><span class="lv-tug"><i class="${wa < 50 ? 'trail' : ''}" style="width:${wa}%;background:${bca}"></i><i class="${wa > 50 ? 'trail' : ''}" style="width:${100 - wa}%;background:${bcb}"></i>${done ? '' : '<em></em>'}</span><b class="${wa < 50 ? 'up' : ''}">${lab(100 - wa)}</b></span>`;
       const line = `<small class="lv-cap">${cap}</small>`;
       const projLine = v => showProj ? `<small class="lv-pjt" title="${view ? 'MFL’s projection before the games' : 'MFL’s projection: points so far plus the projection for what’s left'}">${n1(v)}</small>` : '';
       // the seed sits on the logo's inside bottom corner; the projection sits under the score
@@ -771,7 +801,7 @@
     return `${X.turkey ? turkeyBanner(L, shownW) : ''}<div class="lv-bar lv-topbar">${picker}
         <span class="lv-btns"><button type="button" class="lv-all lv-cmp" data-lv-cmp aria-pressed="${compact}">Compact</button><button type="button" class="lv-all" data-lv-all="${open.size === any ? 'close' : 'open'}">${open.size === any ? 'Collapse all' : 'Expand all'}</button></span></div>
       <div class="lv-list lv-t2${compact ? ' lv-compact' : ''}">${mineFirst(ordered(L.matchup)).map(game).join('')}</div>
-      ${honors && honors.thru ? `<p class="rf-foot lv-foot">Award chips (1st Team, MVP, RoY, ToY and the rest) show who holds each <a href="#awards">award</a> through week ${honors.thru} of the ${esc(String(honors.season || ''))} season. The awards aren’t final until the regular season ends, so the chips can change from week to week.</p>` : ''}`;
+      ${honors && honors.thru ? `<p class="rf-foot lv-foot">Award chips (1st Team, MVP, RoY, ToY and the rest) show who ${honors.final ? `won each <a href="#awards">award</a> in the ${esc(String(honors.season || ''))} regular season.` : `holds each <a href="#awards">award</a> through week ${honors.thru} of the ${esc(String(honors.season || ''))} season. The awards aren’t final until the regular season ends, so the chips can change from week to week.`}</p>` : ''}`;
   }
 
   // Game Day > Players: the week's top scorers at each position among every FBP-rostered player, starters and bench,

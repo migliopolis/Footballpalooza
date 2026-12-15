@@ -98,6 +98,13 @@ def live_season(d, have):
             for pid, pts in t.get('s', []):
                 tot[pid] += pts; st[pid] += 1; byt[(pid, fr)] += pts
                 first.setdefault((pid, fr), int(w))
+    # after the last regular-season week the season is complete: no longer live, and its MVP is final
+    done = last_wk >= reg
+    mvp_id = None
+    if done:
+        aw = _load(DATA / 'awards.json') or {}
+        m = next((a for a in aw.get('awards') or [] if a.get('key') == 'mvp'), None)
+        mvp_id = m['list'][0]['id'] if m and m.get('list') else None
     rows = []
     for pid in tot:
         i = pl.get(pid) or []
@@ -107,8 +114,8 @@ def live_season(d, have):
         teams = [fr for (p, fr), _ in sorted(((k, v) for k, v in first.items() if k[0] == pid), key=lambda x: x[1])]
         rows.append({'id': pid, 'name': i.get('name', pid), 'pos': pos, 'nfl': i.get('team', ''), 'year': y,
                      'team': team, 'teams': teams, 'pts': round(tot[pid], 1), 'starts': st[pid],
-                     'ppg': round(tot[pid] / st[pid], 1), 'champ': False, 'champTeam': None, 'mvp': False,
-                     'titleMvp': False, 'titlePts': None, 'live': True, 'thruWeek': last_wk})
+                     'ppg': round(tot[pid] / st[pid], 1), 'champ': False, 'champTeam': None, 'mvp': pid == mvp_id,
+                     'titleMvp': False, 'titlePts': None, 'live': not done, 'thruWeek': last_wk})
     return rows
 
 

@@ -94,6 +94,7 @@ h2.sec small{font:400 .8rem var(--body);text-transform:none;letter-spacing:0;col
 .game .row .team{flex:1}
 .game .meta{flex:none;margin-left:auto;font-size:.78rem;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
 .game .tbd{color:var(--muted);font-style:italic}
+.game .row.lost{opacity:.5}
 .game .lbl{font:600 .66rem var(--body);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);padding:5px 8px 0}
 
 /* bubble */
