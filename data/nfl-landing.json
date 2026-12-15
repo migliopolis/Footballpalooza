@@ -64,7 +64,7 @@
    "team": "KC",
    "pick": null,
    "basis": "most",
-   "mocks": 3,
+   "mocks": 4,
    "mostMocked": "KC"
   },
   "Cam Coleman": {
@@ -89,10 +89,10 @@
    "mostMocked": "PHI"
   },
   "Dante Moore": {
-   "team": "ATL",
-   "pick": 5,
-   "basis": "consensus",
-   "mocks": 9,
+   "team": "KC",
+   "pick": 24,
+   "basis": "recent",
+   "mocks": 7,
    "mostMocked": "ATL"
   },
   "Arch Manning": {
