@@ -3,7 +3,7 @@
 (() => {
   // Site version shown in the header. Add 0.0001 with every push Paul approves (see claude/github-push-setup.md),
   // and update the matching ?v= stamps on the script and stylesheet links in index.html so phones fetch fresh files.
-  const VERSION = '0.0341';
+  const VERSION = '0.0342';
   window.FBP = Object.assign(window.FBP || {}, { version: VERSION });
   // Share button in the header: the phone's own share sheet (Web Share API) for the page you're on;
   // where there's no share sheet (most desktop browsers), copy the link instead
@@ -275,7 +275,7 @@ window.FBP = Object.assign(window.FBP || {}, { champChip: id => champChip(id), c
 
     const viaTxt = s => {
       const t = by[s.id];
-      let base = s.via === 'division' ? `${t.divisionName} division leader` : s.via === 'wild card' ? 'Wild card' : `Most all-play wins (${t.allPlayW})`;
+      let base = s.via === 'division' ? `${t.divisionName} division ${d.weeksPlayed >= d.lastRegularSeasonWeek ? 'champion' : 'leader'}` : s.via === 'wild card' ? 'Wild card' : `Most all-play wins (${t.allPlayW})`;
       const tb = s.via === 'division' ? (s.divisionTiebreak || s.tiebreak) : s.tiebreak;
       return base + (tb ? ` · <em>won tiebreak on ${tb}</em>` : '');
     };
@@ -357,7 +357,19 @@ window.FBP = Object.assign(window.FBP || {}, { champChip: id => champChip(id), c
     // ...and what's mathematically locked in (scripts/eliminations.py clinches): {playoff, division, bye: week or null}
     const CL = [['bye', 'Bye', 'a first-round bye'], ['division', 'Div', 'the division title'], ['playoff', 'In', 'a playoff spot']];
     const clinOf = id => { const c = (by[id] && by[id].clinched) || {}; return CL.find(([k]) => c[k]) ? CL.find(([k]) => c[k]).concat(c[CL.find(([k]) => c[k])[0]]) : null; };
+    // once the regular season is over the seeds are final: show what each team earned, not what it missed
+    const FINAL = d.weeksPlayed >= d.lastRegularSeasonWeek;
+    const FIN = { division: ['Div', 'the division title'], 'wild card': ['WC', 'a wild card'], 'all-play wins': ['AP', 'the 6 seed on all-play wins'] };
+    const finOf = id => {
+      const s = seeds.find(x => x.id === id);
+      if (!s) return null;
+      return s.seed <= 2 ? ['Bye', `the ${s.seed} seed and a first-round bye`] : (FIN[s.via] || ['In', 'a playoff spot']).slice().concat([]);
+    };
     const elimTag = id => {
+      if (FINAL) {
+        const f = finOf(id);
+        return f ? `<span class="ex in" title="Clinched ${f[1]}">✓${f[0]}</span>` : `<span class="ex out" title="Missed the playoffs">Out</span>`;
+      }
       const c = clinOf(id);
       if (c) return `<span class="ex in" title="Clinched ${c[2]} in week ${c[3]}">✓${c[1]}</span>`;
       const e = elimOf(id);
@@ -366,6 +378,7 @@ window.FBP = Object.assign(window.FBP || {}, { champChip: id => champChip(id), c
       return shut.length ? `<span class="ex" title="${shut.map(([k, , l]) => `Out of the race for ${l} (week ${e[k]})`).join('\n')}">${shut.map(([, s]) => '✕' + s).join(' ')}</span>` : '';
     };
     const elimTxt = id => {
+      if (FINAL) { const f = finOf(id); return f ? `<span class="ext in">Clinched ${f[1]}</span> · ` : `<span class="ext">Missed the playoffs</span> · `; }
       const c = clinOf(id);
       if (c) return `<span class="ext in">Clinched ${c[2]} in week ${c[3]}</span> · `;
       const e = elimOf(id);
@@ -425,6 +438,10 @@ window.FBP = Object.assign(window.FBP || {}, { champChip: id => champChip(id), c
         <span class="pep">“${esc(q)}” <span class="who">— ${esc(who)}</span></span>`, null);
     }).join('');
 
+    // after the regular season: everyone outside the six is simply eliminated
+    const eliminated = outside.map(t => tmWrap(t.id, 'seed bubrow', `${chip(t.id)}<span class="rec">${rec(t)}<i class="car" aria-hidden="true"></i></span>
+        <span class="via">${pts(t.pf)} pts · ${t.allPlayW} all-play wins</span>`, null)).join('');
+
     // scoring average over each team's last three games
     const l3 = id => { const sc = (d.games || []).filter(g => g[1] === id || g[3] === id).sort((x, y) => x[0] - y[0]).slice(-3).map(g => g[1] === id ? g[2] : g[4]);
       return sc.length ? pts(sc.reduce((a, b) => a + b, 0) / sc.length) : '—'; };
@@ -451,7 +468,7 @@ window.FBP = Object.assign(window.FBP || {}, { champChip: id => champChip(id), c
     const sixRows = sixRace.slice(0, 5).map((t, i) => {
       const gap = lead.allPlayW - t.allPlayW, o = O && O[t.id];
       return `<div class="six${i === 0 ? ' hold' : ''}"><span class="n">${i === 0 ? '6' : ''}</span>${chip(t.id, { after: elimTag(t.id) })}
-        <span class="ap"><b>${t.allPlayW}-${t.allPlayL}${t.allPlayT ? '-' + t.allPlayT : ''}</b><small>${i === 0 ? 'holds the 6 seed' : gap ? `${gap} behind` : 'tied'}</small></span>
+        <span class="ap"><b>${t.allPlayW}-${t.allPlayL}${t.allPlayT ? '-' + t.allPlayT : ''}</b><small>${i === 0 ? (FINAL ? 'won the 6 seed' : 'holds the 6 seed') : gap ? `${gap} behind` : 'tied'}</small></span>
         <span class="sx">${o ? `<b>${fp(o.seeds[5])}</b>${dlt(t.id, 'seed6', o.seeds[5])}<small>chance at 6</small>` : ''}</span></div>`;
     }).join('');
 
@@ -476,15 +493,19 @@ window.FBP = Object.assign(window.FBP || {}, { champChip: id => champChip(id), c
 
     if (sub === 'playoffs') return headTxt + `
       <div class="grid2">
-        <section><h2 class="sec">Playoff picture <small>if the season ended today${O ? ' · tap a team for its odds and schedule' : ''}</small></h2>
+        ${FINAL ? `<section><h2 class="sec">In the playoffs <small>the regular season is over${O ? ' · tap a team for its schedule' : ''}</small></h2>
+          <div class="card seeds">${seedRows}</div>
+          <h2 class="sec" style="margin-top:16px">Eliminated</h2>
+          <div class="card seeds">${eliminated}</div>
+        </section>` : `<section><h2 class="sec">Playoff picture <small>if the season ended today${O ? ' · tap a team for its odds and schedule' : ''}</small></h2>
           <div class="card seeds">${seedRows}</div>
           <h2 class="sec" style="margin-top:16px">On the bubble</h2>
           <div class="card seeds">${bubble}</div>
           ${longshots ? `<h2 class="sec" style="margin-top:16px">Long shots <small>still breathing, technically</small></h2>
           <div class="card seeds">${longshots}</div>` : ''}
-        </section>
+        </section>`}
         <section><h2 class="sec">Bracket</h2><div class="card">${bracket}</div>
-          <h2 class="sec" style="margin-top:16px">All-play 6 seed race <small>most all-play wins among everyone not in seeds 1–5</small></h2>
+          <h2 class="sec" style="margin-top:16px">${FINAL ? 'All-play 6 seed <small>final · most all-play wins among everyone not in seeds 1–5</small>' : 'All-play 6 seed race <small>most all-play wins among everyone not in seeds 1–5</small>'}</h2>
           <div class="card sixrace">${sixRows}</div>
           <p class="rf-foot">All-play counts a win against every team you outscored that week. Ties on all-play wins go to total points, then record.</p></section>
       </div>`;
