@@ -2,6 +2,19 @@
   "note": "Settings > Change log. One entry for every five site versions (66-70, 71-75, ...), newest first.",
   "entries": [
     {
+      "from": "0.0341",
+      "to": "0.0345",
+      "dates": "Dec 13–14, 2026",
+      "items": [
+        "Post-season mode: once the regular season ends, the site builds the playoff bracket from the final seeds and fills it in as games finish.",
+        "Scoreboard and Matchups show the playoff games (labeled by round), and the front page features this round's games above the Press Box.",
+        "Standings chips show what each team earned (Bye, Div, WC, AP or Out), and the Playoff Picture lists In the playoffs and Eliminated.",
+        "Awards and the All-Time FBP Team mark the 2026 regular season final; All-Play shows the season's all-play standings.",
+        "State of the Team gives each team's final regular-season story, a History line (records, streaks, droughts, title chases) and what's next.",
+        "Green and yellow team colors are never shown side by side."
+      ]
+    },
+    {
       "from": "0.0336",
       "to": "0.0340",
       "dates": "Dec 8–11, 2026",
