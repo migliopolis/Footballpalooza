@@ -8,28 +8,28 @@
    "team": "LAC",
    "pick": 3,
    "basis": "consensus",
-   "mocks": 19,
+   "mocks": 23,
    "mostMocked": "LAC"
   },
   "Jadan Baugh": {
    "team": "NYG",
    "pick": 20,
    "basis": "consensus",
-   "mocks": 13,
+   "mocks": 15,
    "mostMocked": "MIN"
   },
   "Charlie Becker": {
    "team": "NYJ",
    "pick": 9,
    "basis": "recent",
-   "mocks": 18,
+   "mocks": 20,
    "mostMocked": "TB"
   },
   "Drew Mestemaker": {
    "team": "MIA",
    "pick": 1,
    "basis": "consensus",
-   "mocks": 19,
+   "mocks": 23,
    "mostMocked": "MIA"
   },
   "Ahmad Hardy": {
@@ -43,7 +43,7 @@
    "team": "ARI",
    "pick": 10,
    "basis": "consensus",
-   "mocks": 16,
+   "mocks": 19,
    "mostMocked": "CLE"
   },
   "Kewan Lacy": {
@@ -57,7 +57,7 @@
    "team": "ATL",
    "pick": 5,
    "basis": "consensus",
-   "mocks": 19,
+   "mocks": 23,
    "mostMocked": "NYJ"
   },
   "KJ Duff": {
@@ -78,7 +78,7 @@
    "team": "TB",
    "pick": 13,
    "basis": "consensus",
-   "mocks": 14,
+   "mocks": 16,
    "mostMocked": "LV"
   },
   "Nate Frazier": {
@@ -99,14 +99,14 @@
    "team": "DAL",
    "pick": 16,
    "basis": "recent",
-   "mocks": 9,
+   "mocks": 11,
    "mostMocked": "ARI"
   },
   "Trey'Dez Green": {
    "team": "SEA",
    "pick": 23,
    "basis": "consensus",
-   "mocks": 10,
+   "mocks": 11,
    "mostMocked": "DEN"
   },
   "Ryan Wingo": {
@@ -127,7 +127,7 @@
    "team": "DEN",
    "pick": 29,
    "basis": "consensus",
-   "mocks": 5,
+   "mocks": 6,
    "mostMocked": "DEN"
   },
   "Deuce Alexander": {
@@ -148,7 +148,7 @@
    "team": "KC",
    "pick": null,
    "basis": "most",
-   "mocks": 2,
+   "mocks": 3,
    "mostMocked": "KC"
   },
   "Trinidad Chambliss": {
@@ -173,10 +173,10 @@
    "mostMocked": "LAR"
   },
   "Reed Harris": {
-   "team": "PIT",
-   "pick": 22,
+   "team": "NYG",
+   "pick": 20,
    "basis": "recent",
-   "mocks": 11,
+   "mocks": 12,
    "mostMocked": "KC"
   },
   "Raleek Brown": {
@@ -190,7 +190,7 @@
    "team": "NYJ",
    "pick": 6,
    "basis": "consensus",
-   "mocks": 18,
+   "mocks": 22,
    "mostMocked": "ARI"
   },
   "Isaac Brown": {
