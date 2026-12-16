@@ -12,6 +12,7 @@ Past seasons (2019 on, saved once by scripts/backfill_history.py):
   data/reference/history.json   standings (points, potential points, all-play) for each year
 Run: python scripts/awards.py
 """
+import copy
 import json, sys, math, os, re
 from collections import defaultdict
 from datetime import datetime, timezone
@@ -949,6 +950,31 @@ def add_record_paces(cur):
             p['pace'] = {'proj': proj, 'record': proj > r['pts']}
 
 
+def finished_current(cur):
+    """The current season for the franchise All-FBP lists, once its regular season is over: each 1st/2nd Team player
+    credited to the team he scored the most starter points for (as in past seasons), with those points and starts."""
+    if not (cur.get('ready') and cur.get('final')):
+        return []
+    weeks = (load(D('mfl', 'weeklyResults.json'), {}) or {}).get('weeks') or {}
+    reg = int(cur.get('throughWeek') or 0)
+    a = copy.deepcopy(cur)
+    for k in ('first', 'second'):
+        for e in a['allFbp'][k]:
+            p = e['player']
+            by = defaultdict(lambda: [0.0, 0])
+            for w, wk in weeks.items():
+                if not w.isdigit() or int(w) > reg:
+                    continue
+                for fr, t in wk.items():
+                    for pid, pts in t.get('s', []):
+                        if pid == p['id']:
+                            by[fr][0] += pts; by[fr][1] += 1
+            if by:
+                fr = max(by, key=lambda f: by[f][0])
+                p['team'], p['teamPts'], p['teamStarts'] = fr, round(by[fr][0], 1), by[fr][1]
+    return [(cur['season'], a)]
+
+
 def main():
     links = (load(D('player-links.json'), {}) or {}).get('links', {})
     prev = load(D('awards.json'), {}) or {}
@@ -966,7 +992,7 @@ def main():
     add_honors(built + [(cur.get('season', '9999'), cur)])
     os.makedirs(D('awards'), exist_ok=True)
 
-    json.dump(franchise_all_fbp(built), open(D('awards', 'all-fbp.json'), 'w'), indent=1, ensure_ascii=False)
+    json.dump(franchise_all_fbp(built + finished_current(cur)), open(D('awards', 'all-fbp.json'), 'w'), indent=1, ensure_ascii=False)
     add_record_paces(cur)
     add_trade_followups(built + [(cur.get('season', '9999'), cur)])
     years = [y for y, _ in sorted(built, reverse=True)]
