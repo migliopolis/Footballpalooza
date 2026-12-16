@@ -5,8 +5,8 @@
   "spellingFixed": 53,
   "name": 12,
   "unmatched": 3,
-  "rosteredLinked": 258,
-  "rosteredTotal": 258
+  "rosteredLinked": 259,
+  "rosteredTotal": 259
  },
  "mismatch": [],
  "byName": [
@@ -1559,7 +1559,7 @@
    "mfl": "17011",
    "mflName": "Jared Wayne",
    "pos": "WR",
-   "team": "MIA",
+   "team": "FA",
    "fbp": null,
    "espn": "4430681",
    "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
