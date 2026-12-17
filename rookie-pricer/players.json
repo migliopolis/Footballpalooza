@@ -1,7 +1,7 @@
 {
  "season": 2027,
  "mode": "projected",
- "asOf": "2026-12-16",
+ "asOf": "2026-12-17",
  "note": "NFL picks are projections from NFL Mock Draft Database consensus mock (1 week) and recent mocks; NFL Mock Draft Database consensus big board. Rookie-draft order (adp) is averaged from NFL Mock Draft Database superflex rookie rankings; RotoBaller superflex mock. Newer sources count more.",
  "players": [
   {
@@ -30,7 +30,7 @@
    "pos": "WR",
    "school": "Indiana",
    "adp": 4.0,
-   "nflPick": 9
+   "nflPick": 13
   },
   {
    "name": "Arch Manning",
@@ -79,14 +79,14 @@
    "pos": "TE",
    "school": "Oregon",
    "adp": 13.0,
-   "nflPick": 29
+   "nflPick": 28
   },
   {
    "name": "Nick Marsh",
    "pos": "WR",
    "school": "Indiana",
    "adp": 13.0,
-   "nflPick": 13
+   "nflPick": 23
   },
   {
    "name": "Ryan Coleman-Williams",
@@ -114,7 +114,7 @@
    "pos": "TE",
    "school": "LSU",
    "adp": 16.9,
-   "nflPick": 23
+   "nflPick": 29
   },
   {
    "name": "Nate Frazier",
@@ -198,7 +198,7 @@
    "pos": "WR",
    "school": "Arizona State",
    "adp": 26.9,
-   "nflPick": 20
+   "nflPick": 14
   },
   {
    "name": "Ryan Wingo",
