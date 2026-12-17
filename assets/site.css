@@ -3767,3 +3767,9 @@ html.lb-open{overflow:hidden}
 @media (max-width:520px){.ap-season td.t{min-width:0;max-width:none;width:auto}}
 @media (max-width:520px){.ap-season .hide-sm{display:none}}.ap-season .team .nm{flex:1 1 0;min-width:0}
 .ro-hist{border-left:3px solid var(--accent);padding-left:8px}
+/* Press Box picks: columnist photos over the team each one picked, one column per writer */
+.col-body .pk-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px 8px;margin:10px 0 18px;font-family:var(--body)}
+.col-body .pk-c{display:flex;flex-direction:column;align-items:center;gap:6px;min-width:0}
+.col-body .pk-w{width:100%;max-width:72px;aspect-ratio:1;object-fit:cover;object-position:50% 20%;border-radius:50%;background:var(--line)}
+.col-body .pk-n{font-size:.72rem;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.03em}
+.col-body .pk-t{width:100%;max-width:56px;aspect-ratio:1;object-fit:contain}

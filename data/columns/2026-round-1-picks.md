@@ -11,7 +11,7 @@ caption: Bijan Robinson, 253.6 points for Mailing It In this season
 share: assets/columns/2026-round-1-picks-bijan-share.jpg
 teaser: Mailing It In at Bullish on da Bears and Fully Cooked at MR. FROBOT. Sal sets up both Round 1 games, then everybody in the press box makes a pick, homers included.
 ---
-Single elimination starts this weekend. Hold Timers and Thots & Players get to sit and watch. The other four teams play once, and two of them go home. I'll set up both games, then everybody in the press box makes a pick. I asked them to show their work. Most of them did.
+Single elimination starts this weekend. Hold Timers and Thots & Players get to sit and watch. The other four teams play once, and two of them go home. I'll set up both games, and after each one, everybody in the press box makes a pick.
 
 ## Mailing It In (6) at Bullish on da Bears (3)
 
@@ -21,6 +21,16 @@ The question is whether Gibbs plays. He missed Week 14 with his ankle, and the L
 
 The history is lopsided. Mailing have won six straight in this series, including 101.2 to 63.4 back in Week 6. The two have never met in the playoffs. Mailing finished the regular season averaging 139.5 over their last three weeks, and Bullish 119.0. The all-play standings say Mailing were the better team all year, 105 wins to 73. The standings say Bullish won the East. Bullish are home, so they advance if it ends tied.
 
+### The picks
+
+<div class="pk-grid"><div class="pk-c"><img class="pk-w" src="assets/columnists/sal.jpg" alt="Sal"><span class="pk-n">Sal</span><img class="pk-t" src="assets/teams/MAIL.png" alt="Mailing It In" title="Mailing It In"></div><div class="pk-c"><img class="pk-w" src="assets/columnists/devin.jpg" alt="Devin"><span class="pk-n">Devin</span><img class="pk-t" src="assets/teams/MAIL.png" alt="Mailing It In" title="Mailing It In"></div><div class="pk-c"><img class="pk-w" src="assets/columnists/peg.jpg" alt="Peg"><span class="pk-n">Peg</span><img class="pk-t" src="assets/teams/MAIL.png" alt="Mailing It In" title="Mailing It In"></div><div class="pk-c"><img class="pk-w" src="assets/columnists/rex.jpg" alt="Rex"><span class="pk-n">Rex</span><img class="pk-t" src="assets/teams/MAIL.png" alt="Mailing It In" title="Mailing It In"></div><div class="pk-c"><img class="pk-w" src="assets/columnists/dana.jpg" alt="Dana"><span class="pk-n">Dana</span><img class="pk-t" src="assets/teams/MAIL.png" alt="Mailing It In" title="Mailing It In"></div><div class="pk-c"><img class="pk-w" src="assets/columnists/lainey.jpg" alt="Lainey"><span class="pk-n">Lainey</span><img class="pk-t" src="assets/teams/BEAR.png" alt="Bullish on da Bears" title="Bullish on da Bears"></div></div>
+
+**Sal Ferraro:** I've spent the whole season telling you to trust the standings, and the standings say Bullish. But a Gibbs question mark on Sunday night against six straight losses to these guys is too much for me. Mailing, and I'd like it noted that it hurt.
+
+**Peg Okafor:** Bijan and Smith-Njigba cost $97. Gibbs and Chase cost $117. Same production, $20 cheaper, and Mailing still have Jefferson.
+
+**Lainey Pruitt:** Somebody has to take Bullish. Gibbs played two years at Georgia Tech before Alabama, so I know how good he is when he's healthy, and Bullish only need him for one night.
+
 ## Fully Cooked (5) at MR. FROBOT (4)
 
 A four-time champion against a team in its first playoff game of the MFL era. FROBOT have made the playoffs six straight years and scored the most points in the league this season. Fully Cooked finished 8-6, their best record since 2019, and they're the team that beat FROBOT the one time they met this year, 142.4 to 111.8 in Week 5. FROBOT lead the series 5-3.
@@ -29,20 +39,14 @@ FROBOT come in with roster questions. CeeDee Lamb and Javonte Williams both hurt
 
 One more thing about this game: Joe Burrow, FROBOT's quarterback, was Fully Cooked's quarterback until a trade in November 2025. And Fully Cooked won't know until Monday night. Patrick Mahomes and Kenneth Walker play for the Chiefs against the Patriots, and the Patriots defense is in Fully Cooked's lineup too. Mahomes tweaked his hamstring last Sunday and says he'll be ready. The projections have Fully Cooked by about three.
 
-## The picks
+### The picks
 
-**Sal Ferraro, senior columnist.** *Mailing It In.* I've spent the whole season telling you to trust the standings, and the standings say Bullish. But a Gibbs question mark on Sunday night against six straight losses to these guys is too much for me. Mailing, and I'd like it noted that it hurt. *MR. FROBOT.* They've done this before.
+<div class="pk-grid"><div class="pk-c"><img class="pk-w" src="assets/columnists/sal.jpg" alt="Sal"><span class="pk-n">Sal</span><img class="pk-t" src="assets/teams/FRO.png" alt="MR. FROBOT" title="MR. FROBOT"></div><div class="pk-c"><img class="pk-w" src="assets/columnists/devin.jpg" alt="Devin"><span class="pk-n">Devin</span><img class="pk-t" src="assets/teams/FRO.png" alt="MR. FROBOT" title="MR. FROBOT"></div><div class="pk-c"><img class="pk-w" src="assets/columnists/peg.jpg" alt="Peg"><span class="pk-n">Peg</span><img class="pk-t" src="assets/teams/COOK.png" alt="Fully Cooked" title="Fully Cooked"></div><div class="pk-c"><img class="pk-w" src="assets/columnists/rex.jpg" alt="Rex"><span class="pk-n">Rex</span><img class="pk-t" src="assets/teams/FRO.png" alt="MR. FROBOT" title="MR. FROBOT"></div><div class="pk-c"><img class="pk-w" src="assets/columnists/dana.jpg" alt="Dana"><span class="pk-n">Dana</span><img class="pk-t" src="assets/teams/COOK.png" alt="Fully Cooked" title="Fully Cooked"></div><div class="pk-c"><img class="pk-w" src="assets/columnists/lainey.jpg" alt="Lainey"><span class="pk-n">Lainey</span><img class="pk-t" src="assets/teams/FRO.png" alt="MR. FROBOT" title="MR. FROBOT"></div></div>
 
-**Devin Cho, analytics and trade desk.** *Mailing It In.* The all-play gap is 32 wins, and that's not noise. *MR. FROBOT.* Without Bucky, the projections have Fully Cooked by closer to ten. But FROBOT outscored everybody this season, and Fully Cooked are 78.0 and 109.9 in their last two. I'll admit I'm not the most neutral party on this one.
+**Devin Cho:** Without Bucky, the projections have Fully Cooked by closer to ten. But FROBOT outscored everybody this season, and Fully Cooked are 78.0 and 109.9 in their last two. I'll admit I'm not the most neutral party on this one.
 
-**Peg Okafor, contracts and cap.** *Mailing It In.* Bijan and Smith-Njigba cost $97. Gibbs and Chase cost $117. Same production, $20 cheaper, and Mailing still have Jefferson. *Fully Cooked.* Patrick Mahomes is making $2. Trey McBride is making $20. There isn't a better value lineup in the playoffs. Is it a coincidence that it's my favorite team? I'd say it's a coincidence that my favorite team is so well run.
+**Dana Whitlock:** Mahomes, Walker and McBride are all in the first year of three-year deals, and James Cook is signed through 2027. Teams that just put their core together tend to win sooner than people expect.
 
-**Rex Callahan, league insider.** *Mailing It In.* Flags fly forever, and somebody has to be the first to win two in a row. *MR. FROBOT.* Experience matters in December. Ask anyone who's lost to them.
+**Rex Callahan:** Experience matters in December. Ask anyone who's lost to them.
 
-**Dana Whitlock, dynasty desk.** *Mailing It In.* Bijan is 24 and Smith-Njigba has years left on a $34 contract. Mailing are built to win this year and the next few. Bullish are mostly built to win this year. *Fully Cooked.* Mahomes, Walker and McBride are all in the first year of three-year deals, and James Cook is signed through 2027. Teams that just put their core together tend to win sooner than people expect.
-
-**Lainey Pruitt, draft and college beat.** *Bullish on da Bears.* Somebody has to. Gibbs played two years at Georgia Tech before Alabama, so I know how good he is when he's healthy, and Bullish only need him for one night. *MR. FROBOT.* Four titles. I'm not picking against that twice in one column.
-
-## The tally
-
-Mailing It In over Bullish on da Bears, 5-1. MR. FROBOT over Fully Cooked, 4-2. Lainey is the only one on Bullish. Peg and Dana are the only ones on Fully Cooked, and they trust the roster more than FROBOT's history. We'll find out Monday night.
+Mailing It In are a 5-1 pick and MR. FROBOT 4-2. We'll find out Monday night.
