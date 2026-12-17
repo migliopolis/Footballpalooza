@@ -19,7 +19,7 @@ This one comes down to two pairs. Mailing have Bijan Robinson and Jaxon Smith-Nj
 
 The question is whether Gibbs plays. He missed Week 14 with his ankle, and the Lions listed him as limited in Wednesday's walkthrough. Detroit sounds hopeful he'll go Sunday night against the Vikings. That means Bullish won't know for sure until the late game, and their bench behind him is thin. Also in that Sunday night game: Justin Jefferson, who Mailing got from Hauk Tua two days after Gibbs went to Bullish. Hauk Tua aren't in the playoffs, but the two stars they traded away will be on the same field Sunday night, playing for two teams that are.
 
-The history is lopsided. Mailing have won six straight in this series, including 101.2 to 63.4 back in Week 6. The two have never met in the playoffs. Mailing finished the regular season averaging 139.5 over their last three weeks, and Bullish 119.0. The all-play standings say Mailing were the better team all year, 105 wins to 73. The standings say Bullish won the East. Bullish are home, so they advance if it ends tied.
+The history is lopsided. Mailing have won six straight in this series, including 101.2 to 63.4 back in Week 6. The two have never met in the playoffs. Mailing finished the regular season averaging 139.5 over their last three weeks, and Bullish 119.0. The all-play standings say Mailing were the better team all year, 105 wins to 73. The standings say Bullish won the East.
 
 ### The picks
 
