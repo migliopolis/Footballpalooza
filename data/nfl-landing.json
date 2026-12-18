@@ -353,6 +353,20 @@
    "basis": "most",
    "mocks": 0,
    "mostMocked": "JAX"
+  },
+  "Makhi Hughes": {
+   "team": "CHI",
+   "pick": null,
+   "basis": "most",
+   "mocks": 0,
+   "mostMocked": "CHI"
+  },
+  "C.J. Baxter": {
+   "team": "CIN",
+   "pick": null,
+   "basis": "most",
+   "mocks": 0,
+   "mostMocked": "CIN"
   }
  }
 }
