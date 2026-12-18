@@ -3773,3 +3773,12 @@ html.lb-open{overflow:hidden}
 .col-body .pk-w{width:100%;max-width:72px;aspect-ratio:1;object-fit:cover;object-position:50% 20%;border-radius:50%;background:var(--line)}
 .col-body .pk-n{font-size:.72rem;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.03em}
 .col-body .pk-t{width:100%;max-width:56px;aspect-ratio:1;object-fit:contain}
+/* front-page playoff cards: live scores */
+.po-tm em.po-sc{font-size:1.5rem;font-variant-numeric:tabular-nums}
+.po-tm em.po-trail{color:var(--muted);font-weight:600}
+.po-st{white-space:nowrap;font-style:normal;font-size:.7rem;font-weight:700;letter-spacing:.08em;color:var(--muted)}
+.po-st.on{color:var(--loss,#c0392b)}
+.po-st.on::before{content:'';display:inline-block;width:6px;height:6px;border-radius:50%;background:currentColor;margin-right:4px;vertical-align:1px;animation:po-pulse 1.6s ease-in-out infinite}
+@keyframes po-pulse{50%{opacity:.25}}
+@media (prefers-reduced-motion:reduce){.po-st.on::before{animation:none}}
+.po-g:has(.po-st){grid-template-columns:minmax(0,1fr) 54px minmax(0,1fr)}

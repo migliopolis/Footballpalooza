@@ -146,7 +146,8 @@
     .map(c => `<span class="lv-af lv-pchip ${c.c}" title="${c.title.replace(/"/g, '&quot;')}">${CHIP_SHORT[c.l]}</span>`).join('');
   const playerChips = (id, wk, fid) => !honors ? '' : chips((honors.p[id] || []).filter(c => !c.team || c.team === fid).concat(honors.potw[wk] === id ? [{ l: 'POTW', c: 'good', title: `Player of the Week, week ${wk}` }] : []));
 
-  const onPage = () => /^#scores(\/(players|allplay))?\/?$/.test(location.hash);   // the Scoreboard and Players, not the Ticket Helper or NFL
+  const onPage = () => /^#scores(\/(players|allplay))?\/?$/.test(location.hash);
+  const bandOn = () => !!document.querySelector('.po-band .po-g');   // the front page's playoff game cards keep scores fresh too   // the Scoreboard and Players, not the Ticket Helper or NFL
   const n1 = v => (Math.round(v * 10) / 10).toFixed(1);
   // the week to show live: the one after the last week the league update has counted. MFL's own current week can lag
   // a day behind (it still said week 9 on Monday night after week 9 was final), so ask for the next week by number.
@@ -468,14 +469,14 @@
     if (!LIVE_URL) return;
     const ms = data ? pace() : POLL_MS;
     if (!ms) return;
-    timer = setTimeout(() => { if ((onPage() || tkWant) && !document.hidden) load(); poll(); }, ms);
+    timer = setTimeout(() => { if ((onPage() || tkWant || bandOn()) && !document.hidden) load(); poll(); }, ms);
   }
   // back from another app or a locked phone: phones pause the timer in the background, so refresh right away
   // instead of showing the last scores until the next tick
   let hiddenAt = 0;
   const wake = () => {
     if (document.hidden) { hiddenAt = Date.now(); return; }
-    if (!LIVE_URL || !(onPage() || tkWant) || Date.now() - hiddenAt < 3000) return;
+    if (!LIVE_URL || !(onPage() || tkWant || bandOn()) || Date.now() - hiddenAt < 3000) return;
     load(); poll();
   };
   document.addEventListener('visibilitychange', wake);
@@ -1112,6 +1113,18 @@
     nfl.sort((a, b) => Date.parse(a.date) - Date.parse(b.date));
     return { week: wk, started: all.some(({ p }) => state(p) !== 'pre'), games, top, cold, nfl };
   }
+  // The front page's playoff cards read this: each team's live score this week, by franchise id. The first call starts
+  // loading (polling carries on while the cards are on screen).
+  function band(ctx) {
+    if (ctx && !tkCtx) tkCtx = ctx;
+    if (!data && !loading && !failed) { load(); poll(); }
+    if (!data) return null;
+    const L = quick(data).liveScoring, sc = {};
+    let started = false;
+    (L.matchup || []).forEach(m => m.franchise.forEach(f => { sc[f.id] = +f.score || 0;
+      if ((f.players.player || []).some(p => p.status === 'starter' && state(p) !== 'pre' && state(p) !== 'bye')) started = true; }));
+    return { week: +L.week, sc, started, done: weekDone() };
+  }
   // Beta: the lineups open like an iOS sheet. Everything moves on the graphics chip (no page layout mid-animation):
   // the card's lower edge is revealed by a clip that follows a real spring, the cards below ride down on that same
   // spring, and the lineup rows drop in one after another. Closing runs it back without the bounce. Instant with
@@ -1215,5 +1228,5 @@
       });
     });
   }
-  window.FBPLive = { render, feed, demo };
+  window.FBPLive = { render, feed, demo, band };
 })();

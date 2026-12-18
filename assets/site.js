@@ -3,7 +3,7 @@
 (() => {
   // Site version shown in the header. Add 0.0001 with every push Paul approves (see claude/github-push-setup.md),
   // and update the matching ?v= stamps on the script and stylesheet links in index.html so phones fetch fresh files.
-  const VERSION = '0.0346';
+  const VERSION = '0.0347';
   window.FBP = Object.assign(window.FBP || {}, { version: VERSION });
   // Share button in the header: the phone's own share sheet (Web Share API) for the page you're on;
   // where there's no share sheet (most desktop browsers), copy the link instead
@@ -601,10 +601,16 @@ window.FBP = Object.assign(window.FBP || {}, { champChip: id => champChip(id), c
     if (!live.length) return '';
     const wk = live[0].week, games = P.games.filter(g => g.week === wk && g.a && g.b && (g.label !== '3rd-place game'));
     const rnd = games[0].label === 'Championship' ? 'FBP Championship' : games[0].label === 'Semifinal' ? 'Semifinals' : 'Round 1';
-    const side = (id, sc) => { const t = state.teams[id] || {}, r = by[id] || {};
-      return `<div class="po-tm">${t.logo ? `<img src="${t.logo}" alt="" loading="lazy">` : `<span class="po-ab">${esc(t.abbr || '')}</span>`}<b>${esc(nameOf(id))}</b><small>${seedOf(id)} seed · ${r.w}-${r.l}${r.t ? '-' + r.t : ''}</small>${sc != null && sc > 0 ? `<em>${pts(sc)}</em>` : ''}</div>`; };
-    return `<section class="po-band"><h2 class="sec">The playoffs <small>Week ${wk} · ${rnd}</small></h2><div class="po-games">${games.map(g =>
-      `<a class="card po-g" href="#now/matchups">${side(g.a, g.sa)}<div class="po-vs"><span>at</span></div>${side(g.b, g.sb)}</a>`).join('')}</div></section>`;
+    // live scores from the scoreboard's feed once the week's games start (the saved bracket score otherwise)
+    const yr = +(String(state.now.season || '').match(/\d{4}/) || [new Date().getFullYear()])[0];
+    const LV = window.FBPLive && FBPLive.band ? FBPLive.band({ weeksPlayed: state.now.weeksPlayed || 0, season: yr }) : null;
+    const lv = LV && LV.week === wk && LV.started ? LV : null;
+    const scOf = (id, saved) => lv && lv.sc[id] != null ? lv.sc[id] : saved;
+    const side = (id, sc, lead) => { const t = state.teams[id] || {}, r = by[id] || {};
+      return `<div class="po-tm">${t.logo ? `<img src="${t.logo}" alt="" loading="lazy">` : `<span class="po-ab">${esc(t.abbr || '')}</span>`}<b>${esc(nameOf(id))}</b><small>${seedOf(id)} seed · ${r.w}-${r.l}${r.t ? '-' + r.t : ''}</small>${sc != null && sc > 0 ? `<em class="po-sc${lead === false ? ' po-trail' : ''}">${pts(sc)}</em>` : ''}</div>`; };
+    return `<section class="po-band"><h2 class="sec">The playoffs <small>Week ${wk} · ${rnd}</small></h2><div class="po-games">${games.map(g => {
+      const sa = scOf(g.a, g.sa), sb = scOf(g.b, g.sb), on = (sa || 0) + (sb || 0) > 0, tag = !on ? '' : lv && lv.done ? 'Final' : 'Live';
+      return `<a class="card po-g" href="#now/matchups">${side(g.a, sa, on && sa !== sb ? sa > sb : null)}<div class="po-vs"><span>${tag ? `<i class="po-st${tag === 'Live' ? ' on' : ''}">${tag}</i>` : 'at'}</span></div>${side(g.b, sb, on && sa !== sb ? sb > sa : null)}</a>`; }).join('')}</div></section>`;
   }
 
   function pressBox() {
@@ -1235,7 +1241,8 @@ window.FBP = Object.assign(window.FBP || {}, { champChip: id => champChip(id), c
     window.dispatchEvent(new Event('resize'));   // the pinned header changed height
   }
   // new live numbers from the scoreboard's feed: redraw the ticker (Game Day sections)
-  window.addEventListener('fbp-live', () => { if (state.ticker) ticker(); });
+  window.addEventListener('fbp-live', () => { if (state.ticker) ticker();
+    const pb = document.querySelector('.po-band'); if (pb && state.now) { const h = playoffBand(); if (h) pb.outerHTML = h; } });   // front-page playoff scores
   // Settings > Ticker: tick a section on or off, and drag ☰ to reorder (mouse or finger)
   // the speed slider moves the ticker as you slide it
   document.addEventListener('input', e => {
