@@ -629,6 +629,15 @@
    "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
   },
   {
+   "mfl": "16390",
+   "mflName": "Jaleel McLaughlin",
+   "pos": "RB",
+   "team": "LAC",
+   "fbp": null,
+   "espn": "4722893",
+   "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
+  },
+  {
    "mfl": "13139",
    "mflName": "Jamaal Williams",
    "pos": "RB",
@@ -671,15 +680,6 @@
    "team": "FA",
    "fbp": null,
    "espn": "4429001",
-   "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
-  },
-  {
-   "mfl": "17069",
-   "mflName": "Jaydon Blue",
-   "pos": "RB",
-   "team": "NOS",
-   "fbp": null,
-   "espn": "4685279",
    "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
   },
   {
