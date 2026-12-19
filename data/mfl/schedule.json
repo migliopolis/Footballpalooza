@@ -1424,13 +1424,13 @@
         "id": "0009",
         "isHome": "0",
         "result": "T",
-        "spread": "0.4"
+        "spread": "-0.9"
        },
        {
         "id": "0002",
         "isHome": "1",
         "result": "T",
-        "spread": "-0.4"
+        "spread": "0.9"
        }
       ]
      },
@@ -1440,13 +1440,13 @@
         "id": "0004",
         "isHome": "0",
         "result": "T",
-        "spread": "-4.9"
+        "spread": "-7.5"
        },
        {
         "id": "0007",
         "isHome": "1",
         "result": "T",
-        "spread": "4.9"
+        "spread": "7.5"
        }
       ]
      }
