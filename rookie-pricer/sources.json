@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "asOf": "2026-12-18",
+ "asOf": "2026-12-19",
  "mode": "projected",
  "settings": {
   "windowDays": 60,
@@ -331,7 +331,7 @@
  "nflSources": [
   {
    "name": "NFL Mock Draft Database consensus mock (1 week) and recent mocks",
-   "date": "2026-12-18",
+   "date": "2026-12-19",
    "url": "https://www.nflmockdraftdatabase.com/mock-drafts/2027/consensus-mock-draft-2027",
    "type": "mock",
    "weight": 3,
@@ -342,12 +342,12 @@
     "Austin Simmons": 6,
     "Darian Mensah": 10,
     "Charlie Becker": 13,
-    "Nick Marsh": 18,
+    "Jadan Baugh": 20,
     "Reed Harris": 20,
     "Arch Manning": 22,
+    "Nick Marsh": 23,
     "Dante Moore": 24,
-    "Jadan Baugh": 25,
-    "Trey'Dez Green": 26,
+    "Trey'Dez Green": 25,
     "Trinidad Chambliss": 28,
     "Jamari Johnson": 29,
     "Cam Coleman": 31

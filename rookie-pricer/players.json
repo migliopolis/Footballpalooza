@@ -1,7 +1,7 @@
 {
  "season": 2027,
  "mode": "projected",
- "asOf": "2026-12-18",
+ "asOf": "2026-12-19",
  "note": "NFL picks are projections from NFL Mock Draft Database consensus mock (1 week) and recent mocks; NFL Mock Draft Database consensus big board. Rookie-draft order (adp) is averaged from NFL Mock Draft Database superflex rookie rankings. Newer sources count more.",
  "players": [
   {
@@ -16,7 +16,7 @@
    "pos": "RB",
    "school": "Florida",
    "adp": 2.0,
-   "nflPick": 25
+   "nflPick": 20
   },
   {
    "name": "Drew Mestemaker",
@@ -100,14 +100,14 @@
    "pos": "WR",
    "school": "Indiana",
    "adp": 14.0,
-   "nflPick": 18
+   "nflPick": 23
   },
   {
    "name": "Trey'Dez Green",
    "pos": "TE",
    "school": "LSU",
    "adp": 15.0,
-   "nflPick": 26
+   "nflPick": 25
   },
   {
    "name": "Ryan Coleman-Williams",

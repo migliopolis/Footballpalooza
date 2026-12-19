@@ -5,8 +5,8 @@
   "spellingFixed": 53,
   "name": 12,
   "unmatched": 3,
-  "rosteredLinked": 259,
-  "rosteredTotal": 259
+  "rosteredLinked": 261,
+  "rosteredTotal": 261
  },
  "mismatch": [],
  "byName": [
@@ -632,7 +632,7 @@
    "mfl": "16390",
    "mflName": "Jaleel McLaughlin",
    "pos": "RB",
-   "team": "LAC",
+   "team": "FA",
    "fbp": null,
    "espn": "4722893",
    "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
@@ -1238,6 +1238,15 @@
    "team": "FA",
    "fbp": null,
    "espn": "3886809",
+   "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
+  },
+  {
+   "mfl": "17303",
+   "mflName": "Beaux Collins",
+   "pos": "WR",
+   "team": "FA",
+   "fbp": null,
+   "espn": "4431210",
    "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
   },
   {
