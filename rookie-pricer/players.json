@@ -1,7 +1,7 @@
 {
  "season": 2027,
  "mode": "projected",
- "asOf": "2026-12-19",
+ "asOf": "2026-12-20",
  "note": "NFL picks are projections from NFL Mock Draft Database consensus mock (1 week) and recent mocks; NFL Mock Draft Database consensus big board. Rookie-draft order (adp) is averaged from NFL Mock Draft Database superflex rookie rankings. Newer sources count more.",
  "players": [
   {
@@ -9,7 +9,7 @@
    "pos": "WR",
    "school": "Ohio State",
    "adp": 1.0,
-   "nflPick": 2
+   "nflPick": 3
   },
   {
    "name": "Jadan Baugh",
@@ -44,7 +44,7 @@
    "pos": "WR",
    "school": "Texas",
    "adp": 6.0,
-   "nflPick": 31
+   "nflPick": 30
   },
   {
    "name": "CJ Carr",
@@ -100,14 +100,14 @@
    "pos": "WR",
    "school": "Indiana",
    "adp": 14.0,
-   "nflPick": 23
+   "nflPick": 18
   },
   {
    "name": "Trey'Dez Green",
    "pos": "TE",
    "school": "LSU",
    "adp": 15.0,
-   "nflPick": 25
+   "nflPick": 19
   },
   {
    "name": "Ryan Coleman-Williams",
@@ -128,7 +128,7 @@
    "pos": "QB",
    "school": "Missouri",
    "adp": 18.0,
-   "nflPick": 6
+   "nflPick": 7
   },
   {
    "name": "Nate Frazier",
@@ -170,7 +170,7 @@
    "pos": "WR",
    "school": "Arizona State",
    "adp": 24.0,
-   "nflPick": 20
+   "nflPick": 31
   },
   {
    "name": "Deuce Alexander",
