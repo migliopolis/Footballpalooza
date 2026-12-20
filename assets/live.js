@@ -180,8 +180,8 @@
       loadEspn(),
       rosters ? Promise.resolve() : FBPU.json('data/mfl/rosters.json').then(j => {
         rosters = {};
-        (((j || {}).rosters || {}).franchise || []).forEach(f => { rosters[f.id] = { taxi: [], ir: [] };
-          (f.player || []).forEach(pl => { if (pl.status === 'TAXI_SQUAD') rosters[f.id].taxi.push(pl.id); else if (pl.status === 'INJURED_RESERVE') rosters[f.id].ir.push(pl.id); }); });
+        (((j || {}).rosters || {}).franchise || []).forEach(f => { rosters[f.id] = { taxi: [], ir: [], bench: [] };
+          (f.player || []).forEach(pl => { if (pl.status === 'TAXI_SQUAD') rosters[f.id].taxi.push(pl.id); else if (pl.status === 'INJURED_RESERVE') rosters[f.id].ir.push(pl.id); else rosters[f.id].bench.push(pl.id); }); });
       }).catch(() => { rosters = {}; }),
       loadInjuries(),
       proj ? Promise.resolve() : FBPU.json('data/mfl/projections.json').then(j => j == null ? {} : j).then(j => { proj = (j && j.players) || {}; }).catch(() => { proj = {}; }),
@@ -826,8 +826,9 @@
       if (X && X.mode === 'players') paint();
     }).catch(() => {});
   }
-  // whose taxi squad or IR a player is on (today's rosters)
-  const reserveOf = id => { for (const [f, r] of Object.entries(rosters || {})) { if (r.taxi.includes(id)) return [f, 'taxi']; if (r.ir.includes(id)) return [f, 'ir']; } return null; };
+  // whose roster a player is on (today's rosters): taxi squad, IR, or the active roster ('bench'). The active roster
+  // matters in the playoffs, when teams on a bye or out of it aren't in the week's lineups at all.
+  const reserveOf = id => { for (const [f, r] of Object.entries(rosters || {})) { if (r.taxi.includes(id)) return [f, 'taxi']; if (r.ir.includes(id)) return [f, 'ir']; if ((r.bench || []).includes(id)) return [f, 'bench']; } return null; };
   // a free agent's game clock in MFL's terms (seconds left out of 3600), from ESPN's scoreboard
   const faSecs = id => { const g = gameOf(id); if (!g) return 0; if (g.state === 'post') return 0; if (g.state !== 'in') return 3600;
     const [m, sec] = String(g.clock || '0:00').split(':').map(Number); return Math.max(0, (4 - Math.min(4, +g.period || 1)) * 900 + (m || 0) * 60 + (sec || 0)); };
