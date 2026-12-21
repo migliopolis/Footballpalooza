@@ -15,7 +15,7 @@
    "team": "CIN",
    "pick": 23,
    "basis": "consensus",
-   "mocks": 23,
+   "mocks": 24,
    "mostMocked": "MIN"
   },
   "Charlie Becker": {
@@ -64,7 +64,7 @@
    "team": "SF",
    "pick": 32,
    "basis": "consensus",
-   "mocks": 4,
+   "mocks": 5,
    "mostMocked": "KC"
   },
   "Cam Coleman": {
@@ -106,7 +106,7 @@
    "team": "CAR",
    "pick": 20,
    "basis": "consensus",
-   "mocks": 18,
+   "mocks": 19,
    "mostMocked": "DEN"
   },
   "Ryan Wingo": {
@@ -127,7 +127,7 @@
    "team": "MIN",
    "pick": 27,
    "basis": "consensus",
-   "mocks": 9,
+   "mocks": 10,
    "mostMocked": "DEN"
   },
   "Deuce Alexander": {
@@ -141,7 +141,7 @@
    "team": "DEN",
    "pick": null,
    "basis": "most",
-   "mocks": 1,
+   "mocks": 2,
    "mostMocked": "DEN"
   },
   "Ryan Coleman-Williams": {
@@ -176,7 +176,7 @@
    "team": "NE",
    "pick": 16,
    "basis": "consensus",
-   "mocks": 20,
+   "mocks": 24,
    "mostMocked": "KC"
   },
   "Raleek Brown": {
