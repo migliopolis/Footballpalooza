@@ -1,7 +1,7 @@
 {
  "season": 2027,
  "mode": "projected",
- "asOf": "2026-12-20",
+ "asOf": "2026-12-21",
  "note": "NFL picks are projections from NFL Mock Draft Database consensus mock (1 week) and recent mocks; NFL Mock Draft Database consensus big board. Rookie-draft order (adp) is averaged from NFL Mock Draft Database superflex rookie rankings. Newer sources count more.",
  "players": [
   {
@@ -16,7 +16,7 @@
    "pos": "RB",
    "school": "Florida",
    "adp": 2.0,
-   "nflPick": 20
+   "nflPick": 23
   },
   {
    "name": "Drew Mestemaker",
@@ -30,14 +30,14 @@
    "pos": "WR",
    "school": "Indiana",
    "adp": 4.0,
-   "nflPick": 13
+   "nflPick": 12
   },
   {
    "name": "Arch Manning",
    "pos": "QB",
    "school": "Texas",
    "adp": 5.0,
-   "nflPick": 22
+   "nflPick": 7
   },
   {
    "name": "Cam Coleman",
@@ -51,14 +51,14 @@
    "pos": "QB",
    "school": "Notre Dame",
    "adp": 7.0,
-   "nflPick": 5
+   "nflPick": 4
   },
   {
    "name": "Darian Mensah",
    "pos": "QB",
    "school": "Miami",
    "adp": 8.0,
-   "nflPick": 10
+   "nflPick": 18
   },
   {
    "name": "Kewan Lacy",
@@ -86,28 +86,28 @@
    "pos": "TE",
    "school": "Oregon",
    "adp": 12.0,
-   "nflPick": 29
+   "nflPick": 27
   },
   {
    "name": "Trinidad Chambliss",
    "pos": "QB",
    "school": "Ole Miss",
    "adp": 13.0,
-   "nflPick": 28
+   "nflPick": 21
   },
   {
    "name": "Nick Marsh",
    "pos": "WR",
    "school": "Indiana",
    "adp": 14.0,
-   "nflPick": 18
+   "nflPick": 22
   },
   {
    "name": "Trey'Dez Green",
    "pos": "TE",
    "school": "LSU",
    "adp": 15.0,
-   "nflPick": 19
+   "nflPick": 20
   },
   {
    "name": "Ryan Coleman-Williams",
@@ -121,14 +121,14 @@
    "pos": "WR",
    "school": "Rutgers",
    "adp": 17.0,
-   "nflPick": 34
+   "nflPick": 32
   },
   {
    "name": "Austin Simmons",
    "pos": "QB",
    "school": "Missouri",
    "adp": 18.0,
-   "nflPick": 7
+   "nflPick": 8
   },
   {
    "name": "Nate Frazier",
@@ -170,7 +170,7 @@
    "pos": "WR",
    "school": "Arizona State",
    "adp": 24.0,
-   "nflPick": 31
+   "nflPick": 16
   },
   {
    "name": "Deuce Alexander",

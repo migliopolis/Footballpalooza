@@ -1,13 +1,13 @@
 {
  "season": 2027,
  "mode": "projected",
- "asOf": "2026-12-20",
+ "asOf": "2026-12-21",
  "board": {
   "name": "Mike Kashuba's 2027 Rookie Draft Superflex Big Board 4.0 (Footballguys)",
   "url": "https://www.footballguys.com/article/2027-dynasty-rookie-rankings-big-board-v4",
   "date": "2026-10-21"
  },
- "note": "Rookie order: Mike Kashuba's 2027 Rookie Draft Superflex Big Board 4.0 (Footballguys). Projected NFL picks: the Rookie Pricer's sources (as of 2026-12-20); players no NFL source mentions price as undrafted.",
+ "note": "Rookie order: Mike Kashuba's 2027 Rookie Draft Superflex Big Board 4.0 (Footballguys). Projected NFL picks: the Rookie Pricer's sources (as of 2026-12-21); players no NFL source mentions price as undrafted.",
  "players": [
   {
    "rank": 1,
@@ -21,14 +21,14 @@
    "name": "Jadan Baugh",
    "pos": "RB",
    "school": "Florida",
-   "nflPick": 20
+   "nflPick": 23
   },
   {
    "rank": 3,
    "name": "Charlie Becker",
    "pos": "WR",
    "school": "Indiana",
-   "nflPick": 13
+   "nflPick": 12
   },
   {
    "rank": 4,
@@ -49,7 +49,7 @@
    "name": "Darian Mensah",
    "pos": "QB",
    "school": "Miami",
-   "nflPick": 10
+   "nflPick": 18
   },
   {
    "rank": 7,
@@ -63,14 +63,14 @@
    "name": "CJ Carr",
    "pos": "QB",
    "school": "Notre Dame",
-   "nflPick": 5
+   "nflPick": 4
   },
   {
    "rank": 9,
    "name": "KJ Duff",
    "pos": "WR",
    "school": "Rutgers",
-   "nflPick": 34
+   "nflPick": 32
   },
   {
    "rank": 10,
@@ -84,7 +84,7 @@
    "name": "Nick Marsh",
    "pos": "WR",
    "school": "Indiana",
-   "nflPick": 18
+   "nflPick": 22
   },
   {
    "rank": 12,
@@ -105,14 +105,14 @@
    "name": "Arch Manning",
    "pos": "QB",
    "school": "Texas",
-   "nflPick": 22
+   "nflPick": 7
   },
   {
    "rank": 15,
    "name": "Trey'Dez Green",
    "pos": "TE",
    "school": "LSU",
-   "nflPick": 19
+   "nflPick": 20
   },
   {
    "rank": 16,
@@ -133,7 +133,7 @@
    "name": "Jamari Johnson",
    "pos": "TE",
    "school": "Oregon",
-   "nflPick": 29
+   "nflPick": 27
   },
   {
    "rank": 19,
@@ -168,7 +168,7 @@
    "name": "Trinidad Chambliss",
    "pos": "QB",
    "school": "Ole Miss",
-   "nflPick": 28
+   "nflPick": 21
   },
   {
    "rank": 24,
@@ -203,7 +203,7 @@
    "name": "Reed Harris",
    "pos": "WR",
    "school": "Arizona State",
-   "nflPick": 31
+   "nflPick": 16
   },
   {
    "rank": 29,
@@ -217,7 +217,7 @@
    "name": "Austin Simmons",
    "pos": "QB",
    "school": "Missouri",
-   "nflPick": 7
+   "nflPick": 8
   },
   {
    "rank": 31,

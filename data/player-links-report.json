@@ -1,9 +1,9 @@
 {
  "summary": {
   "linked": 954,
-  "mfl": 941,
+  "mfl": 942,
   "spellingFixed": 53,
-  "name": 13,
+  "name": 12,
   "unmatched": 3,
   "rosteredLinked": 261,
   "rosteredTotal": 261
@@ -88,16 +88,6 @@
    "fbp": null,
    "espn": "3127310",
    "espnName": "Drew Sample",
-   "how": "name"
-  },
-  {
-   "mfl": "17849",
-   "mflName": "Hayden Large",
-   "pos": "TE",
-   "team": "CHI",
-   "fbp": null,
-   "espn": "5150662",
-   "espnName": "Hayden Large",
    "how": "name"
   },
   {
