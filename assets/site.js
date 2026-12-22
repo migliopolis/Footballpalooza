@@ -3,7 +3,7 @@
 (() => {
   // Site version shown in the header. Add 0.0001 with every push Paul approves (see claude/github-push-setup.md),
   // and update the matching ?v= stamps on the script and stylesheet links in index.html so phones fetch fresh files.
-  const VERSION = '0.0348';
+  const VERSION = '0.0349';
   window.FBP = Object.assign(window.FBP || {}, { version: VERSION });
   // Share button in the header: the phone's own share sheet (Web Share API) for the page you're on;
   // where there's no share sheet (most desktop browsers), copy the link instead
@@ -609,7 +609,7 @@ window.FBP = Object.assign(window.FBP || {}, { champChip: id => champChip(id), c
     const side = (id, sc, lead) => { const t = state.teams[id] || {}, r = by[id] || {};
       return `<div class="po-tm">${t.logo ? `<img src="${t.logo}" alt="" loading="lazy">` : `<span class="po-ab">${esc(t.abbr || '')}</span>`}<b>${esc(nameOf(id))}</b><small>${seedOf(id)} seed · ${r.w}-${r.l}${r.t ? '-' + r.t : ''}</small>${sc != null && sc > 0 ? `<em class="po-sc${lead === false ? ' po-trail' : ''}">${pts(sc)}</em>` : ''}</div>`; };
     return `<section class="po-band"><h2 class="sec">The playoffs <small>Week ${wk} · ${rnd}</small></h2><div class="po-games">${games.map(g => {
-      const sa = scOf(g.a, g.sa), sb = scOf(g.b, g.sb), on = (sa || 0) + (sb || 0) > 0, tag = !on ? '' : lv && lv.done ? 'Final' : 'Live';
+      const sa = scOf(g.a, g.sa), sb = scOf(g.b, g.sb), on = (sa || 0) + (sb || 0) > 0, tag = !on ? '' : !lv || lv.done || (lv.fin[g.a] && lv.fin[g.b]) ? 'Final' : 'Live';
       return `<a class="card po-g" href="#now/matchups">${side(g.a, sa, on && sa !== sb ? sa > sb : null)}<div class="po-vs"><span>${tag ? `<i class="po-st${tag === 'Live' ? ' on' : ''}">${tag}</i>` : 'at'}</span></div>${side(g.b, sb, on && sa !== sb ? sb > sa : null)}</a>`; }).join('')}</div></section>`;
   }
 

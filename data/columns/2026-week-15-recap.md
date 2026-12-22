@@ -5,11 +5,12 @@ author: sal
 season: 2026
 week: 15
 date: 2026-12-21
+breaking: yes
 image: assets/columns/2026-week-15-recap-caleb.jpg
 focus: 50% 20%
 caption: Caleb Williams, 32.5 points for Bullish on da Bears in Round 1
 share: assets/columns/2026-week-15-recap-caleb-share.jpg
-teaser: Bullish on da Bears knocked out the defending champions with the highest score in league history, and Fully Cooked won on Monday night. The semifinals are set.
+teaser: Bullish on da Bears knocked out the defending champions with the highest score in league history, and Fully Cooked won the first playoff game in franchise history on Monday night. The semifinals are set.
 ---
 *Updated Monday night with both games final.*
 
@@ -35,7 +36,7 @@ Five of the six of us in the press box picked Mailing. Lainey Pruitt was the onl
 
 FROBOT finished Sunday at 109.7, and Fully Cooked went into Monday night needing 24.4 from Kenneth Walker and the Chiefs defense. Walker scored 24.8 by himself. The Chiefs defense added 10.0, even with Stevenson running through it for Bullish's record. Fully Cooked won by 10.5.
 
-Fully Cooked's lineup calls held up. They started Sam Darnold over Patrick Mahomes, and Darnold's 16.7 beat Mahomes's 6.5 on the bench. They started the Chiefs defense over the Patriots defense, and that was worth a point. Malik Nabers led the starters with 21.4. It's Fully Cooked's first playoff win since the league moved to MFL in 2019.
+Fully Cooked's lineup calls held up. They started Sam Darnold over Patrick Mahomes, and Darnold's 16.7 beat Mahomes's 6.5 on the bench. They started the Chiefs defense over the Patriots defense, and that was worth a point. Malik Nabers led the starters with 21.4. It's the first playoff win in Fully Cooked history.
 
 FROBOT got through the weekend without Bucky Irving, who didn't play for Tampa Bay. Sean Tucker took his carries and scored 21.3, and Tee Higgins had 21.6. But CeeDee Lamb had 4.1, and DeVonta Smith's 19.9 and Cam Skattebo's 19.2 sat on the bench.
 

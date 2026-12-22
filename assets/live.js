@@ -1120,11 +1120,13 @@
     if (ctx && !tkCtx) tkCtx = ctx;
     if (!data && !loading && !failed) { load(); poll(); }
     if (!data) return null;
-    const L = quick(data).liveScoring, sc = {};
+    const L = quick(data).liveScoring, sc = {}, fin = {};
     let started = false;
     (L.matchup || []).forEach(m => m.franchise.forEach(f => { sc[f.id] = +f.score || 0;
-      if ((f.players.player || []).some(p => p.status === 'starter' && state(p) !== 'pre' && state(p) !== 'bye')) started = true; }));
-    return { week: +L.week, sc, started, done: weekDone() };
+      const st = (f.players.player || []).filter(p => p.status === 'starter');
+      fin[f.id] = st.length > 0 && st.every(p => state(p) === 'final' || state(p) === 'bye');   // every starter's game is over
+      if (st.some(p => state(p) !== 'pre' && state(p) !== 'bye')) started = true; }));
+    return { week: +L.week, sc, fin, started, done: weekDone() };
   }
   // Beta: the lineups open like an iOS sheet. Everything moves on the graphics chip (no page layout mid-animation):
   // the card's lower edge is revealed by a clip that follows a real spring, the cards below ride down on that same
