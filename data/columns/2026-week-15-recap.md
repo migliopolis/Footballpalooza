@@ -9,7 +9,7 @@ breaking: yes
 image: assets/columns/2026-week-15-recap-caleb.jpg
 focus: 50% 20%
 caption: Caleb Williams, 32.5 points for Bullish on da Bears in Round 1
-share: assets/columns/2026-week-15-recap-caleb-share.jpg
+share: assets/columns/2026-week-15-recap-caleb-card.jpg
 teaser: Bullish on da Bears knocked out the defending champions with the highest score in league history, and Fully Cooked won the first playoff game in franchise history on Monday night. The semifinals are set.
 ---
 *Updated Monday night with both games final.*
