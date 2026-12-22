@@ -1,6 +1,6 @@
 {
  "season": "FOOTBALLPALOOZA 2026",
- "generated": "2026-12-21T23:49:23+00:00",
+ "generated": "2026-12-22T06:20:29+00:00",
  "weeksPlayed": 14,
  "lastRegularSeasonWeek": 14,
  "divisions": [
@@ -26,17 +26,17 @@
    "l": 4,
    "t": 0,
    "pct": 0.714,
-   "pf": 1659.9,
+   "pf": 1761.5,
    "pa": 1392.9,
-   "pp": 1883.9,
-   "allPlayW": 98,
-   "allPlayL": 56,
+   "pp": 2014.0,
+   "allPlayW": 102,
+   "allPlayL": 63,
    "allPlayT": 0,
    "streak": "W5",
-   "pwr": 42.56,
+   "pwr": 42.31,
    "divRecord": "5-1-0",
    "gb": 0.0,
-   "avgPf": 118.6,
+   "avgPf": 125.8,
    "gamesLeft": 0,
    "sos": null,
    "divisionName": "Central",
@@ -53,7 +53,7 @@
     "division": 14,
     "bye": 14
    },
-   "pwrRank": 2
+   "pwrRank": 3
   },
   {
    "id": "0001",
@@ -63,17 +63,17 @@
    "l": 5,
    "t": 0,
    "pct": 0.643,
-   "pf": 1786.8,
+   "pf": 1923.2,
    "pa": 1648.2,
-   "pp": 2074.1,
-   "allPlayW": 106,
-   "allPlayL": 48,
+   "pp": 2236.6,
+   "allPlayW": 116,
+   "allPlayL": 49,
    "allPlayT": 0,
    "streak": "W5",
-   "pwr": 46.54,
+   "pwr": 46.98,
    "divRecord": "5-1-0",
    "gb": 0.0,
-   "avgPf": 127.6,
+   "avgPf": 137.4,
    "gamesLeft": 0,
    "sos": null,
    "divisionName": "West",
@@ -100,17 +100,17 @@
    "l": 5,
    "t": 0,
    "pct": 0.643,
-   "pf": 1553.4,
+   "pf": 1732.7,
    "pa": 1463.8,
-   "pp": 1759.8,
-   "allPlayW": 73,
+   "pp": 1944.0,
+   "allPlayW": 84,
    "allPlayL": 80,
    "allPlayT": 1,
    "streak": "L1",
-   "pwr": 38.58,
+   "pwr": 39.61,
    "divRecord": "5-1-0",
    "gb": 0.0,
-   "avgPf": 111.0,
+   "avgPf": 123.8,
    "gamesLeft": 0,
    "sos": null,
    "divisionName": "East",
@@ -137,17 +137,17 @@
    "l": 6,
    "t": 0,
    "pct": 0.571,
-   "pf": 1794.3,
+   "pf": 1904.0,
    "pa": 1647.3,
-   "pp": 2019.4,
-   "allPlayW": 109,
-   "allPlayL": 45,
+   "pp": 2160.4,
+   "allPlayW": 115,
+   "allPlayL": 50,
    "allPlayT": 0,
    "streak": "L2",
-   "pwr": 42.47,
+   "pwr": 42.43,
    "divRecord": "3-3-0",
    "gb": 2.0,
-   "avgPf": 128.2,
+   "avgPf": 136.0,
    "gamesLeft": 0,
    "sos": null,
    "divisionName": "Central",
@@ -164,7 +164,7 @@
     "division": null,
     "bye": null
    },
-   "pwrRank": 3
+   "pwrRank": 2
   },
   {
    "id": "0004",
@@ -174,17 +174,17 @@
    "l": 6,
    "t": 0,
    "pct": 0.571,
-   "pf": 1707.0,
+   "pf": 1827.2,
    "pa": 1573.0,
-   "pp": 1937.7,
-   "allPlayW": 101,
-   "allPlayL": 52,
+   "pp": 2070.6,
+   "allPlayW": 109,
+   "allPlayL": 55,
    "allPlayT": 1,
    "streak": "L2",
-   "pwr": 38.45,
+   "pwr": 38.72,
    "divRecord": "2-4-0",
    "gb": 1.0,
-   "avgPf": 121.9,
+   "avgPf": 130.5,
    "gamesLeft": 0,
    "sos": null,
    "divisionName": "West",
@@ -211,17 +211,17 @@
    "l": 6,
    "t": 0,
    "pct": 0.571,
-   "pf": 1624.3,
+   "pf": 1719.5,
    "pa": 1542.0,
-   "pp": 1890.4,
-   "allPlayW": 85,
-   "allPlayL": 69,
+   "pp": 2001.4,
+   "allPlayW": 87,
+   "allPlayL": 78,
    "allPlayT": 0,
    "streak": "L1",
-   "pwr": 37.49,
+   "pwr": 36.9,
    "divRecord": "2-4-0",
    "gb": 2.0,
-   "avgPf": 116.0,
+   "avgPf": 122.8,
    "gamesLeft": 0,
    "sos": null,
    "divisionName": "Central",
@@ -248,17 +248,17 @@
    "l": 6,
    "t": 1,
    "pct": 0.536,
-   "pf": 1757.0,
+   "pf": 1878.3,
    "pa": 1615.7,
-   "pp": 1981.5,
-   "allPlayW": 105,
-   "allPlayL": 48,
+   "pp": 2126.3,
+   "allPlayW": 114,
+   "allPlayL": 50,
    "allPlayT": 1,
    "streak": "W1",
-   "pwr": 41.36,
+   "pwr": 41.6,
    "divRecord": "4-2-0",
    "gb": 1.5,
-   "avgPf": 125.5,
+   "avgPf": 134.2,
    "gamesLeft": 0,
    "sos": null,
    "divisionName": "West",
@@ -285,17 +285,17 @@
    "l": 7,
    "t": 0,
    "pct": 0.5,
-   "pf": 1504.8,
+   "pf": 1611.4,
    "pa": 1532.4,
-   "pp": 1662.4,
-   "allPlayW": 74,
-   "allPlayL": 80,
+   "pp": 1792.5,
+   "allPlayW": 79,
+   "allPlayL": 86,
    "allPlayT": 0,
    "streak": "W1",
-   "pwr": 31.51,
+   "pwr": 31.75,
    "divRecord": "2-4-0",
    "gb": 3.0,
-   "avgPf": 107.5,
+   "avgPf": 115.1,
    "gamesLeft": 0,
    "sos": null,
    "divisionName": "Central",
@@ -322,17 +322,17 @@
    "l": 8,
    "t": 0,
    "pct": 0.429,
-   "pf": 1246.3,
+   "pf": 1359.3,
    "pa": 1528.6,
-   "pp": 1548.1,
-   "allPlayW": 31,
-   "allPlayL": 123,
+   "pp": 1677.2,
+   "allPlayW": 38,
+   "allPlayL": 127,
    "allPlayT": 0,
    "streak": "W1",
-   "pwr": 29.91,
+   "pwr": 30.49,
    "divRecord": "4-2-0",
    "gb": 3.0,
-   "avgPf": 89.0,
+   "avgPf": 97.1,
    "gamesLeft": 0,
    "sos": null,
    "divisionName": "East",
@@ -359,17 +359,17 @@
    "l": 10,
    "t": 0,
    "pct": 0.286,
-   "pf": 1407.5,
+   "pf": 1504.9,
    "pa": 1652.8,
-   "pp": 1678.6,
-   "allPlayW": 60,
-   "allPlayL": 94,
+   "pp": 1786.8,
+   "allPlayW": 63,
+   "allPlayL": 102,
    "allPlayT": 0,
    "streak": "L1",
-   "pwr": 27.17,
+   "pwr": 26.94,
    "divRecord": "1-5-0",
    "gb": 5.0,
-   "avgPf": 100.5,
+   "avgPf": 107.5,
    "gamesLeft": 0,
    "sos": null,
    "divisionName": "West",
@@ -386,7 +386,7 @@
     "division": null,
     "bye": null
    },
-   "pwrRank": 11
+   "pwrRank": 10
   },
   {
    "id": "0006",
@@ -396,17 +396,17 @@
    "l": 10,
    "t": 0,
    "pct": 0.286,
-   "pf": 1290.4,
+   "pf": 1352.9,
    "pa": 1473.2,
-   "pp": 1587.7,
-   "allPlayW": 48,
-   "allPlayL": 106,
+   "pp": 1664.5,
+   "allPlayW": 49,
+   "allPlayL": 116,
    "allPlayT": 0,
    "streak": "W2",
-   "pwr": 27.25,
+   "pwr": 26.73,
    "divRecord": "3-3-0",
    "gb": 5.0,
-   "avgPf": 92.2,
+   "avgPf": 96.6,
    "gamesLeft": 0,
    "sos": null,
    "divisionName": "East",
@@ -423,7 +423,7 @@
     "division": null,
     "bye": null
    },
-   "pwrRank": 10
+   "pwrRank": 11
   },
   {
    "id": "0008",
@@ -433,17 +433,17 @@
    "l": 10,
    "t": 1,
    "pct": 0.25,
-   "pf": 1224.1,
+   "pf": 1274.1,
    "pa": 1485.9,
-   "pp": 1579.9,
+   "pp": 1679.1,
    "allPlayW": 32,
-   "allPlayL": 121,
+   "allPlayL": 132,
    "allPlayT": 1,
    "streak": "L6",
-   "pwr": 23.81,
+   "pwr": 23.57,
    "divRecord": "0-6-0",
    "gb": 5.5,
-   "avgPf": 87.4,
+   "avgPf": 91.0,
    "gamesLeft": 0,
    "sos": null,
    "divisionName": "East",
@@ -507,39 +507,39 @@
  "draftYear": "2027",
  "draftOrder": [
   {
-   "id": "0011",
+   "id": "0006",
    "basis": "lowest potential points",
    "tiebreak": null,
    "pick": 1,
+   "owner": "0006"
+  },
+  {
+   "id": "0011",
+   "basis": "lowest potential points",
+   "tiebreak": null,
+   "pick": 2,
    "owner": "0011"
   },
   {
    "id": "0008",
    "basis": "lowest potential points",
    "tiebreak": null,
-   "pick": 2,
-   "owner": "0008"
-  },
-  {
-   "id": "0006",
-   "basis": "lowest potential points",
-   "tiebreak": null,
    "pick": 3,
-   "owner": "0006"
-  },
-  {
-   "id": "0005",
-   "basis": "lowest potential points",
-   "tiebreak": null,
-   "pick": 4,
-   "owner": "0005"
+   "owner": "0008"
   },
   {
    "id": "0012",
    "basis": "lowest potential points",
    "tiebreak": null,
-   "pick": 5,
+   "pick": 4,
    "owner": "0012"
+  },
+  {
+   "id": "0005",
+   "basis": "lowest potential points",
+   "tiebreak": null,
+   "pick": 5,
+   "owner": "0005"
   },
   {
    "id": "0003",
@@ -595,28 +595,28 @@
   "1": [
    {
     "pick": 1,
-    "id": "0011",
-    "owner": "0011"
-   },
-   {
-    "pick": 2,
-    "id": "0008",
-    "owner": "0008"
-   },
-   {
-    "pick": 3,
     "id": "0006",
     "owner": "0006"
    },
    {
+    "pick": 2,
+    "id": "0011",
+    "owner": "0011"
+   },
+   {
+    "pick": 3,
+    "id": "0008",
+    "owner": "0008"
+   },
+   {
     "pick": 4,
-    "id": "0005",
-    "owner": "0005"
+    "id": "0012",
+    "owner": "0012"
    },
    {
     "pick": 5,
-    "id": "0012",
-    "owner": "0012"
+    "id": "0005",
+    "owner": "0005"
    },
    {
     "pick": 6,
@@ -657,28 +657,28 @@
   "2": [
    {
     "pick": 1,
-    "id": "0011",
-    "owner": "0011"
-   },
-   {
-    "pick": 2,
-    "id": "0008",
-    "owner": "0008"
-   },
-   {
-    "pick": 3,
     "id": "0006",
     "owner": "0006"
    },
    {
+    "pick": 2,
+    "id": "0011",
+    "owner": "0011"
+   },
+   {
+    "pick": 3,
+    "id": "0008",
+    "owner": "0008"
+   },
+   {
     "pick": 4,
-    "id": "0005",
-    "owner": "0005"
+    "id": "0012",
+    "owner": "0012"
    },
    {
     "pick": 5,
-    "id": "0012",
-    "owner": "0012"
+    "id": "0005",
+    "owner": "0005"
    },
    {
     "pick": 6,
@@ -719,28 +719,28 @@
   "3": [
    {
     "pick": 1,
-    "id": "0011",
-    "owner": "0011"
-   },
-   {
-    "pick": 2,
-    "id": "0008",
-    "owner": "0006"
-   },
-   {
-    "pick": 3,
     "id": "0006",
     "owner": "0006"
    },
    {
+    "pick": 2,
+    "id": "0011",
+    "owner": "0011"
+   },
+   {
+    "pick": 3,
+    "id": "0008",
+    "owner": "0006"
+   },
+   {
     "pick": 4,
-    "id": "0005",
-    "owner": "0005"
+    "id": "0012",
+    "owner": "0012"
    },
    {
     "pick": 5,
-    "id": "0012",
-    "owner": "0012"
+    "id": "0005",
+    "owner": "0005"
    },
    {
     "pick": 6,
@@ -781,28 +781,28 @@
   "4": [
    {
     "pick": 1,
-    "id": "0011",
-    "owner": "0011"
-   },
-   {
-    "pick": 2,
-    "id": "0008",
-    "owner": "0001"
-   },
-   {
-    "pick": 3,
     "id": "0006",
     "owner": "0006"
    },
    {
+    "pick": 2,
+    "id": "0011",
+    "owner": "0011"
+   },
+   {
+    "pick": 3,
+    "id": "0008",
+    "owner": "0001"
+   },
+   {
     "pick": 4,
-    "id": "0005",
-    "owner": "0005"
+    "id": "0012",
+    "owner": "0012"
    },
    {
     "pick": 5,
-    "id": "0012",
-    "owner": "0012"
+    "id": "0005",
+    "owner": "0005"
    },
    {
     "pick": 6,
@@ -1435,14 +1435,14 @@
  ],
  "upcoming": [
   [
-   15,
-   "0009",
-   "0002"
+   16,
+   "0004",
+   "0010"
   ],
   [
-   15,
-   "0004",
-   "0007"
+   16,
+   "0002",
+   "0001"
   ]
  ],
  "playoffs": {
@@ -1457,26 +1457,26 @@
     "a": "0009",
     "b": "0002",
     "label": "Round 1",
-    "sa": null,
-    "sb": null,
-    "done": false,
-    "winner": null,
-    "loser": null
+    "sa": 121.3,
+    "sb": 179.3,
+    "done": true,
+    "winner": "0002",
+    "loser": "0009"
    },
    {
     "week": 15,
     "a": "0004",
     "b": "0007",
     "label": "Round 1",
-    "sa": null,
-    "sb": null,
-    "done": false,
-    "winner": null,
-    "loser": null
+    "sa": 120.2,
+    "sb": 109.7,
+    "done": true,
+    "winner": "0004",
+    "loser": "0007"
    },
    {
     "week": 16,
-    "a": null,
+    "a": "0004",
     "b": "0010",
     "label": "Semifinal",
     "sa": null,
@@ -1487,7 +1487,7 @@
    },
    {
     "week": 16,
-    "a": null,
+    "a": "0002",
     "b": "0001",
     "label": "Semifinal",
     "sa": null,
@@ -1801,7 +1801,7 @@
    }
   }
  },
- "fetched": "2026-12-21T23:46:26+00:00",
+ "fetched": "2026-12-22T06:17:33+00:00",
  "champ": {
   "f": "0009",
   "year": 2025

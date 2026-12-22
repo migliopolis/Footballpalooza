@@ -1,7 +1,7 @@
 {
  "source": "NFL Mock Draft Database",
  "url": "https://www.nflmockdraftdatabase.com/mock-drafts/2027/consensus-mock-draft-2027",
- "asOf": "2026-12-21",
+ "asOf": "2026-12-22",
  "note": "Projected NFL landing spot per rookie. consensus = the team at his pick in the 1-week consensus mock (round 1); recent = the team holding his median pick in mocks from the last two weeks (Tankathon order); most = the team he is most often mocked to.",
  "players": {
   "Jeremiah Smith": {
@@ -12,9 +12,9 @@
    "mostMocked": "LAC"
   },
   "Jadan Baugh": {
-   "team": "CIN",
-   "pick": 23,
-   "basis": "consensus",
+   "team": "SEA",
+   "pick": 24,
+   "basis": "recent",
    "mocks": 24,
    "mostMocked": "MIN"
   },
@@ -40,9 +40,9 @@
    "mostMocked": "HOU"
   },
   "Darian Mensah": {
-   "team": "CLE",
-   "pick": 18,
-   "basis": "consensus",
+   "team": "HOU",
+   "pick": 10,
+   "basis": "recent",
    "mocks": 23,
    "mostMocked": "CLE"
   },
@@ -103,9 +103,9 @@
    "mostMocked": "ARI"
   },
   "Trey'Dez Green": {
-   "team": "CAR",
-   "pick": 20,
-   "basis": "consensus",
+   "team": "PHI",
+   "pick": 26,
+   "basis": "recent",
    "mocks": 19,
    "mostMocked": "DEN"
   },
@@ -173,9 +173,9 @@
    "mostMocked": "LAR"
   },
   "Reed Harris": {
-   "team": "NE",
-   "pick": 16,
-   "basis": "consensus",
+   "team": "NYG",
+   "pick": 22,
+   "basis": "recent",
    "mocks": 24,
    "mostMocked": "KC"
   },
@@ -194,11 +194,11 @@
    "mostMocked": "NYJ"
   },
   "Isaac Brown": {
-   "team": "HOU",
+   "team": "CLE",
    "pick": null,
    "basis": "most",
    "mocks": 0,
-   "mostMocked": "HOU"
+   "mostMocked": "CLE"
   },
   "DJ Vonnahme": {
    "team": "KC",
@@ -334,18 +334,18 @@
    "mostMocked": "PIT"
   },
   "Brendan Sorsby": {
+   "team": "IND",
+   "pick": null,
+   "basis": "most",
+   "mocks": 0,
+   "mostMocked": "IND"
+  },
+  "DeSean Bishop": {
    "team": "CLE",
    "pick": null,
    "basis": "most",
    "mocks": 0,
    "mostMocked": "CLE"
-  },
-  "DeSean Bishop": {
-   "team": "PHI",
-   "pick": null,
-   "basis": "most",
-   "mocks": 0,
-   "mostMocked": "PHI"
   },
   "Quintrevion Wisner": {
    "team": "JAX",

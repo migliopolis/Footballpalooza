@@ -1,13 +1,13 @@
 {
  "season": 2027,
  "mode": "projected",
- "asOf": "2026-12-21",
+ "asOf": "2026-12-22",
  "board": {
   "name": "Mike Kashuba's 2027 Rookie Draft Superflex Big Board 4.0 (Footballguys)",
   "url": "https://www.footballguys.com/article/2027-dynasty-rookie-rankings-big-board-v4",
   "date": "2026-10-21"
  },
- "note": "Rookie order: Mike Kashuba's 2027 Rookie Draft Superflex Big Board 4.0 (Footballguys). Projected NFL picks: the Rookie Pricer's sources (as of 2026-12-21); players no NFL source mentions price as undrafted.",
+ "note": "Rookie order: Mike Kashuba's 2027 Rookie Draft Superflex Big Board 4.0 (Footballguys). Projected NFL picks: the Rookie Pricer's sources (as of 2026-12-22); players no NFL source mentions price as undrafted.",
  "players": [
   {
    "rank": 1,
@@ -21,7 +21,7 @@
    "name": "Jadan Baugh",
    "pos": "RB",
    "school": "Florida",
-   "nflPick": 23
+   "nflPick": 24
   },
   {
    "rank": 3,
@@ -42,21 +42,21 @@
    "name": "Ahmad Hardy",
    "pos": "RB",
    "school": "Missouri",
-   "nflPick": 73
+   "nflPick": null
   },
   {
    "rank": 6,
    "name": "Darian Mensah",
    "pos": "QB",
    "school": "Miami",
-   "nflPick": 18
+   "nflPick": 10
   },
   {
    "rank": 7,
    "name": "Kewan Lacy",
    "pos": "RB",
    "school": "Ole Miss",
-   "nflPick": 52
+   "nflPick": null
   },
   {
    "rank": 8,
@@ -91,7 +91,7 @@
    "name": "Nate Frazier",
    "pos": "RB",
    "school": "Georgia",
-   "nflPick": 110
+   "nflPick": null
   },
   {
    "rank": 13,
@@ -112,21 +112,21 @@
    "name": "Trey'Dez Green",
    "pos": "TE",
    "school": "LSU",
-   "nflPick": 20
+   "nflPick": 26
   },
   {
    "rank": 16,
    "name": "Ryan Wingo",
    "pos": "WR",
    "school": "Texas",
-   "nflPick": 70
+   "nflPick": null
   },
   {
    "rank": 17,
    "name": "Hollywood Smothers",
    "pos": "RB",
    "school": "Texas",
-   "nflPick": 114
+   "nflPick": null
   },
   {
    "rank": 18,
@@ -140,28 +140,28 @@
    "name": "Deuce Alexander",
    "pos": "WR",
    "school": "Ole Miss",
-   "nflPick": 55
+   "nflPick": null
   },
   {
    "rank": 20,
    "name": "Luke Reynolds",
    "pos": "TE",
    "school": "Virginia Tech",
-   "nflPick": 66
+   "nflPick": null
   },
   {
    "rank": 21,
    "name": "Ryan Coleman-Williams",
    "pos": "WR",
    "school": "Alabama",
-   "nflPick": 33
+   "nflPick": null
   },
   {
    "rank": 22,
    "name": "Mark Fletcher Jr.",
    "pos": "RB",
    "school": "Miami",
-   "nflPick": 118
+   "nflPick": null
   },
   {
    "rank": 23,
@@ -175,14 +175,14 @@
    "name": "Wyatt Young",
    "pos": "WR",
    "school": "Oklahoma State",
-   "nflPick": 96
+   "nflPick": null
   },
   {
    "rank": 25,
    "name": "Bryant Wesco Jr.",
    "pos": "WR",
    "school": "Clemson",
-   "nflPick": 79
+   "nflPick": null
   },
   {
    "rank": 26,
@@ -196,21 +196,21 @@
    "name": "T.J. Moore",
    "pos": "WR",
    "school": "Clemson",
-   "nflPick": 164
+   "nflPick": null
   },
   {
    "rank": 28,
    "name": "Reed Harris",
    "pos": "WR",
    "school": "Arizona State",
-   "nflPick": 16
+   "nflPick": 22
   },
   {
    "rank": 29,
    "name": "Raleek Brown",
    "pos": "RB",
    "school": "Texas",
-   "nflPick": 260
+   "nflPick": null
   },
   {
    "rank": 30,
@@ -224,42 +224,42 @@
    "name": "Isaac Brown",
    "pos": "RB",
    "school": "Louisville",
-   "nflPick": 128
+   "nflPick": null
   },
   {
    "rank": 32,
    "name": "DJ Vonnahme",
    "pos": "TE",
    "school": "Iowa",
-   "nflPick": 180
+   "nflPick": null
   },
   {
    "rank": 33,
    "name": "Mario Craver",
    "pos": "WR",
    "school": "Texas A&M",
-   "nflPick": 67
+   "nflPick": null
   },
   {
    "rank": 34,
    "name": "LJ Martin",
    "pos": "RB",
    "school": "BYU",
-   "nflPick": 123
+   "nflPick": null
   },
   {
    "rank": 35,
    "name": "Duce Robinson",
    "pos": "WR",
    "school": "Florida State",
-   "nflPick": 72
+   "nflPick": null
   },
   {
    "rank": 36,
    "name": "Cam Cook",
    "pos": "RB",
    "school": "West Virginia",
-   "nflPick": 260
+   "nflPick": null
   },
   {
    "rank": 37,
@@ -273,7 +273,7 @@
    "name": "LaNorris Sellers",
    "pos": "QB",
    "school": "South Carolina",
-   "nflPick": 97
+   "nflPick": null
   },
   {
    "rank": 39,
@@ -287,7 +287,7 @@
    "name": "Deshaun Bishop",
    "pos": "RB",
    "school": "Tennessee",
-   "nflPick": 188
+   "nflPick": null
   },
   {
    "rank": 41,
@@ -301,14 +301,14 @@
    "name": "Antwan Raymond",
    "pos": "RB",
    "school": "Rutgers",
-   "nflPick": 260
+   "nflPick": null
   },
   {
    "rank": 43,
    "name": "Jayden Maiava",
    "pos": "QB",
    "school": "USC",
-   "nflPick": 62
+   "nflPick": null
   },
   {
    "rank": 44,
@@ -336,7 +336,7 @@
    "name": "Justice Haynes",
    "pos": "RB",
    "school": "Georgia Tech",
-   "nflPick": 166
+   "nflPick": null
   },
   {
    "rank": 48,
@@ -357,14 +357,14 @@
    "name": "Wayshawn Parker",
    "pos": "RB",
    "school": "Utah",
-   "nflPick": 187
+   "nflPick": null
   },
   {
    "rank": 51,
    "name": "Omarion Miller",
    "pos": "WR",
    "school": "Arizona State",
-   "nflPick": 65
+   "nflPick": null
   },
   {
    "rank": 52,
