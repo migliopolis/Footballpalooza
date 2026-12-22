@@ -12,9 +12,9 @@
    "mostMocked": "LAC"
   },
   "Jadan Baugh": {
-   "team": "SEA",
-   "pick": 24,
-   "basis": "recent",
+   "team": "CIN",
+   "pick": 25,
+   "basis": "consensus",
    "mocks": 24,
    "mostMocked": "MIN"
   },
@@ -40,9 +40,9 @@
    "mostMocked": "HOU"
   },
   "Darian Mensah": {
-   "team": "HOU",
-   "pick": 10,
-   "basis": "recent",
+   "team": "ATL",
+   "pick": 8,
+   "basis": "consensus",
    "mocks": 23,
    "mostMocked": "CLE"
   },
@@ -96,16 +96,16 @@
    "mostMocked": "CLE"
   },
   "Arch Manning": {
-   "team": "ARI",
-   "pick": 7,
+   "team": "PIT",
+   "pick": 21,
    "basis": "consensus",
    "mocks": 17,
    "mostMocked": "ARI"
   },
   "Trey'Dez Green": {
-   "team": "PHI",
-   "pick": 26,
-   "basis": "recent",
+   "team": "KC",
+   "pick": 23,
+   "basis": "consensus",
    "mocks": 19,
    "mostMocked": "DEN"
   },
@@ -124,8 +124,8 @@
    "mostMocked": "MIN"
   },
   "Jamari Johnson": {
-   "team": "MIN",
-   "pick": 27,
+   "team": "DEN",
+   "pick": 29,
    "basis": "consensus",
    "mocks": 10,
    "mostMocked": "DEN"
@@ -152,9 +152,9 @@
    "mostMocked": "KC"
   },
   "Trinidad Chambliss": {
-   "team": "PIT",
-   "pick": 21,
-   "basis": "consensus",
+   "team": "SEA",
+   "pick": 24,
+   "basis": "recent",
    "mocks": 7,
    "mostMocked": "CLE"
   },
@@ -173,9 +173,9 @@
    "mostMocked": "LAR"
   },
   "Reed Harris": {
-   "team": "NYG",
-   "pick": 22,
-   "basis": "recent",
+   "team": "BUF",
+   "pick": 31,
+   "basis": "consensus",
    "mocks": 24,
    "mostMocked": "KC"
   },
@@ -187,8 +187,8 @@
    "mostMocked": "JAX"
   },
   "Austin Simmons": {
-   "team": "ATL",
-   "pick": 8,
+   "team": "ARI",
+   "pick": 7,
    "basis": "consensus",
    "mocks": 25,
    "mostMocked": "NYJ"
@@ -339,34 +339,6 @@
    "basis": "most",
    "mocks": 0,
    "mostMocked": "IND"
-  },
-  "DeSean Bishop": {
-   "team": "CLE",
-   "pick": null,
-   "basis": "most",
-   "mocks": 0,
-   "mostMocked": "CLE"
-  },
-  "Quintrevion Wisner": {
-   "team": "JAX",
-   "pick": null,
-   "basis": "most",
-   "mocks": 0,
-   "mostMocked": "JAX"
-  },
-  "Makhi Hughes": {
-   "team": "CHI",
-   "pick": null,
-   "basis": "most",
-   "mocks": 0,
-   "mostMocked": "CHI"
-  },
-  "C.J. Baxter": {
-   "team": "CIN",
-   "pick": null,
-   "basis": "most",
-   "mocks": 0,
-   "mostMocked": "CIN"
   }
  }
 }
