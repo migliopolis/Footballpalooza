@@ -154,7 +154,7 @@
   let askedW = -1;
   let tkCtx = null, tkWant = false;   // the ticker's Game Day sections: {weeksPlayed, season} from the site, and whether they're on
   const CX = () => X || tkCtx;
-  const nextW = () => CX() && CX().weeksPlayed && CX().weeksPlayed < 17 ? CX().weeksPlayed + 1 : 0;
+  const nextW = () => { const x = CX(); if (!x || !x.weeksPlayed) return 0; const w = x.currentWeek || x.weeksPlayed + 1; return w <= 17 ? w : 0; };
   // the post-season: MFL's live scoring has no matchups in playoff weeks, just every team's lineup, so the bracket games
   // come from data/league-now.json (playoffs) and the teams not playing drop out. Higher seed is home.
   let PO = null;

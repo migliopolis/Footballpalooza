@@ -2,6 +2,17 @@
   "note": "Settings > Change log. One entry for every five site versions (66-70, 71-75, ...), newest first.",
   "entries": [
     {
+      "from": "0.0346",
+      "to": "0.0350",
+      "dates": "Dec 16–22, 2026",
+      "items": [
+        "Press Box playoff picks show each columnist's photo above the logo of the team they picked, at the end of each game's preview.",
+        "The front page's playoff cards show live scores during the games, with a Live tag that turns to Final once both lineups are done.",
+        "The Players page shows the FBP team for rostered players whose teams are on a bye or out of the playoffs, instead of Free agent.",
+        "Matchups and the Scoreboard move on to the next playoff round as soon as the current one is final."
+      ]
+    },
+    {
       "from": "0.0341",
       "to": "0.0345",
       "dates": "Dec 13–14, 2026",

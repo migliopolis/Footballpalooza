@@ -3,7 +3,7 @@
 (() => {
   // Site version shown in the header. Add 0.0001 with every push Paul approves (see claude/github-push-setup.md),
   // and update the matching ?v= stamps on the script and stylesheet links in index.html so phones fetch fresh files.
-  const VERSION = '0.0349';
+  const VERSION = '0.0350';
   window.FBP = Object.assign(window.FBP || {}, { version: VERSION });
   // Share button in the header: the phone's own share sheet (Web Share API) for the page you're on;
   // where there's no share sheet (most desktop browsers), copy the link instead
@@ -603,7 +603,7 @@ window.FBP = Object.assign(window.FBP || {}, { champChip: id => champChip(id), c
     const rnd = games[0].label === 'Championship' ? 'FBP Championship' : games[0].label === 'Semifinal' ? 'Semifinals' : 'Round 1';
     // live scores from the scoreboard's feed once the week's games start (the saved bracket score otherwise)
     const yr = +(String(state.now.season || '').match(/\d{4}/) || [new Date().getFullYear()])[0];
-    const LV = window.FBPLive && FBPLive.band ? FBPLive.band({ weeksPlayed: state.now.weeksPlayed || 0, season: yr }) : null;
+    const LV = window.FBPLive && FBPLive.band ? FBPLive.band({ weeksPlayed: state.now.weeksPlayed || 0, currentWeek: state.now.currentWeek, season: yr }) : null;
     const lv = LV && LV.week === wk && LV.started ? LV : null;
     const scOf = (id, saved) => lv && lv.sc[id] != null ? lv.sc[id] : saved;
     const side = (id, sc, lead) => { const t = state.teams[id] || {}, r = by[id] || {};
@@ -870,7 +870,7 @@ window.FBP = Object.assign(window.FBP || {}, { champChip: id => champChip(id), c
     if (tab === 'scores') {
       const ticket = parts[1] === 'ticket', season = +(String((state.now || {}).season || '').match(/\d{4}/) || [new Date().getFullYear()])[0];
       const nav = `<nav class="rf-sub seg now-sub pg-nav">${[['', 'Scoreboard'], ['players', 'Players'], ['allplay', 'All-Play'], ['nfl', 'NFL <span class="lg-only">Scoreboard</span><span class="sm-only">Scores</span>'], ['ticket', '<span class="lg-only">Sunday </span>Ticket Helper']].map(([k, l]) => `<a href="#scores${k ? '/' + k : ''}"${(parts[1] || '') === k ? ' aria-current="page"' : ''}>${l}</a>`).join('')}</nav>`;
-      const base = { teams: state.teams, esc, nameOf, nav, weeksPlayed: (state.now || {}).weeksPlayed || 0, season };
+      const base = { teams: state.teams, esc, nameOf, nav, weeksPlayed: (state.now || {}).weeksPlayed || 0, currentWeek: (state.now || {}).currentWeek, season };
       const nowD = state.now || {};
       if (parts[1] === 'allplay' && nowD.weeksPlayed >= nowD.lastRegularSeasonWeek) { app.innerHTML = pageAllPlaySeason(nav); return; }
       app.innerHTML = parts[1] === 'nfl'
@@ -1210,7 +1210,7 @@ window.FBP = Object.assign(window.FBP || {}, { champChip: id => champChip(id), c
     if (window.FBPLive && FBPLive.feed) {
       const n0 = state.ticker ? tkLines() : 0, want = [0, 1].slice(0, n0).some(i => { const off = tkOff(i); return TK_GD.some(k => !off.has(k)); });
       const yr = +(String((state.now || {}).season || '').match(/\d{4}/) || [new Date().getFullYear()])[0];
-      FBPLive.feed({ weeksPlayed: (state.now || {}).weeksPlayed || 0, season: yr }, want);
+      FBPLive.feed({ weeksPlayed: (state.now || {}).weeksPlayed || 0, currentWeek: (state.now || {}).currentWeek, season: yr }, want);
     }
     const n = state.ticker ? tkLines() : 0;
     let sv = null; try { sv = JSON.parse(sessionStorage.getItem('fbp-ticker-pos') || 'null'); } catch (e) {}

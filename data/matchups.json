@@ -1,8 +1,457 @@
 {
  "season": "FOOTBALLPALOOZA 2026",
- "week": 15,
+ "week": 16,
  "through": 14,
  "since": 2019,
- "generated": "2026-12-22T18:43:04+00:00",
- "games": []
+ "generated": "2026-12-22T20:12:40+00:00",
+ "games": [
+  {
+   "away": "0004",
+   "home": "0010",
+   "teams": {
+    "0004": {
+     "id": "0004",
+     "w": 8,
+     "l": 6,
+     "t": 0,
+     "seed": 5,
+     "division": "West",
+     "pf": 1827.2,
+     "pfRank": 4,
+     "avg": 121.9,
+     "last3": 102.1,
+     "streak": "L2",
+     "high": 153.7,
+     "low": 78.0,
+     "allPlay": "109-55-1",
+     "winProb": null,
+     "proj": 116.9,
+     "projZero": 0,
+     "lineup": [
+      "15794",
+      "15762",
+      "15711",
+      "15715",
+      "16615",
+      "0512",
+      "13592",
+      "15290"
+     ],
+     "guess": [
+      "13116",
+      "15715",
+      "15711",
+      "15290",
+      "15762",
+      "15794",
+      "0504",
+      "16615"
+     ],
+     "guessProj": 124.3,
+     "playoff": null,
+     "bye": null,
+     "ifWin": null,
+     "ifLoss": null
+    },
+    "0010": {
+     "id": "0010",
+     "w": 10,
+     "l": 4,
+     "t": 0,
+     "seed": 1,
+     "division": "Central",
+     "pf": 1761.5,
+     "pfRank": 5,
+     "avg": 118.6,
+     "last3": 122.2,
+     "streak": "W5",
+     "high": 151.4,
+     "low": 82.5,
+     "allPlay": "102-63",
+     "winProb": null,
+     "proj": 126.5,
+     "projZero": 0,
+     "lineup": [
+      "16582",
+      "11244",
+      "15287",
+      "16181",
+      "16593",
+      "0515",
+      "15751",
+      "14797"
+     ],
+     "guess": [
+      "16582",
+      "14797",
+      "16181",
+      "15287",
+      "15751",
+      "11244",
+      "0515",
+      "16593"
+     ],
+     "guessProj": 126.5,
+     "playoff": null,
+     "bye": null,
+     "ifWin": null,
+     "ifLoss": null
+    }
+   },
+   "series": {
+    "games": 8,
+    "w": {
+     "0004": 2,
+     "0010": 6
+    },
+    "t": 0,
+    "avg": {
+     "0004": 103.7,
+     "0010": 114.3
+    },
+    "streak": {
+     "id": "0010",
+     "n": 1
+    },
+    "biggest": {
+     "0004": {
+      "y": 2025,
+      "w": 3,
+      "margin": 40.4,
+      "score": "128.7-88.3"
+     },
+     "0010": {
+      "y": 2019,
+      "w": 6,
+      "margin": 49.8,
+      "score": "129.1-79.3"
+     }
+    },
+    "playoff": [],
+    "recent": [
+     {
+      "y": 2026,
+      "w": 3,
+      "sa": 90.1,
+      "sb": 120.0,
+      "win": "0010",
+      "kind": "Regular season"
+     },
+     {
+      "y": 2025,
+      "w": 3,
+      "sa": 128.7,
+      "sb": 88.3,
+      "win": "0004",
+      "kind": "Regular season"
+     },
+     {
+      "y": 2024,
+      "w": 3,
+      "sa": 86.5,
+      "sb": 92.2,
+      "win": "0010",
+      "kind": "Regular season"
+     },
+     {
+      "y": 2023,
+      "w": 12,
+      "sa": 113.5,
+      "sb": 115.3,
+      "win": "0010",
+      "kind": "Regular season"
+     },
+     {
+      "y": 2022,
+      "w": 12,
+      "sa": 85.3,
+      "sb": 117.1,
+      "win": "0010",
+      "kind": "Regular season"
+     },
+     {
+      "y": 2021,
+      "w": 7,
+      "sa": 125.9,
+      "sb": 143.7,
+      "win": "0010",
+      "kind": "Regular season"
+     },
+     {
+      "y": 2020,
+      "w": 8,
+      "sa": 120.6,
+      "sb": 108.4,
+      "win": "0004",
+      "kind": "Regular season"
+     },
+     {
+      "y": 2019,
+      "w": 6,
+      "sa": 79.3,
+      "sb": 129.1,
+      "win": "0010",
+      "kind": "Regular season"
+     }
+    ],
+    "divisionGame": false
+   },
+   "swing": 0,
+   "gotwScore": 0.0,
+   "round": "Semifinal",
+   "gotw": true
+  },
+  {
+   "away": "0002",
+   "home": "0001",
+   "teams": {
+    "0002": {
+     "id": "0002",
+     "w": 9,
+     "l": 5,
+     "t": 0,
+     "seed": 3,
+     "division": "East",
+     "pf": 1732.7,
+     "pfRank": 6,
+     "avg": 111.0,
+     "last3": 119.0,
+     "streak": "L1",
+     "high": 159.0,
+     "low": 57.8,
+     "allPlay": "84-80-1",
+     "winProb": null,
+     "proj": 139.4,
+     "projZero": 0,
+     "lineup": [
+      "15753",
+      "16579",
+      "17082",
+      "0532",
+      "15281",
+      "16641",
+      "15259",
+      "16162"
+     ],
+     "guess": [
+      "16579",
+      "16162",
+      "15259",
+      "15281",
+      "15753",
+      "16641",
+      "0530",
+      "13604"
+     ],
+     "guessProj": 138.4,
+     "playoff": null,
+     "bye": null,
+     "ifWin": null,
+     "ifLoss": null
+    },
+    "0001": {
+     "id": "0001",
+     "w": 9,
+     "l": 5,
+     "t": 0,
+     "seed": 2,
+     "division": "West",
+     "pf": 1923.2,
+     "pfRank": 1,
+     "avg": 127.6,
+     "last3": 140.3,
+     "streak": "W5",
+     "high": 173.5,
+     "low": 89.5,
+     "allPlay": "116-49",
+     "winProb": null,
+     "proj": 128.6,
+     "projZero": 0,
+     "lineup": [
+      "14802",
+      "16190",
+      "13589",
+      "17075",
+      "13130",
+      "17071",
+      "15802",
+      "0524"
+     ],
+     "guess": [
+      "13589",
+      "13130",
+      "14802",
+      "17075",
+      "17071",
+      "15802",
+      "0524",
+      "16616"
+     ],
+     "guessProj": 131.3,
+     "playoff": null,
+     "bye": null,
+     "ifWin": null,
+     "ifLoss": null
+    }
+   },
+   "series": {
+    "games": 12,
+    "w": {
+     "0002": 6,
+     "0001": 6
+    },
+    "t": 0,
+    "avg": {
+     "0002": 120.0,
+     "0001": 116.7
+    },
+    "streak": {
+     "id": "0002",
+     "n": 2
+    },
+    "biggest": {
+     "0002": {
+      "y": 2025,
+      "w": 9,
+      "margin": 64.9,
+      "score": "165.8-100.9"
+     },
+     "0001": {
+      "y": 2021,
+      "w": 16,
+      "margin": 70.4,
+      "score": "159.7-89.3"
+     }
+    },
+    "playoff": [
+     {
+      "y": 2023,
+      "w": 15,
+      "sa": 91.5,
+      "sb": 118.9,
+      "win": "0001",
+      "kind": "Playoffs \u00b7 Round 1"
+     },
+     {
+      "y": 2022,
+      "w": 16,
+      "sa": 133.6,
+      "sb": 113.5,
+      "win": "0002",
+      "kind": "Playoffs \u00b7 Semifinal"
+     },
+     {
+      "y": 2021,
+      "w": 16,
+      "sa": 89.3,
+      "sb": 159.7,
+      "win": "0001",
+      "kind": "Playoffs \u00b7 Semifinal"
+     }
+    ],
+    "recent": [
+     {
+      "y": 2026,
+      "w": 9,
+      "sa": 146.7,
+      "sb": 111.2,
+      "win": "0002",
+      "kind": "Regular season"
+     },
+     {
+      "y": 2025,
+      "w": 9,
+      "sa": 165.8,
+      "sb": 100.9,
+      "win": "0002",
+      "kind": "Regular season"
+     },
+     {
+      "y": 2024,
+      "w": 9,
+      "sa": 131.5,
+      "sb": 140.1,
+      "win": "0001",
+      "kind": "Regular season"
+     },
+     {
+      "y": 2023,
+      "w": 15,
+      "sa": 91.5,
+      "sb": 118.9,
+      "win": "0001",
+      "kind": "Playoffs \u00b7 Round 1"
+     },
+     {
+      "y": 2023,
+      "w": 2,
+      "sa": 141.1,
+      "sb": 84.7,
+      "win": "0002",
+      "kind": "Regular season"
+     },
+     {
+      "y": 2022,
+      "w": 16,
+      "sa": 133.6,
+      "sb": 113.5,
+      "win": "0002",
+      "kind": "Playoffs \u00b7 Semifinal"
+     },
+     {
+      "y": 2022,
+      "w": 2,
+      "sa": 133.9,
+      "sb": 146.9,
+      "win": "0001",
+      "kind": "Regular season"
+     },
+     {
+      "y": 2021,
+      "w": 16,
+      "sa": 89.3,
+      "sb": 159.7,
+      "win": "0001",
+      "kind": "Playoffs \u00b7 Semifinal"
+     },
+     {
+      "y": 2021,
+      "w": 10,
+      "sa": 113.4,
+      "sb": 100.3,
+      "win": "0002",
+      "kind": "Regular season"
+     },
+     {
+      "y": 2020,
+      "w": 8,
+      "sa": 133.5,
+      "sb": 143.3,
+      "win": "0001",
+      "kind": "Regular season"
+     },
+     {
+      "y": 2019,
+      "w": 12,
+      "sa": 63.8,
+      "sb": 105.7,
+      "win": "0001",
+      "kind": "Regular season"
+     },
+     {
+      "y": 2019,
+      "w": 1,
+      "sa": 95.5,
+      "sb": 75.6,
+      "win": "0002",
+      "kind": "Regular season"
+     }
+    ],
+    "divisionGame": false
+   },
+   "swing": 0,
+   "gotwScore": 0.0,
+   "round": "Semifinal"
+  }
+ ]
 }

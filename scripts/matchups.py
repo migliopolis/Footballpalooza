@@ -23,7 +23,7 @@ J = lambda p: json.load(open(os.path.join(ROOT, 'data', p)))
 
 def main():
     now, ref = J('league-now.json'), J('reference.json')
-    week = now['weeksPlayed'] + 1
+    week = now.get('currentWeek') or now['weeksPlayed'] + 1   # in the playoffs, the current bracket week
     # after the regular season: the playoff games of the coming week, if the bracket has them (league-now.json playoffs)
     po = {(g['week'], frozenset((g['a'], g['b']))): g['label'] for g in ((now.get('playoffs') or {}).get('games') or []) if g['a'] and g['b']}
     if week > now['lastRegularSeasonWeek'] and not any(w == week for w, _ in po):

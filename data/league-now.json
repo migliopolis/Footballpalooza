@@ -1,7 +1,8 @@
 {
  "season": "FOOTBALLPALOOZA 2026",
- "generated": "2026-12-22T18:42:39+00:00",
+ "generated": "2026-12-22T20:12:39+00:00",
  "weeksPlayed": 14,
+ "currentWeek": 16,
  "lastRegularSeasonWeek": 14,
  "divisions": [
   {

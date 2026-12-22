@@ -303,6 +303,11 @@ def build(folder):
 
     seeds, winners, div_rank = seed_league(teams, games, divisions)
     playoffs = bracket(folder, seeds, last_reg, nfl_final) if weeks_played >= last_reg and len(seeds) >= 6 else None
+    # the week being played now (or next): the regular season's next week, then the earliest playoff week with a game left
+    current_week = weeks_played + 1
+    if playoffs:
+        left = [g['week'] for g in playoffs['games'] if not g['done']]
+        current_week = min(left) if left else max(playoffs['weeks']) + 1
 
     # home weeks per team, so schedules can say "vs" (home) or "@" (away)
     home_weeks = {t: [] for t in teams}
@@ -390,6 +395,7 @@ def build(folder):
         'season': league.get('name', ''),
         'generated': datetime.now(timezone.utc).isoformat(timespec='seconds'),
         'weeksPlayed': weeks_played,
+        'currentWeek': current_week,
         'lastRegularSeasonWeek': last_reg,
         'divisions': divisions,
         'standings': table,
