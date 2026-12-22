@@ -320,19 +320,34 @@ def build(folder):
                     home_weeks[f['id']].append(int(wk['week']))
 
     # projected rookie draft order
-    pf = lambda t: teams[t]['pf']
+    # picks 1-6 lock after the regular season: playoff weeks don't count toward potential (or total) points, but MFL's
+    # standings keep adding them, so the regular-season figures are frozen in data/draft-lock.json the first time the
+    # regular season is over and no playoff game has finished, and read back from then on (live league folder only)
+    pp_of = {t: teams[t]['pp'] for t in teams}
+    pf_of = {t: teams[t]['pf'] for t in teams}
+    if os.path.abspath(folder) == os.path.join(ROOT, 'data', 'mfl') and weeks_played >= last_reg:
+        lock_path = os.path.join(ROOT, 'data', 'draft-lock.json')
+        lock = json.load(open(lock_path)) if os.path.exists(lock_path) else {}
+        if lock.get('season') == league.get('name', ''):
+            pp_of.update(lock.get('pp') or {}); pf_of.update(lock.get('pf') or {})
+        elif not any(g['done'] for g in ((playoffs or {}).get('games') or [])):
+            json.dump({'season': league.get('name', ''), 'throughWeek': weeks_played,
+                       'note': "Regular-season potential and total points, frozen after the last regular-season week: "
+                               "picks 1-6 of the rookie draft lock here (playoff weeks don't count).",
+                       'pp': pp_of, 'pf': pf_of}, open(lock_path, 'w'), indent=2)
+    pf = lambda t: pf_of[t]
     apw = lambda t: teams[t]['allPlayW']
     in_po = {s['id'] for s in seeds}
-    lottery_ladder = [('potential points', lambda t: teams[t]['pp'], False),
+    lottery_ladder = [('potential points', lambda t: pp_of[t], False),
                       ('total points', lambda t: pf(t), False),
                       ('all-play wins', lambda t: apw(t), False)]
     draft = []
     for t, rule in order([t for t in teams if t not in in_po], lottery_ladder):
         draft.append({'id': t, 'basis': 'lowest potential points', 'tiebreak': rule})
-    labels = {6: 'round-1 loser (worse seed)', 5: 'round-1 loser', 4: '4th place', 3: '3rd place',
-              2: 'runner-up', 1: 'champion'}
-    for sd in (6, 5, 4, 3, 2, 1):
-        draft.append({'id': seeds[sd - 1]['id'], 'basis': f'seed {sd}, projected {labels[sd]}', 'tiebreak': None})
+    # picks 7-12 by playoff outcome: the round-1 losers (worse seed first), the 3rd-place game's loser and winner, the
+    # runner-up, the champion. Finished games lock a team's slot; games not played yet are projected by seed.
+    for t, basis in playoff_picks(seeds, playoffs):
+        draft.append({'id': t, 'basis': basis, 'tiebreak': None})
     for i, d in enumerate(draft, 1):
         d['pick'] = i
 
@@ -416,6 +431,37 @@ def build(folder):
                   else 'Tiebreaks follow the 2027 by-laws and are computed here, not by MFL.',
                   'Picks 7-12 are projected by seed until the playoffs are played.'],
     }
+
+
+def playoff_picks(seeds, playoffs):
+    """Rookie picks 7-12 from the bracket: (franchise, basis) in pick order. A finished game decides who goes where;
+    an unplayed one is projected with the better seed winning."""
+    seed = {x['id']: x['seed'] for x in seeds}
+    S = {x['seed']: x['id'] for x in seeds}
+    G = (playoffs or {}).get('games') or []
+    def find(label, i):
+        gs = [g for g in G if g['label'] == label]
+        return gs[i] if i < len(gs) else None
+    def play(g, x, y):
+        """winner, loser, locked for teams x and y, from game g when it's finished"""
+        if g and g.get('done') and {g['winner'], g['loser']} == {x, y}:
+            return g['winner'], g['loser'], True
+        w, l = (x, y) if seed[x] < seed[y] else (y, x)
+        return w, l, False
+    out = []
+    r1 = [play(find('Round 1', 0), S[6], S[3]), play(find('Round 1', 1), S[5], S[4])]
+    for w, l, k in sorted(r1, key=lambda r: -seed[r[1]]):
+        out.append((l, 'eliminated in Round 1' if k else f'seed {seed[l]}, projected Round 1 loss'))
+    left = sorted([r[0] for r in r1], key=lambda t: seed[t])
+    s1 = play(find('Semifinal', 0), left[1], S[1])
+    s2 = play(find('Semifinal', 1), left[0], S[2])
+    t3 = play(find('3rd-place game', 0), s1[1], s2[1])
+    ch = play(find('Championship', 0), s1[0], s2[0])
+    out.append((t3[1], '4th place' if t3[2] else f'seed {seed[t3[1]]}, projected 4th place'))
+    out.append((t3[0], '3rd place' if t3[2] else f'seed {seed[t3[0]]}, projected 3rd place'))
+    out.append((ch[1], 'runner-up' if ch[2] else f'seed {seed[ch[1]]}, projected runner-up'))
+    out.append((ch[0], 'champion' if ch[2] else f'seed {seed[ch[0]]}, projected champion'))
+    return out
 
 
 def bracket(folder, seeds, last_reg, nfl_final=None):

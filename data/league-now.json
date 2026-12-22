@@ -1,6 +1,6 @@
 {
  "season": "FOOTBALLPALOOZA 2026",
- "generated": "2026-12-22T20:12:39+00:00",
+ "generated": "2026-12-22T20:28:34+00:00",
  "weeksPlayed": 14,
  "currentWeek": 16,
  "lastRegularSeasonWeek": 14,
@@ -508,39 +508,39 @@
  "draftYear": "2027",
  "draftOrder": [
   {
-   "id": "0006",
-   "basis": "lowest potential points",
-   "tiebreak": null,
-   "pick": 1,
-   "owner": "0006"
-  },
-  {
    "id": "0011",
    "basis": "lowest potential points",
    "tiebreak": null,
-   "pick": 2,
+   "pick": 1,
    "owner": "0011"
   },
   {
    "id": "0008",
    "basis": "lowest potential points",
    "tiebreak": null,
-   "pick": 3,
+   "pick": 2,
    "owner": "0008"
   },
   {
-   "id": "0012",
+   "id": "0006",
    "basis": "lowest potential points",
    "tiebreak": null,
-   "pick": 4,
-   "owner": "0012"
+   "pick": 3,
+   "owner": "0006"
   },
   {
    "id": "0005",
    "basis": "lowest potential points",
    "tiebreak": null,
-   "pick": 5,
+   "pick": 4,
    "owner": "0005"
+  },
+  {
+   "id": "0012",
+   "basis": "lowest potential points",
+   "tiebreak": null,
+   "pick": 5,
+   "owner": "0012"
   },
   {
    "id": "0003",
@@ -551,24 +551,24 @@
   },
   {
    "id": "0009",
-   "basis": "seed 6, projected round-1 loser (worse seed)",
+   "basis": "eliminated in Round 1",
    "tiebreak": null,
    "pick": 7,
    "owner": "0008"
   },
   {
-   "id": "0004",
-   "basis": "seed 5, projected round-1 loser",
+   "id": "0007",
+   "basis": "eliminated in Round 1",
    "tiebreak": null,
    "pick": 8,
-   "owner": "0011"
+   "owner": "0007"
   },
   {
-   "id": "0007",
-   "basis": "seed 4, projected 4th place",
+   "id": "0004",
+   "basis": "seed 5, projected 4th place",
    "tiebreak": null,
    "pick": 9,
-   "owner": "0007"
+   "owner": "0011"
   },
   {
    "id": "0002",
@@ -596,28 +596,28 @@
   "1": [
    {
     "pick": 1,
-    "id": "0006",
-    "owner": "0006"
-   },
-   {
-    "pick": 2,
     "id": "0011",
     "owner": "0011"
    },
    {
-    "pick": 3,
+    "pick": 2,
     "id": "0008",
     "owner": "0008"
    },
    {
+    "pick": 3,
+    "id": "0006",
+    "owner": "0006"
+   },
+   {
     "pick": 4,
-    "id": "0012",
-    "owner": "0012"
+    "id": "0005",
+    "owner": "0005"
    },
    {
     "pick": 5,
-    "id": "0005",
-    "owner": "0005"
+    "id": "0012",
+    "owner": "0012"
    },
    {
     "pick": 6,
@@ -631,13 +631,13 @@
    },
    {
     "pick": 8,
-    "id": "0004",
-    "owner": "0011"
+    "id": "0007",
+    "owner": "0007"
    },
    {
     "pick": 9,
-    "id": "0007",
-    "owner": "0007"
+    "id": "0004",
+    "owner": "0011"
    },
    {
     "pick": 10,
@@ -658,28 +658,28 @@
   "2": [
    {
     "pick": 1,
-    "id": "0006",
-    "owner": "0006"
-   },
-   {
-    "pick": 2,
     "id": "0011",
     "owner": "0011"
    },
    {
-    "pick": 3,
+    "pick": 2,
     "id": "0008",
     "owner": "0008"
    },
    {
+    "pick": 3,
+    "id": "0006",
+    "owner": "0006"
+   },
+   {
     "pick": 4,
-    "id": "0012",
-    "owner": "0012"
+    "id": "0005",
+    "owner": "0005"
    },
    {
     "pick": 5,
-    "id": "0005",
-    "owner": "0005"
+    "id": "0012",
+    "owner": "0012"
    },
    {
     "pick": 6,
@@ -693,13 +693,13 @@
    },
    {
     "pick": 8,
-    "id": "0004",
-    "owner": "0004"
+    "id": "0007",
+    "owner": "0006"
    },
    {
     "pick": 9,
-    "id": "0007",
-    "owner": "0006"
+    "id": "0004",
+    "owner": "0004"
    },
    {
     "pick": 10,
@@ -720,28 +720,28 @@
   "3": [
    {
     "pick": 1,
-    "id": "0006",
-    "owner": "0006"
-   },
-   {
-    "pick": 2,
     "id": "0011",
     "owner": "0011"
    },
    {
-    "pick": 3,
+    "pick": 2,
     "id": "0008",
     "owner": "0006"
    },
    {
+    "pick": 3,
+    "id": "0006",
+    "owner": "0006"
+   },
+   {
     "pick": 4,
-    "id": "0012",
-    "owner": "0012"
+    "id": "0005",
+    "owner": "0005"
    },
    {
     "pick": 5,
-    "id": "0005",
-    "owner": "0005"
+    "id": "0012",
+    "owner": "0012"
    },
    {
     "pick": 6,
@@ -755,13 +755,13 @@
    },
    {
     "pick": 8,
-    "id": "0004",
-    "owner": "0004"
+    "id": "0007",
+    "owner": "0007"
    },
    {
     "pick": 9,
-    "id": "0007",
-    "owner": "0007"
+    "id": "0004",
+    "owner": "0004"
    },
    {
     "pick": 10,
@@ -782,28 +782,28 @@
   "4": [
    {
     "pick": 1,
-    "id": "0006",
-    "owner": "0006"
-   },
-   {
-    "pick": 2,
     "id": "0011",
     "owner": "0011"
    },
    {
-    "pick": 3,
+    "pick": 2,
     "id": "0008",
     "owner": "0001"
    },
    {
+    "pick": 3,
+    "id": "0006",
+    "owner": "0006"
+   },
+   {
     "pick": 4,
-    "id": "0012",
-    "owner": "0012"
+    "id": "0005",
+    "owner": "0005"
    },
    {
     "pick": 5,
-    "id": "0005",
-    "owner": "0005"
+    "id": "0012",
+    "owner": "0012"
    },
    {
     "pick": 6,
@@ -817,13 +817,13 @@
    },
    {
     "pick": 8,
-    "id": "0004",
-    "owner": "0004"
+    "id": "0007",
+    "owner": "0002"
    },
    {
     "pick": 9,
-    "id": "0007",
-    "owner": "0002"
+    "id": "0004",
+    "owner": "0004"
    },
    {
     "pick": 10,
