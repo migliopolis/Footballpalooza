@@ -1430,6 +1430,15 @@
    "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
   },
   {
+   "mfl": "12394",
+   "mflName": "DeAndre Carter",
+   "pos": "WR",
+   "team": "FA",
+   "fbp": null,
+   "espn": "2580216",
+   "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
+  },
+  {
    "mfl": "11232",
    "mflName": "DeAndre Hopkins",
    "pos": "WR",
@@ -1733,6 +1742,15 @@
    "team": "SFO",
    "fbp": null,
    "espn": "3115928",
+   "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
+  },
+  {
+   "mfl": "13793",
+   "mflName": "Marquez Valdes-Scantling",
+   "pos": "WR",
+   "team": "DAL",
+   "fbp": null,
+   "espn": "3051738",
    "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
   },
   {

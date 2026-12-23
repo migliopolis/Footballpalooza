@@ -1279,8 +1279,8 @@
      "sub": ""
     },
     {
-     "team": "0001",
-     "stat": "9-5",
+     "team": "0007",
+     "stat": "8-6",
      "sub": ""
     }
    ]
@@ -1292,18 +1292,18 @@
    "teams": [
     {
      "team": "0011",
-     "stat": "+20% win",
-     "sub": "6-8 record, should be about 3-11 · 38-127 all-play"
+     "stat": "+23% win",
+     "sub": "6-8 record, should be about 3-11 · 31-123 all-play"
     },
     {
      "team": "0002",
-     "stat": "+13% win",
-     "sub": "9-5 record, should be about 7-7 · 84-80 all-play"
+     "stat": "+17% win",
+     "sub": "9-5 record, should be about 7-7 · 73-80 all-play"
     },
     {
      "team": "0010",
-     "stat": "+10% win",
-     "sub": "10-4 record, should be about 9-5 · 102-63 all-play"
+     "stat": "+8% win",
+     "sub": "10-4 record, should be about 9-5 · 98-56 all-play"
     }
    ]
   },
@@ -1314,18 +1314,18 @@
    "teams": [
     {
      "team": "0009",
-     "stat": "-16% win",
-     "sub": "7-6-1 record, should be about 10-4 · 114-50 all-play"
+     "stat": "-15% win",
+     "sub": "7-6-1 record, should be about 10-4 · 105-48 all-play"
     },
     {
      "team": "0007",
-     "stat": "-13% win",
-     "sub": "8-6 record, should be about 10-4 · 115-50 all-play"
+     "stat": "-14% win",
+     "sub": "8-6 record, should be about 10-4 · 109-45 all-play"
     },
     {
      "team": "0012",
      "stat": "-10% win",
-     "sub": "4-10 record, should be about 5-9 · 63-102 all-play"
+     "sub": "4-10 record, should be about 5-9 · 60-94 all-play"
     }
    ]
   },
@@ -2178,7 +2178,7 @@
   }
  ],
  "final": true,
- "generated": "2026-12-23T17:09:47+00:00",
+ "generated": "2026-12-23T22:06:37+00:00",
  "basis": {
   "throughWeek": 13,
   "teams": [
