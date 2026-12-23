@@ -1,12 +1,12 @@
 {
  "source": "NFL Mock Draft Database",
  "url": "https://www.nflmockdraftdatabase.com/mock-drafts/2027/consensus-mock-draft-2027",
- "asOf": "2026-12-22",
+ "asOf": "2026-12-23",
  "note": "Projected NFL landing spot per rookie. consensus = the team at his pick in the 1-week consensus mock (round 1); recent = the team holding his median pick in mocks from the last two weeks (Tankathon order); most = the team he is most often mocked to.",
  "players": {
   "Jeremiah Smith": {
-   "team": "TEN",
-   "pick": 3,
+   "team": "LAC",
+   "pick": 2,
    "basis": "consensus",
    "mocks": 25,
    "mostMocked": "LAC"
@@ -64,7 +64,7 @@
    "team": "SF",
    "pick": 32,
    "basis": "consensus",
-   "mocks": 5,
+   "mocks": 6,
    "mostMocked": "KC"
   },
   "Cam Coleman": {
@@ -75,8 +75,8 @@
    "mostMocked": "LV"
   },
   "Nick Marsh": {
-   "team": "NYG",
-   "pick": 22,
+   "team": "LV",
+   "pick": 13,
    "basis": "consensus",
    "mocks": 25,
    "mostMocked": "SEA"
@@ -99,14 +99,14 @@
    "team": "PIT",
    "pick": 21,
    "basis": "consensus",
-   "mocks": 17,
+   "mocks": 18,
    "mostMocked": "ARI"
   },
   "Trey'Dez Green": {
    "team": "KC",
    "pick": 23,
    "basis": "consensus",
-   "mocks": 19,
+   "mocks": 21,
    "mostMocked": "DEN"
   },
   "Ryan Wingo": {
@@ -127,7 +127,7 @@
    "team": "DEN",
    "pick": 29,
    "basis": "consensus",
-   "mocks": 10,
+   "mocks": 11,
    "mostMocked": "DEN"
   },
   "Deuce Alexander": {
@@ -176,7 +176,7 @@
    "team": "BUF",
    "pick": 31,
    "basis": "consensus",
-   "mocks": 24,
+   "mocks": 25,
    "mostMocked": "KC"
   },
   "Raleek Brown": {
@@ -194,11 +194,11 @@
    "mostMocked": "NYJ"
   },
   "Isaac Brown": {
-   "team": "CLE",
+   "team": "HOU",
    "pick": null,
    "basis": "most",
    "mocks": 0,
-   "mostMocked": "CLE"
+   "mostMocked": "HOU"
   },
   "DJ Vonnahme": {
    "team": "KC",

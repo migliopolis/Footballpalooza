@@ -1,20 +1,20 @@
 {
  "season": 2027,
  "mode": "projected",
- "asOf": "2026-12-22",
+ "asOf": "2026-12-23",
  "board": {
   "name": "Mike Kashuba's 2027 Rookie Draft Superflex Big Board 4.0 (Footballguys)",
   "url": "https://www.footballguys.com/article/2027-dynasty-rookie-rankings-big-board-v4",
   "date": "2026-10-21"
  },
- "note": "Rookie order: Mike Kashuba's 2027 Rookie Draft Superflex Big Board 4.0 (Footballguys). Projected NFL picks: the Rookie Pricer's sources (as of 2026-12-22); players no NFL source mentions price as undrafted.",
+ "note": "Rookie order: Mike Kashuba's 2027 Rookie Draft Superflex Big Board 4.0 (Footballguys). Projected NFL picks: the Rookie Pricer's sources (as of 2026-12-23); players no NFL source mentions price as undrafted.",
  "players": [
   {
    "rank": 1,
    "name": "Jeremiah Smith",
    "pos": "WR",
    "school": "Ohio State",
-   "nflPick": 3
+   "nflPick": 2
   },
   {
    "rank": 2,
@@ -84,7 +84,7 @@
    "name": "Nick Marsh",
    "pos": "WR",
    "school": "Indiana",
-   "nflPick": 22
+   "nflPick": 13
   },
   {
    "rank": 12,

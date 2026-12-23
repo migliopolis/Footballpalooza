@@ -844,8 +844,8 @@
      "pts": 77.0,
      "starts": 6,
      "ppg": 12.8,
-     "salary": 0.0,
-     "contract": "1/3",
+     "salary": null,
+     "contract": "",
      "rookie": false,
      "bid": 0.0,
      "how": "FAAB"
@@ -2178,7 +2178,7 @@
   }
  ],
  "final": true,
- "generated": "2026-12-22T22:22:31+00:00",
+ "generated": "2026-12-23T17:09:47+00:00",
  "basis": {
   "throughWeek": 13,
   "teams": [
