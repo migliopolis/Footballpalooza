@@ -301,6 +301,30 @@ def build(folder):
             elif len(fs) == 2:
                 remaining.append((week, fs[0]['id'], fs[1]['id']))
 
+    # once the regular season is over, standings stop counting: MFL's standings keep adding playoff weeks to points
+    # for/against and all-play, so rebuild them from the regular-season games and lineups (weeks 1..last_reg only)
+    if weeks_played >= last_reg and games:
+        for t in teams.values():
+            t['pf'] = t['pa'] = 0.0
+        for _, a, sa, b, sb in games:
+            teams[a]['pf'] += sa; teams[a]['pa'] += sb; teams[b]['pf'] += sb; teams[b]['pa'] += sa
+        for t in teams.values():
+            t['pf'], t['pa'] = round(t['pf'], 2), round(t['pa'], 2)
+        try:
+            wr = (load(folder, 'weeklyResults') or {}).get('weeks') or {}
+        except (OSError, ValueError):
+            wr = {}
+        if all(str(w) in wr for w in range(1, last_reg + 1)):
+            for t in teams.values():
+                t['allPlayW'] = t['allPlayL'] = t['allPlayT'] = 0
+            for w in range(1, last_reg + 1):
+                sc = {f: round(sum(v for _, v in x.get('s') or []), 1) for f, x in wr[str(w)].items() if f in teams}
+                for f in sc:
+                    for g in sc:
+                        if g != f:
+                            k = 'allPlayW' if sc[f] > sc[g] else 'allPlayL' if sc[f] < sc[g] else 'allPlayT'
+                            teams[f][k] += 1
+
     seeds, winners, div_rank = seed_league(teams, games, divisions)
     playoffs = bracket(folder, seeds, last_reg, nfl_final) if weeks_played >= last_reg and len(seeds) >= 6 else None
     # the week being played now (or next): the regular season's next week, then the earliest playoff week with a game left
