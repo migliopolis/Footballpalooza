@@ -1,7 +1,7 @@
 {
  "source": "NFL Mock Draft Database",
  "url": "https://www.nflmockdraftdatabase.com/mock-drafts/2027/consensus-mock-draft-2027",
- "asOf": "2026-12-24",
+ "asOf": "2026-12-25",
  "note": "Projected NFL landing spot per rookie. consensus = the team at his pick in the 1-week consensus mock (round 1); recent = the team holding his median pick in mocks from the last two weeks (Tankathon order); most = the team he is most often mocked to.",
  "players": {
   "Jeremiah Smith": {
@@ -20,7 +20,7 @@
   },
   "Charlie Becker": {
    "team": "TB",
-   "pick": 12,
+   "pick": 11,
    "basis": "consensus",
    "mocks": 25,
    "mostMocked": "TB"
@@ -55,28 +55,21 @@
   },
   "CJ Carr": {
    "team": "NYJ",
-   "pick": 4,
+   "pick": 5,
    "basis": "consensus",
    "mocks": 25,
    "mostMocked": "NYJ"
   },
-  "KJ Duff": {
+  "Cam Coleman": {
    "team": "BUF",
    "pick": 31,
    "basis": "recent",
    "mocks": 7,
-   "mostMocked": "KC"
-  },
-  "Cam Coleman": {
-   "team": "TEN",
-   "pick": 30,
-   "basis": "recent",
-   "mocks": 8,
    "mostMocked": "LV"
   },
   "Nick Marsh": {
-   "team": "KC",
-   "pick": 23,
+   "team": "WSH",
+   "pick": 15,
    "basis": "consensus",
    "mocks": 25,
    "mostMocked": "SEA"
@@ -92,21 +85,21 @@
    "team": "SEA",
    "pick": 24,
    "basis": "recent",
-   "mocks": 7,
+   "mocks": 5,
    "mostMocked": "CLE"
   },
   "Arch Manning": {
    "team": "PIT",
    "pick": 21,
    "basis": "consensus",
-   "mocks": 22,
+   "mocks": 19,
    "mostMocked": "ARI"
   },
   "Trey'Dez Green": {
-   "team": "CAR",
-   "pick": 19,
-   "basis": "consensus",
-   "mocks": 24,
+   "team": "PHI",
+   "pick": 26,
+   "basis": "recent",
+   "mocks": 22,
    "mostMocked": "DEN"
   },
   "Ryan Wingo": {
@@ -152,10 +145,10 @@
    "mostMocked": "KC"
   },
   "Trinidad Chambliss": {
-   "team": "SEA",
-   "pick": 24,
+   "team": "KC",
+   "pick": 23,
    "basis": "recent",
-   "mocks": 9,
+   "mocks": 7,
    "mostMocked": "CLE"
   },
   "Wyatt Young": {
@@ -173,9 +166,9 @@
    "mostMocked": "LAR"
   },
   "Reed Harris": {
-   "team": "SEA",
-   "pick": 24,
-   "basis": "consensus",
+   "team": "NYG",
+   "pick": 22,
+   "basis": "recent",
    "mocks": 25,
    "mostMocked": "KC"
   },
@@ -246,7 +239,7 @@
    "team": "CLE",
    "pick": null,
    "basis": "most",
-   "mocks": 2,
+   "mocks": 0,
    "mostMocked": "CLE"
   },
   "Carlos Hernandez": {

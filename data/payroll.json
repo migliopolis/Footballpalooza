@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-24T22:11:40+00:00",
+ "generated": "2026-12-25T17:10:29+00:00",
  "first": 2019,
  "current": 2026,
  "totals": {
   "paid": 17987,
   "contracts": 1685,
   "players": 603,
-  "excludedWaivers": 221,
-  "excludedDollars": 1386,
+  "excludedWaivers": 220,
+  "excludedDollars": 1380,
   "biggest": {
    "id": "13604",
    "name": "Saquon Barkley",
