@@ -1,5 +1,5 @@
 ---
-title: "Semifinals: The press box picks"
+title: Semifinals: The press box picks
 kicker: Playoff preview
 author: sal
 season: 2026

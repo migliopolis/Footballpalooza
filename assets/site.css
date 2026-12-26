@@ -2949,7 +2949,7 @@ body{padding-bottom:max(env(safe-area-inset-bottom,0px),var(--tkb-h,0px))}
 .vl-cs > span:not(.vl-vs){border-left:4px solid var(--pc);padding-left:6px}
 .vl-vs{color:var(--muted);font-weight:700;font-size:.8rem}
 .vl-sel{font:600 .85rem var(--body);padding:5px 8px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--fg)}
-.vl-two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.vl-two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:10px}   /* side by side only when the card has room (two-across matchup grids, foldables) */
 @media (max-width:640px){.vl-two{grid-template-columns:1fr}}
 .vl-ls{list-style:none;margin:0;padding:0;border-top:3px solid var(--pc)}
 .vl-ls li{display:flex;align-items:center;gap:8px;padding:5px 2px;border-bottom:1px solid color-mix(in srgb,var(--line) 60%,transparent);font-size:.84rem}
