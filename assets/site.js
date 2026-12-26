@@ -3,7 +3,7 @@
 (() => {
   // Site version shown in the header. Add 0.0001 with every push Paul approves (see claude/github-push-setup.md),
   // and update the matching ?v= stamps on the script and stylesheet links in index.html so phones fetch fresh files.
-  const VERSION = '0.0353';
+  const VERSION = '0.0354';
   window.FBP = Object.assign(window.FBP || {}, { version: VERSION });
   // Share button in the header: the phone's own share sheet (Web Share API) for the page you're on;
   // where there's no share sheet (most desktop browsers), copy the link instead
@@ -1243,12 +1243,22 @@ window.FBP = Object.assign(window.FBP || {}, { champChip: id => champChip(id), c
   // Keep the bottom ticker on the bottom edge of what's actually on screen. iOS can leave a fixed bar stranded where the
   // old screen's bottom was after the page changes size (unfolding or folding an iPhone Duo, rotating), with a gap
   // under it; the visual viewport knows where the real bottom is, so nudge the bar there (not while pinch-zoomed).
+  // It's placed from the top of the visible area (its height measured), so a stale window height can't throw it off.
+  const tkDbg = /[?&]ticker=debug/.test(location.search);
   function pinBottomTicker() {
     const bot = document.getElementById('ticker-bot'), vv = window.visualViewport;
     if (!bot || !vv) return;
-    const gap = vv.scale > 1.05 ? 0 : Math.round(window.innerHeight - (vv.height + vv.offsetTop));
-    bot.style.transform = Math.abs(gap) > 1 ? `translateY(${-gap}px)` : '';
+    if (vv.scale > 1.05) { bot.style.top = ''; bot.style.bottom = ''; }
+    else { bot.style.bottom = 'auto'; bot.style.top = Math.round(vv.offsetTop + vv.height - bot.offsetHeight) + 'px'; }
+    bot.style.transform = '';
+    if (tkDbg) {   // ?ticker=debug: show the numbers iOS reports, to chase a bar that won't stay down
+      let d = document.getElementById('tk-dbg');
+      if (!d) { d = document.createElement('div'); d.id = 'tk-dbg'; d.style.cssText = 'position:fixed;left:8px;top:8px;z-index:99;background:#000c;color:#fff;font:12px/1.35 monospace;padding:6px 8px;border-radius:6px;white-space:pre;pointer-events:none'; document.body.appendChild(d); }
+      const r = bot.getBoundingClientRect();
+      d.textContent = `inner ${innerWidth}x${innerHeight}  client ${document.documentElement.clientWidth}x${document.documentElement.clientHeight}\nvv ${Math.round(vv.width)}x${Math.round(vv.height)} top ${Math.round(vv.offsetTop)} scale ${vv.scale.toFixed(2)}\nscreen ${screen.width}x${screen.height}  dpr ${devicePixelRatio}\nticker top ${Math.round(r.top)} bottom ${Math.round(r.bottom)} h ${bot.offsetHeight}  scrollY ${Math.round(scrollY)}`;
+    }
   }
+  setInterval(() => { if (document.visibilityState === 'visible') pinBottomTicker(); }, 1000);   // a cheap safety net
   if (window.visualViewport) {
     visualViewport.addEventListener('resize', pinBottomTicker);
     visualViewport.addEventListener('scroll', pinBottomTicker);
