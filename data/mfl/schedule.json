@@ -1477,13 +1477,13 @@
         "id": "0004",
         "isHome": "0",
         "result": "T",
-        "spread": "-2.3"
+        "spread": "-15.4"
        },
        {
         "id": "0010",
         "isHome": "1",
         "result": "T",
-        "spread": "2.3"
+        "spread": "15.4"
        }
       ]
      }
