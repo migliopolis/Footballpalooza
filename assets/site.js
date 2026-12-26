@@ -3,7 +3,7 @@
 (() => {
   // Site version shown in the header. Add 0.0001 with every push Paul approves (see claude/github-push-setup.md),
   // and update the matching ?v= stamps on the script and stylesheet links in index.html so phones fetch fresh files.
-  const VERSION = '0.0352';
+  const VERSION = '0.0353';
   window.FBP = Object.assign(window.FBP || {}, { version: VERSION });
   // Share button in the header: the phone's own share sheet (Web Share API) for the page you're on;
   // where there's no share sheet (most desktop browsers), copy the link instead
@@ -1240,6 +1240,27 @@ window.FBP = Object.assign(window.FBP || {}, { champChip: id => champChip(id), c
     if (!tkRaf) tkRaf = requestAnimationFrame(tkFrame);
     window.dispatchEvent(new Event('resize'));   // the pinned header changed height
   }
+  // Keep the bottom ticker on the bottom edge of what's actually on screen. iOS can leave a fixed bar stranded where the
+  // old screen's bottom was after the page changes size (unfolding or folding an iPhone Duo, rotating), with a gap
+  // under it; the visual viewport knows where the real bottom is, so nudge the bar there (not while pinch-zoomed).
+  function pinBottomTicker() {
+    const bot = document.getElementById('ticker-bot'), vv = window.visualViewport;
+    if (!bot || !vv) return;
+    const gap = vv.scale > 1.05 ? 0 : Math.round(window.innerHeight - (vv.height + vv.offsetTop));
+    bot.style.transform = Math.abs(gap) > 1 ? `translateY(${-gap}px)` : '';
+  }
+  if (window.visualViewport) {
+    visualViewport.addEventListener('resize', pinBottomTicker);
+    visualViewport.addEventListener('scroll', pinBottomTicker);
+  }
+  window.addEventListener('orientationchange', () => {
+    // make iOS lay the fixed bar out again for the new screen, then pin it (twice: the size settles late)
+    const bot = document.getElementById('ticker-bot');
+    if (bot) { bot.style.display = 'none'; void bot.offsetHeight; bot.style.display = ''; }
+    setTimeout(pinBottomTicker, 120); setTimeout(pinBottomTicker, 600);
+  });
+  window.addEventListener('resize', () => setTimeout(pinBottomTicker, 60));
+
   // new live numbers from the scoreboard's feed: redraw the ticker (Game Day sections)
   window.addEventListener('fbp-live', () => { if (state.ticker) ticker();
     const pb = document.querySelector('.po-band'); if (pb && state.now) { const h = playoffBand(); if (h) pb.outerHTML = h; } });   // front-page playoff scores
