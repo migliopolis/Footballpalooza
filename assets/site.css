@@ -3782,3 +3782,7 @@ html.lb-open{overflow:hidden}
 @keyframes po-pulse{50%{opacity:.25}}
 @media (prefers-reduced-motion:reduce){.po-st.on::before{animation:none}}
 .po-g:has(.po-st){grid-template-columns:minmax(0,1fr) 54px minmax(0,1fr)}
+/* narrow scoreboard cards (the iPhone Duo's outer screen loses its side strip to the camera, small phones): drop the
+   win-chance numbers beside the bar (the bar and its tooltip still show them) so the projections don't run into it */
+.lv-sum{container-type:inline-size}
+@container (max-width:390px){.lv-wp b{display:none}.lv-tug{width:64px}.lv-sum{gap:3px 5px}}
