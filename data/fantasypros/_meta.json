@@ -1,5 +1,5 @@
 {
- "run": "2026-12-26T21:05:30+00:00",
+ "run": "2026-12-27T17:09:02+00:00",
  "results": {
   "players": {
    "ok": true,
@@ -9,7 +9,7 @@
    "ok": true,
    "players": 439,
    "matched": 438,
-   "updated": "2026-12-25"
+   "updated": "2026-12-26"
   },
   "ros-ecr": {
    "ok": true,

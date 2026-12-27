@@ -1,7 +1,7 @@
 {
  "source": "NFL Mock Draft Database",
  "url": "https://www.nflmockdraftdatabase.com/mock-drafts/2027/consensus-mock-draft-2027",
- "asOf": "2026-12-26",
+ "asOf": "2026-12-27",
  "note": "Projected NFL landing spot per rookie. consensus = the team at his pick in the 1-week consensus mock (round 1); recent = the team holding his median pick in mocks from the last two weeks (Tankathon order); most = the team he is most often mocked to.",
  "players": {
   "Jeremiah Smith": {
@@ -43,7 +43,7 @@
    "team": "ATL",
    "pick": 8,
    "basis": "consensus",
-   "mocks": 24,
+   "mocks": 25,
    "mostMocked": "CLE"
   },
   "Kewan Lacy": {
@@ -55,7 +55,7 @@
   },
   "CJ Carr": {
    "team": "NYJ",
-   "pick": 5,
+   "pick": 4,
    "basis": "consensus",
    "mocks": 25,
    "mostMocked": "NYJ"
@@ -65,13 +65,13 @@
    "pick": 31,
    "basis": "recent",
    "mocks": 7,
-   "mostMocked": "KC"
+   "mostMocked": "LV"
   },
   "Cam Coleman": {
-   "team": "DET",
-   "pick": 28,
+   "team": "SEA",
+   "pick": 24,
    "basis": "recent",
-   "mocks": 8,
+   "mocks": 7,
    "mostMocked": "LV"
   },
   "Nick Marsh": {
@@ -89,23 +89,23 @@
    "mostMocked": "PHI"
   },
   "Dante Moore": {
-   "team": "SEA",
-   "pick": 24,
-   "basis": "recent",
-   "mocks": 5,
+   "team": "CLE",
+   "pick": null,
+   "basis": "most",
+   "mocks": 3,
    "mostMocked": "CLE"
   },
   "Arch Manning": {
    "team": "PIT",
    "pick": 21,
    "basis": "consensus",
-   "mocks": 22,
+   "mocks": 20,
    "mostMocked": "ARI"
   },
   "Trey'Dez Green": {
-   "team": "KC",
-   "pick": 23,
-   "basis": "consensus",
+   "team": "CIN",
+   "pick": 25,
+   "basis": "recent",
    "mocks": 24,
    "mostMocked": "DEN"
   },
@@ -127,7 +127,7 @@
    "team": "DEN",
    "pick": 29,
    "basis": "consensus",
-   "mocks": 14,
+   "mocks": 13,
    "mostMocked": "DEN"
   },
   "Deuce Alexander": {
@@ -153,7 +153,7 @@
   },
   "Trinidad Chambliss": {
    "team": "MIN",
-   "pick": 27,
+   "pick": 26,
    "basis": "consensus",
    "mocks": 10,
    "mostMocked": "CLE"
@@ -173,8 +173,8 @@
    "mostMocked": "LAR"
   },
   "Reed Harris": {
-   "team": "SEA",
-   "pick": 24,
+   "team": "KC",
+   "pick": 23,
    "basis": "consensus",
    "mocks": 25,
    "mostMocked": "KC"
@@ -194,11 +194,11 @@
    "mostMocked": "ARI"
   },
   "Isaac Brown": {
-   "team": "HOU",
+   "team": "PHI",
    "pick": null,
    "basis": "most",
    "mocks": 0,
-   "mostMocked": "HOU"
+   "mostMocked": "PHI"
   },
   "DJ Vonnahme": {
    "team": "KC",
@@ -299,11 +299,11 @@
    "mostMocked": "BUF"
   },
   "Byrum Brown": {
-   "team": "MIN",
+   "team": "PHI",
    "pick": null,
    "basis": "most",
    "mocks": 0,
-   "mostMocked": "MIN"
+   "mostMocked": "PHI"
   },
   "Wayshawn Parker": {
    "team": "PHI",
@@ -334,11 +334,11 @@
    "mostMocked": "PIT"
   },
   "Brendan Sorsby": {
-   "team": "IND",
+   "team": "CLE",
    "pick": null,
    "basis": "most",
    "mocks": 0,
-   "mostMocked": "IND"
+   "mostMocked": "CLE"
   }
  }
 }
