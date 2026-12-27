@@ -1765,15 +1765,6 @@
     "player": [
      {
       "contractInfo": "",
-      "contractStatus": "1.01 2023",
-      "contractYear": "4/5",
-      "drafted": "Draft 1.01 $45 (2023)",
-      "id": "16161",
-      "salary": "63",
-      "status": "ROSTER"
-     },
-     {
-      "contractInfo": "",
       "contractStatus": "1.04 2023",
       "contractYear": "4/6",
       "drafted": "Draft 1.04 $25 (2023)",
@@ -1941,6 +1932,15 @@
       "drafted": "BB $0",
       "id": "17171",
       "salary": "",
+      "status": "INJURED_RESERVE"
+     },
+     {
+      "contractInfo": "",
+      "contractStatus": "1.01 2023",
+      "contractYear": "4/5",
+      "drafted": "Draft 1.01 $45 (2023)",
+      "id": "16161",
+      "salary": "63",
       "status": "INJURED_RESERVE"
      },
      {

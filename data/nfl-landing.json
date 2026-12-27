@@ -19,9 +19,9 @@
    "mostMocked": "MIN"
   },
   "Charlie Becker": {
-   "team": "TB",
-   "pick": 11,
-   "basis": "consensus",
+   "team": "HOU",
+   "pick": 12,
+   "basis": "recent",
    "mocks": 25,
    "mostMocked": "TB"
   },
@@ -40,9 +40,9 @@
    "mostMocked": "HOU"
   },
   "Darian Mensah": {
-   "team": "ATL",
+   "team": "NO",
    "pick": 8,
-   "basis": "consensus",
+   "basis": "recent",
    "mocks": 25,
    "mostMocked": "CLE"
   },
@@ -75,9 +75,9 @@
    "mostMocked": "LV"
   },
   "Nick Marsh": {
-   "team": "LV",
-   "pick": 12,
-   "basis": "consensus",
+   "team": "KC",
+   "pick": 23,
+   "basis": "recent",
    "mocks": 25,
    "mostMocked": "SEA"
   },
@@ -96,9 +96,9 @@
    "mostMocked": "CLE"
   },
   "Arch Manning": {
-   "team": "PIT",
+   "team": "CAR",
    "pick": 21,
-   "basis": "consensus",
+   "basis": "recent",
    "mocks": 20,
    "mostMocked": "ARI"
   },
@@ -187,9 +187,9 @@
    "mostMocked": "JAX"
   },
   "Austin Simmons": {
-   "team": "ARI",
+   "team": "ATL",
    "pick": 7,
-   "basis": "consensus",
+   "basis": "recent",
    "mocks": 25,
    "mostMocked": "ARI"
   },
