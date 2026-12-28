@@ -1,12 +1,12 @@
 {
  "source": "NFL Mock Draft Database",
  "url": "https://www.nflmockdraftdatabase.com/mock-drafts/2027/consensus-mock-draft-2027",
- "asOf": "2026-12-27",
+ "asOf": "2026-12-28",
  "note": "Projected NFL landing spot per rookie. consensus = the team at his pick in the 1-week consensus mock (round 1); recent = the team holding his median pick in mocks from the last two weeks (Tankathon order); most = the team he is most often mocked to.",
  "players": {
   "Jeremiah Smith": {
    "team": "LAC",
-   "pick": 2,
+   "pick": 3,
    "basis": "consensus",
    "mocks": 25,
    "mostMocked": "LAC"
@@ -19,9 +19,9 @@
    "mostMocked": "MIN"
   },
   "Charlie Becker": {
-   "team": "HOU",
+   "team": "TB",
    "pick": 12,
-   "basis": "recent",
+   "basis": "consensus",
    "mocks": 25,
    "mostMocked": "TB"
   },
@@ -40,9 +40,9 @@
    "mostMocked": "HOU"
   },
   "Darian Mensah": {
-   "team": "NO",
-   "pick": 8,
-   "basis": "recent",
+   "team": "ATL",
+   "pick": 7,
+   "basis": "consensus",
    "mocks": 25,
    "mostMocked": "CLE"
   },
@@ -61,23 +61,23 @@
    "mostMocked": "NYJ"
   },
   "KJ Duff": {
-   "team": "BUF",
-   "pick": 31,
-   "basis": "recent",
-   "mocks": 7,
+   "team": "SEA",
+   "pick": 24,
+   "basis": "consensus",
+   "mocks": 6,
    "mostMocked": "LV"
   },
   "Cam Coleman": {
-   "team": "SEA",
-   "pick": 24,
+   "team": "DET",
+   "pick": 28,
    "basis": "recent",
-   "mocks": 7,
+   "mocks": 6,
    "mostMocked": "LV"
   },
   "Nick Marsh": {
-   "team": "KC",
-   "pick": 23,
-   "basis": "recent",
+   "team": "LV",
+   "pick": 13,
+   "basis": "consensus",
    "mocks": 25,
    "mostMocked": "SEA"
   },
@@ -92,14 +92,14 @@
    "team": "CLE",
    "pick": null,
    "basis": "most",
-   "mocks": 3,
+   "mocks": 2,
    "mostMocked": "CLE"
   },
   "Arch Manning": {
    "team": "CAR",
    "pick": 21,
    "basis": "recent",
-   "mocks": 20,
+   "mocks": 19,
    "mostMocked": "ARI"
   },
   "Trey'Dez Green": {
@@ -145,10 +145,10 @@
    "mostMocked": "DEN"
   },
   "Ryan Coleman-Williams": {
-   "team": "TEN",
-   "pick": 30,
-   "basis": "recent",
-   "mocks": 5,
+   "team": "KC",
+   "pick": null,
+   "basis": "most",
+   "mocks": 4,
    "mostMocked": "KC"
   },
   "Trinidad Chambliss": {
@@ -187,9 +187,9 @@
    "mostMocked": "JAX"
   },
   "Austin Simmons": {
-   "team": "ATL",
-   "pick": 7,
-   "basis": "recent",
+   "team": "ARI",
+   "pick": 6,
+   "basis": "consensus",
    "mocks": 25,
    "mostMocked": "ARI"
   },
