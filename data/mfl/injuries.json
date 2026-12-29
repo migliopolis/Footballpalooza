@@ -1,6 +1,6 @@
 {
  "encoding": "utf-8",
- "fetched": "2026-12-29T06:16:17+00:00",
+ "fetched": "2026-12-29T17:46:07+00:00",
  "injuries": {
   "injury": [
    {
@@ -191,9 +191,9 @@
    },
    {
     "details": "Shoulder",
-    "exp_return": "Jan 2, 2027",
+    "exp_return": "Feb 15, 2027",
     "id": "13296",
-    "status": "Questionable"
+    "status": "IR"
    },
    {
     "details": "Calf",
@@ -769,7 +769,7 @@
     "details": "Knee",
     "exp_return": "Jan 3, 2027",
     "id": "14974",
-    "status": "Out"
+    "status": "Questionable"
    },
    {
     "details": "Knee",
@@ -907,7 +907,7 @@
     "details": "Shoulder",
     "exp_return": "Jan 3, 2027",
     "id": "15394",
-    "status": "Out"
+    "status": "Questionable"
    },
    {
     "details": "Hamstring",
@@ -1003,13 +1003,13 @@
     "details": "Ankle",
     "exp_return": "Jan 3, 2027",
     "id": "15749",
-    "status": "Out"
+    "status": "Questionable"
    },
    {
     "details": "Concussion",
     "exp_return": "Jan 3, 2027",
     "id": "15751",
-    "status": "Out"
+    "status": "Questionable"
    },
    {
     "details": "Quadriceps",
@@ -1342,6 +1342,12 @@
     "status": "Questionable"
    },
    {
+    "details": "Hip",
+    "exp_return": "Jan 3, 2027",
+    "id": "16162",
+    "status": "Questionable"
+   },
+   {
     "details": "Knee",
     "exp_return": "Jan 3, 2027",
     "id": "16165",
@@ -1459,7 +1465,7 @@
     "details": "Concussion",
     "exp_return": "Jan 3, 2027",
     "id": "16244",
-    "status": "Out"
+    "status": "Questionable"
    },
    {
     "details": "Elbow",
@@ -1471,7 +1477,7 @@
     "details": "Concussion",
     "exp_return": "Jan 3, 2027",
     "id": "16255",
-    "status": "Out"
+    "status": "Questionable"
    },
    {
     "details": "Knee - ACL",
@@ -1547,7 +1553,7 @@
    },
    {
     "details": "Finger",
-    "exp_return": "Dec 28, 2026",
+    "exp_return": "Jan 3, 2027",
     "id": "16302",
     "status": "Questionable"
    },
@@ -1624,12 +1630,6 @@
     "status": "Out"
    },
    {
-    "details": "Coach's Decision",
-    "exp_return": "Jan 3, 2027",
-    "id": "16516",
-    "status": "Out"
-   },
-   {
     "details": "Chest",
     "exp_return": "Jan 3, 2027",
     "id": "16520",
@@ -1654,10 +1654,10 @@
     "status": "IR"
    },
    {
-    "details": "Hand",
+    "details": "Thumb",
     "exp_return": "Jan 3, 2027",
     "id": "16584",
-    "status": "Questionable"
+    "status": "Doubtful"
    },
    {
     "details": "Ankle",
@@ -1768,10 +1768,10 @@
     "status": "Questionable"
    },
    {
-    "details": "Knee",
-    "exp_return": "Jan 3, 2027",
+    "details": "Knee - ACL",
+    "exp_return": "Feb 15, 2027",
     "id": "16664",
-    "status": "Doubtful"
+    "status": "Out"
    },
    {
     "details": "Personal",
@@ -1808,12 +1808,6 @@
     "exp_return": "Feb 15, 2027",
     "id": "16696",
     "status": "IR"
-   },
-   {
-    "details": "Coach's Decision",
-    "exp_return": "Jan 3, 2027",
-    "id": "16701",
-    "status": "Out"
    },
    {
     "details": "Ankle",
@@ -2176,12 +2170,6 @@
     "status": "Questionable"
    },
    {
-    "details": "Coach's Decision",
-    "exp_return": "Jan 3, 2027",
-    "id": "17157",
-    "status": "Out"
-   },
-   {
     "details": "Hamstring",
     "exp_return": "Jan 3, 2027",
     "id": "17159",
@@ -2318,12 +2306,6 @@
     "exp_return": "Jan 2, 2027",
     "id": "17239",
     "status": "Questionable"
-   },
-   {
-    "details": "Coach's Decision",
-    "exp_return": "Jan 3, 2027",
-    "id": "17243",
-    "status": "Out"
    },
    {
     "details": "Foot",
@@ -2614,12 +2596,6 @@
     "status": "IR"
    },
    {
-    "details": "Coach's Decision",
-    "exp_return": "Jan 3, 2027",
-    "id": "17639",
-    "status": "Out"
-   },
-   {
     "details": "Knee - ACL",
     "exp_return": "Feb 15, 2027",
     "id": "17647",
@@ -2722,12 +2698,6 @@
     "status": "Out"
    },
    {
-    "details": "Coach's Decision",
-    "exp_return": "Jan 3, 2027",
-    "id": "17736",
-    "status": "Out"
-   },
-   {
     "details": "Undisclosed",
     "exp_return": "Jan 10, 2027",
     "id": "17738",
@@ -2806,7 +2776,7 @@
     "status": "Questionable"
    }
   ],
-  "timestamp": "1798519624",
+  "timestamp": "1798563665",
   "week": "17"
  },
  "version": "1.0"
