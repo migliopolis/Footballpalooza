@@ -1,5 +1,5 @@
 {
- "run": "2026-12-29T06:19:45+00:00",
+ "run": "2026-12-29T14:08:53+00:00",
  "results": {
   "players": {
    "ok": true,
@@ -7,9 +7,9 @@
   },
   "dynasty-ecr": {
    "ok": true,
-   "players": 439,
-   "matched": 438,
-   "updated": "2026-12-27"
+   "players": 463,
+   "matched": 462,
+   "updated": "2026-12-29"
   },
   "ros-ecr": {
    "ok": true,

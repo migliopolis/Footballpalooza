@@ -61,16 +61,16 @@
    "mostMocked": "NYJ"
   },
   "KJ Duff": {
-   "team": "SEA",
-   "pick": 24,
-   "basis": "consensus",
+   "team": "DET",
+   "pick": 28,
+   "basis": "recent",
    "mocks": 6,
    "mostMocked": "LV"
   },
   "Cam Coleman": {
    "team": "SEA",
    "pick": 24,
-   "basis": "recent",
+   "basis": "consensus",
    "mocks": 5,
    "mostMocked": "LV"
   },
@@ -96,9 +96,9 @@
    "mostMocked": "CLE"
   },
   "Arch Manning": {
-   "team": "PIT",
-   "pick": 21,
-   "basis": "recent",
+   "team": "CLE",
+   "pick": 17,
+   "basis": "consensus",
    "mocks": 19,
    "mostMocked": "ARI"
   },
