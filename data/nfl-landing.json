@@ -1,7 +1,7 @@
 {
  "source": "NFL Mock Draft Database",
  "url": "https://www.nflmockdraftdatabase.com/mock-drafts/2027/consensus-mock-draft-2027",
- "asOf": "2026-12-28",
+ "asOf": "2026-12-29",
  "note": "Projected NFL landing spot per rookie. consensus = the team at his pick in the 1-week consensus mock (round 1); recent = the team holding his median pick in mocks from the last two weeks (Tankathon order); most = the team he is most often mocked to.",
  "players": {
   "Jeremiah Smith": {
@@ -68,10 +68,10 @@
    "mostMocked": "LV"
   },
   "Cam Coleman": {
-   "team": "DET",
-   "pick": 28,
+   "team": "SEA",
+   "pick": 24,
    "basis": "recent",
-   "mocks": 6,
+   "mocks": 5,
    "mostMocked": "LV"
   },
   "Nick Marsh": {
@@ -92,7 +92,7 @@
    "team": "CLE",
    "pick": null,
    "basis": "most",
-   "mocks": 2,
+   "mocks": 0,
    "mostMocked": "CLE"
   },
   "Arch Manning": {
@@ -127,7 +127,7 @@
    "team": "DEN",
    "pick": 29,
    "basis": "consensus",
-   "mocks": 13,
+   "mocks": 14,
    "mostMocked": "DEN"
   },
   "Deuce Alexander": {
@@ -145,10 +145,10 @@
    "mostMocked": "DEN"
   },
   "Ryan Coleman-Williams": {
-   "team": "KC",
-   "pick": null,
-   "basis": "most",
-   "mocks": 4,
+   "team": "TEN",
+   "pick": 30,
+   "basis": "recent",
+   "mocks": 5,
    "mostMocked": "KC"
   },
   "Trinidad Chambliss": {
@@ -191,14 +191,14 @@
    "pick": 6,
    "basis": "consensus",
    "mocks": 25,
-   "mostMocked": "ARI"
+   "mostMocked": "NYJ"
   },
   "Isaac Brown": {
-   "team": "PHI",
+   "team": "JAX",
    "pick": null,
    "basis": "most",
    "mocks": 0,
-   "mostMocked": "PHI"
+   "mostMocked": "JAX"
   },
   "DJ Vonnahme": {
    "team": "KC",
@@ -334,11 +334,11 @@
    "mostMocked": "PIT"
   },
   "Brendan Sorsby": {
-   "team": "CLE",
+   "team": "IND",
    "pick": null,
    "basis": "most",
    "mocks": 0,
-   "mostMocked": "CLE"
+   "mostMocked": "IND"
   }
  }
 }

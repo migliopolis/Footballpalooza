@@ -144,6 +144,15 @@
  "unmatched": [],
  "staleId": [
   {
+   "mfl": "17548",
+   "mflName": "Justin Joly",
+   "pos": "TE",
+   "team": "MIA",
+   "fbp": "0007",
+   "espn": "4912052",
+   "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
+  },
+  {
    "mfl": "12801",
    "mflName": "Tyreek Hill",
    "pos": "WR",
@@ -1548,6 +1557,15 @@
    "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
   },
   {
+   "mfl": "17833",
+   "mflName": "Jacob De Jesus",
+   "pos": "WR",
+   "team": "SEA",
+   "fbp": null,
+   "espn": "5155179",
+   "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
+  },
+  {
    "mfl": "17416",
    "mflName": "Jacoby Jones",
    "pos": "WR",
@@ -1581,15 +1599,6 @@
    "team": "FA",
    "fbp": null,
    "espn": "4430681",
-   "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
-  },
-  {
-   "mfl": "14860",
-   "mflName": "Jauan Jennings",
-   "pos": "WR",
-   "team": "FA",
-   "fbp": null,
-   "espn": "3886598",
    "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
   },
   {
