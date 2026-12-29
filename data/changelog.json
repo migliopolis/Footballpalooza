@@ -2,6 +2,16 @@
   "note": "Settings > Change log. One entry for every five site versions (66-70, 71-75, ...), newest first.",
   "entries": [
     {
+      "from": "0.0351",
+      "to": "0.0355",
+      "dates": "Dec 23–28, 2026",
+      "items": [
+        "Matchups lineups and Scoreboard cards fit narrow screens, including foldable phones open or closed.",
+        "The bottom ticker stays pinned to the bottom of the visible screen after folding or rotating the phone.",
+        "Scoreboard Shade and Thanksgiving leave Beta."
+      ]
+    },
+    {
       "from": "0.0346",
       "to": "0.0350",
       "dates": "Dec 16–22, 2026",
