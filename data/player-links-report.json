@@ -5,8 +5,8 @@
   "spellingFixed": 52,
   "name": 12,
   "unmatched": 3,
-  "rosteredLinked": 263,
-  "rosteredTotal": 263
+  "rosteredLinked": 264,
+  "rosteredTotal": 264
  },
  "mismatch": [],
  "byName": [
@@ -18,6 +18,16 @@
    "fbp": "0009",
    "espn": "3916148",
    "espnName": "Tony Pollard",
+   "how": "name"
+  },
+  {
+   "mfl": "14871",
+   "mflName": "Colby Parkinson",
+   "pos": "TE",
+   "team": "LAR",
+   "fbp": "0001",
+   "espn": "4242557",
+   "espnName": "Colby Parkinson",
    "how": "name"
   },
   {
@@ -68,16 +78,6 @@
    "fbp": null,
    "espn": "4035020",
    "espnName": "Charlie Woerner",
-   "how": "name"
-  },
-  {
-   "mfl": "14871",
-   "mflName": "Colby Parkinson",
-   "pos": "TE",
-   "team": "LAR",
-   "fbp": null,
-   "espn": "4242557",
-   "espnName": "Colby Parkinson",
    "how": "name"
   },
   {
@@ -380,7 +380,7 @@
    "mfl": "16864",
    "mflName": "Carlos Washington",
    "pos": "RB",
-   "team": "MIA",
+   "team": "FA",
    "fbp": null,
    "espn": "4248425",
    "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"

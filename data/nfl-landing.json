@@ -1,12 +1,12 @@
 {
  "source": "NFL Mock Draft Database",
  "url": "https://www.nflmockdraftdatabase.com/mock-drafts/2027/consensus-mock-draft-2027",
- "asOf": "2026-12-29",
+ "asOf": "2026-12-30",
  "note": "Projected NFL landing spot per rookie. consensus = the team at his pick in the 1-week consensus mock (round 1); recent = the team holding his median pick in mocks from the last two weeks (Tankathon order); most = the team he is most often mocked to.",
  "players": {
   "Jeremiah Smith": {
-   "team": "LAC",
-   "pick": 3,
+   "team": "TEN",
+   "pick": 2,
    "basis": "consensus",
    "mocks": 25,
    "mostMocked": "LAC"
@@ -68,15 +68,15 @@
    "mostMocked": "LV"
   },
   "Cam Coleman": {
-   "team": "SEA",
-   "pick": 24,
-   "basis": "consensus",
-   "mocks": 5,
+   "team": "DET",
+   "pick": 28,
+   "basis": "recent",
+   "mocks": 6,
    "mostMocked": "LV"
   },
   "Nick Marsh": {
-   "team": "LV",
-   "pick": 13,
+   "team": "NYG",
+   "pick": 20,
    "basis": "consensus",
    "mocks": 25,
    "mostMocked": "SEA"
@@ -96,15 +96,15 @@
    "mostMocked": "CLE"
   },
   "Arch Manning": {
-   "team": "CLE",
-   "pick": 17,
+   "team": "PIT",
+   "pick": 21,
    "basis": "consensus",
-   "mocks": 19,
+   "mocks": 20,
    "mostMocked": "ARI"
   },
   "Trey'Dez Green": {
-   "team": "SEA",
-   "pick": 24,
+   "team": "CIN",
+   "pick": 25,
    "basis": "recent",
    "mocks": 24,
    "mostMocked": "DEN"
@@ -127,7 +127,7 @@
    "team": "DEN",
    "pick": 29,
    "basis": "consensus",
-   "mocks": 14,
+   "mocks": 15,
    "mostMocked": "DEN"
   },
   "Deuce Alexander": {
@@ -155,7 +155,7 @@
    "team": "MIN",
    "pick": 26,
    "basis": "consensus",
-   "mocks": 10,
+   "mocks": 9,
    "mostMocked": "CLE"
   },
   "Wyatt Young": {
@@ -194,11 +194,11 @@
    "mostMocked": "NYJ"
   },
   "Isaac Brown": {
-   "team": "JAX",
+   "team": "HOU",
    "pick": null,
    "basis": "most",
    "mocks": 0,
-   "mostMocked": "JAX"
+   "mostMocked": "HOU"
   },
   "DJ Vonnahme": {
    "team": "KC",

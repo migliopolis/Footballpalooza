@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-29T22:51:32+00:00",
+ "generated": "2026-12-30T19:40:51+00:00",
  "first": 2019,
  "current": 2026,
  "totals": {
-  "paid": 17987,
+  "paid": 17982,
   "contracts": 1685,
   "players": 603,
-  "excludedWaivers": 220,
-  "excludedDollars": 1380,
+  "excludedWaivers": 218,
+  "excludedDollars": 1372,
   "biggest": {
    "id": "13604",
    "name": "Saquon Barkley",
@@ -1261,13 +1261,13 @@
   },
   {
    "year": 2026,
-   "total": 2292,
+   "total": 2287,
    "contracts": 216,
    "share": {
-    "RB": 45.4,
-    "WR": 39.5,
+    "RB": 45.3,
+    "WR": 39.6,
     "TE": 6.1,
-    "QB": 7.6,
+    "QB": 7.7,
     "DEF": 1.4
    },
    "top": [
