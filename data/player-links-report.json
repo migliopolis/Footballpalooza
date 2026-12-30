@@ -1250,6 +1250,15 @@
    "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
   },
   {
+   "mfl": "15987",
+   "mflName": "Brandon Johnson",
+   "pos": "WR",
+   "team": "PIT",
+   "fbp": null,
+   "espn": "4035198",
+   "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
+  },
+  {
    "mfl": "16623",
    "mflName": "Brenden Rice",
    "pos": "WR",
@@ -1781,6 +1790,15 @@
    "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
   },
   {
+   "mfl": "16403",
+   "mflName": "Mitchell Tinsley",
+   "pos": "WR",
+   "team": "CIN",
+   "fbp": null,
+   "espn": "4690070",
+   "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
+  },
+  {
    "mfl": "12181",
    "mflName": "Nelson Agholor",
    "pos": "WR",
@@ -1904,6 +1922,15 @@
    "team": "NOS",
    "fbp": null,
    "espn": "4775196",
+   "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
+  },
+  {
+   "mfl": "17535",
+   "mflName": "Trebor Pena",
+   "pos": "WR",
+   "team": "JAC",
+   "fbp": null,
+   "espn": "4575862",
    "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
   },
   {

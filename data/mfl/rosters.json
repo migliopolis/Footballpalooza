@@ -1918,6 +1918,15 @@
      },
      {
       "contractInfo": "",
+      "contractStatus": "1.01 2023",
+      "contractYear": "4/5",
+      "drafted": "Draft 1.01 $45 (2023)",
+      "id": "16161",
+      "salary": "63",
+      "status": "ROSTER"
+     },
+     {
+      "contractInfo": "",
       "contractStatus": "",
       "contractYear": "",
       "drafted": "BB $4",
@@ -1932,15 +1941,6 @@
       "drafted": "BB $0",
       "id": "17171",
       "salary": "",
-      "status": "INJURED_RESERVE"
-     },
-     {
-      "contractInfo": "",
-      "contractStatus": "1.01 2023",
-      "contractYear": "4/5",
-      "drafted": "Draft 1.01 $45 (2023)",
-      "id": "16161",
-      "salary": "63",
       "status": "INJURED_RESERVE"
      },
      {

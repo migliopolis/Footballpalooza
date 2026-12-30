@@ -99,7 +99,7 @@
    "team": "PIT",
    "pick": 21,
    "basis": "consensus",
-   "mocks": 20,
+   "mocks": 21,
    "mostMocked": "ARI"
   },
   "Trey'Dez Green": {
@@ -127,7 +127,7 @@
    "team": "DEN",
    "pick": 29,
    "basis": "consensus",
-   "mocks": 15,
+   "mocks": 16,
    "mostMocked": "DEN"
   },
   "Deuce Alexander": {
@@ -148,14 +148,14 @@
    "team": "TEN",
    "pick": 30,
    "basis": "recent",
-   "mocks": 5,
+   "mocks": 6,
    "mostMocked": "KC"
   },
   "Trinidad Chambliss": {
    "team": "MIN",
    "pick": 26,
    "basis": "consensus",
-   "mocks": 9,
+   "mocks": 10,
    "mostMocked": "CLE"
   },
   "Wyatt Young": {
