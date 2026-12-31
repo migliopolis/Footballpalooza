@@ -1,6 +1,6 @@
 {
 "note": "ESPN college-football athlete and team ids for the rookie big board (photos, school logos, and the prospect box). Matched by name and school through ESPN search.",
-"updated": "2026-11-08",
+"updated": "2026-12-30",
 "players": {
 "Jeremiah Smith": {
 "id": "5079720",
@@ -205,6 +205,54 @@
 "Sam Leavitt": {
 "id": "5078810",
 "team": "99"
+},
+"Dylan Riley": {
+"id": "5146712",
+"team": "68"
+},
+"DeSean Bishop": {
+"id": "4921108",
+"team": "2633"
+},
+"Jamal Roberts": {
+"id": "4921116",
+"team": "142"
+},
+"Jackson Harris": {
+"id": "5114311",
+"team": "99"
+},
+"Eli Gillman": {
+"id": "5087687",
+"team": "149"
+},
+"Collin Dixon": {
+"id": "4923226",
+"team": "356"
+},
+"Wayne Knight": {
+"id": "4912342",
+"team": "26"
+},
+"Waymond Jordan": {
+"id": "5295318",
+"team": "30"
+},
+"Gio Lopez": {
+"id": "4920227",
+"team": "154"
+},
+"Lee Beebe Jr.": {
+"id": "5091725",
+"team": "84"
+},
+"Keyjuan Brown": {
+"id": "4923046",
+"team": "97"
+},
+"Easton Messer": {
+"id": "4914830",
+"team": "2226"
 }
 },
 "schools": {
@@ -241,6 +289,10 @@
 "Utah": "254",
 "Virginia Tech": "259",
 "Wake Forest": "154",
-"West Virginia": "277"
+"West Virginia": "277",
+"Boise State": "68",
+"Montana": "149",
+"UCLA": "26",
+"Florida Atlantic": "2226"
 }
 }

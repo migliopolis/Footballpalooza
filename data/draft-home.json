@@ -1,132 +1,152 @@
 {
   "note": "Rookie Draft > Draft Home: the class primer. Edit the summary and the profiles (comp: the NFL player comparison, compBy: who made it) here; ranks, positions, photos and schools come from the big board (rookie-pricer/mock-board.json) and data/rookies-espn.json.",
   "class": 2027,
-  "updated": "2026-12-07",
+  "updated": "2026-12-30",
   "hero": {
     "src": "assets/draft/draft-home-hero.jpg",
     "alt": "Jeremiah Smith in Ohio State's scarlet uniform, arms crossed in the end zone after a touchdown",
-    "caption": "Jeremiah Smith, Ohio State. The no-doubt 1.01."
+    "caption": "Jeremiah Smith, Ohio State. The 2026 Heisman winner."
   },
-  "headline": "A franchise receiver at the top, and a QB class right on time for superflex",
+  "headline": "A Heisman winner still deciding, and a QB class that's taking shape",
   "summary": [
-    "It starts with Ohio State's Jeremiah Smith, the clearest 1.01 in years. A 6-4 receiver who has produced since the day he got to campus, he's the one rookie in this class you'd take over any of them, in any format.",
-    "Then come the quarterbacks, and for us that's the headline. FBP goes superflex in 2027, so a starting QB can fill two lineup spots, and this class arrives at exactly the right time. Five quarterbacks sit in the top 14 of the board: Oklahoma State's Drew Mestemaker, Miami's Darian Mensah, Notre Dame's CJ Carr, Oregon's Dante Moore and Texas's Arch Manning, with Ole Miss's Trinidad Chambliss right behind. Several of them could go in the NFL's first round. Scouts have cooled a little on the group since the summer, when it was billed as historic, but the depth is real. Expect them to go early in our draft, maybe ahead of a back or receiver you'd have taken in a one-QB year.",
-    "Running back is solid at the top. Florida's Jadan Baugh is the best of the backs, and Missouri's Ahmad Hardy, Ole Miss's Kewan Lacy and Georgia's Nate Frazier give it depth, though Hardy and Lacy carry injury questions into the spring.",
-    "Behind Smith, the receivers are the deepest group in the class. Indiana's Charlie Becker leads the next tier, with Rutgers' KJ Duff, Texas's Cam Coleman and Indiana's Nick Marsh close behind, and useful names well into the second round.",
-    "Tight end is thin. LSU's Trey'Dez Green and Oregon's Jamari Johnson are the only early-round names."
+    "Ohio State's Jeremiah Smith won the Heisman on Dec. 12, and he's still the clearest 1.01 in years. The catch: he hasn't declared. He's said he hasn't decided whether to enter the draft, and Ohio State boosters are reportedly working on a deal to keep him. Nearly everyone still expects him to go pro, and the deadline for underclassmen is in mid-January.",
+    "The quarterbacks are still the headline for us, since FBP goes superflex in 2027, but the group has changed since the fall. Oklahoma State's Drew Mestemaker declared and now sits No. 1 on the NFL Mock Draft Database consensus big board, ahead of Smith. Missouri's Austin Simmons declared too and has jumped into the first round. Oregon's Dante Moore, South Carolina's LaNorris Sellers and Ohio State's Julian Sayin are going back to school. Notre Dame's CJ Carr, Miami's Darian Mensah and Texas's Arch Manning are still in the College Football Playoff and haven't decided. ESPN's Adam Schefter reported that the league isn't sure Mensah or Manning will come out.",
+    "Running back is still Florida's Jadan Baugh and then a drop. Ole Miss's Kewan Lacy is the next back on most boards. Missouri's Ahmad Hardy has fallen off several December boards, and Georgia's Nate Frazier is all over the place, from a late first in DLF's mock to 42nd at DraftSharks.",
+    "Behind Smith, the receivers are the deepest group in the class. Indiana's Charlie Becker declared and is the clear WR2, with Indiana's Nick Marsh, Arizona State's Reed Harris, LSU's Jackson Harris, Alabama's Ryan Coleman-Williams and Rutgers' KJ Duff next. Texas's Cam Coleman has slid out of the first round on most December boards.",
+    "Tight end is still thin. LSU's Trey'Dez Green declared, and Oregon's Jamari Johnson is the only other early-round name."
   ],
   "profiles": [
     {
       "name": "Jeremiah Smith",
-      "tag": "The no-doubt 1.01",
-      "text": "A 6-4, 223-pound receiver who has done everything since the day he arrived: 76 catches for 1,315 yards and 15 touchdowns as a freshman on a national title team, then 87 for 1,243 and 12 and a unanimous All-American nod in 2025. He finished the regular season with three touchdowns in a 45-0 rout of Michigan: 20 touchdown catches, a new Ohio State record and the Big Ten single-season touchdown record. He also holds the Big Ten's career records for receiving yards and touchdown catches. Hands, size, speed and route craft are all elite. Ohio State announced on Dec. 4 that it won't play in a bowl game, so his college career is effectively over.",
+      "tag": "Heisman winner, still deciding",
+      "text": "A 6-4, 223-pound receiver who has done everything since the day he arrived: a national title as a freshman, a unanimous All-American nod in 2025, and in 2026 the Heisman Trophy and the Walter Camp award. He finished with 94 catches for 1,572 yards and 20 touchdowns, an Ohio State record, and holds the Big Ten's career records for receiving yards and touchdown catches. Ohio State skipped its bowl game, so he's done playing. The only question left is whether he comes out: he's said he hasn't decided, with the underclassman deadline in mid-January.",
       "comp": "Calvin Johnson",
       "compBy": "Todd McShay"
     },
     {
-      "name": "Jadan Baugh",
-      "tag": "RB1 of the class",
-      "text": "The best back in the class finished the regular season with 1,058 yards and 17 rushing touchdowns, and his 77 yards at Florida State made him the first Florida back with back-to-back 1,000-yard seasons. Patient behind the line, and the receiving role is growing. Boards compare his style to Le'Veon Bell's.",
-      "comp": "Le'Veon Bell",
-      "compBy": "A to Z Sports"
-    },
-    {
-      "name": "Charlie Becker",
-      "tag": "Big-play WR2",
-      "text": "Indiana's clear No. 1 receiver and one of PFF's top 15 wideouts nationally. A former state-champion hurdler, and it shows in his body control on the ball in the air. The best bet to be the second receiver off the board. He closed the regular season with three touchdowns against Purdue, then caught a 40-yarder and a 1-yard touchdown and set up a score with a 22-yard punt return as Indiana beat UCLA 31-21 for the Big Ten title. Indiana is the No. 9 seed in the playoff.",
-      "comp": "Alec Pierce",
-      "compBy": "WalterFootball"
-    },
-    {
       "name": "Drew Mestemaker",
-      "tag": "Walk-on to QB1 contender",
-      "text": "Led the nation in passing yards at North Texas in 2025, then transferred to Oklahoma State and beat No. 6 Oregon with 317 yards passing and 109 rushing. He closed the regular season with 416 total yards and five touchdowns in a double-overtime win over Kansas, and has 34 touchdown passes. The legs are what make him interesting for fantasy, and in superflex he's a top-five rookie pick; the Air Raid numbers need a grain of salt.",
+      "tag": "Declared, and No. 1 on the NFL board",
+      "text": "Led the nation in passing at North Texas in 2025, transferred to Oklahoma State and threw for 3,926 yards and 34 touchdowns this year. He declared in December and skipped the Pop-Tarts Bowl, and he's now No. 1 overall on the NFL Mock Draft Database consensus big board. The legs make him interesting for fantasy, and in superflex he's the consensus 1.02. The Air Raid numbers still need a grain of salt.",
       "comp": "Ryan Tannehill",
       "compBy": "A to Z Sports"
     },
     {
-      "name": "Ahmad Hardy",
-      "tag": "All-American back, back on the field",
-      "text": "An All-American in 2025, he missed the first two months of 2026 recovering from an offseason leg injury and made his season debut on Nov. 1 against Arkansas. How he looks over the final stretch will decide whether he stays a first-round rookie pick.",
-      "comp": "Nick Chubb",
-      "compBy": "A to Z Sports"
-    },
-    {
-      "name": "Darian Mensah",
-      "tag": "The fall's biggest riser",
-      "text": "Climbed from outside the top 35 in September into the top tier. He closed the regular season with a career-high 431 yards and five touchdowns against Boston College, then completed 28 of 32 passes for 222 yards and two touchdowns in a 34-31 ACC title-game loss to Wake Forest. Miami is 11-2 and the No. 7 seed in the playoff. The question scouts ask: how much of it is a short, quick-throw offense.",
-      "comp": "Teddy Bridgewater",
-      "compBy": "A to Z Sports"
-    },
-    {
-      "name": "Kewan Lacy",
-      "tag": "Touchdown machine, out for the year",
-      "text": "Scored 24 touchdowns at Ole Miss in 2025. This year was a fight with his body: a lower-leg injury, shoulder trouble, then a dislocated left shoulder against Texas in late October, the same shoulder he had surgery on in the offseason. He's out for the season with 388 yards and five touchdowns, and has a year of eligibility left if he wants it. At 205 pounds, durability is the knock.",
-      "comp": "Lamar Miller, if he ran tougher",
-      "compBy": "A to Z Sports"
+      "name": "Charlie Becker",
+      "tag": "Declared, the clear WR2",
+      "text": "Indiana's No. 1 receiver had 67 catches for 1,293 yards, then won the Big Ten title game with a 40-yarder, a touchdown and a big punt return. Indiana's season ended in the playoff's first round, 31-21 at BYU on Dec. 18. He's declared, and he's the second receiver off almost every board. A former state-champion hurdler, and it shows in his body control on the ball in the air.",
+      "comp": "Alec Pierce",
+      "compBy": "WalterFootball"
     },
     {
       "name": "CJ Carr",
-      "tag": "Notre Dame's passer",
-      "text": "Notre Dame's starter beat Mensah and then-No. 1 Miami head to head this fall, and NFL scouts have taken notice. He accounted for four touchdowns at Syracuse as the Irish finished 11-1. A pocket passer more than a runner, so his fantasy ceiling rides on where he lands, but in a superflex league a starting job alone makes him a first-round rookie pick.",
+      "tag": "Undecided, Cotton Bowl next",
+      "text": "Notre Dame's starter beat Mensah and Miami head to head this fall, and NFL scouts have taken notice: he's No. 4 on the consensus big board. He hasn't declared yet. Notre Dame, the playoff's No. 3 seed, plays Iowa in the Cotton Bowl quarterfinal on Jan. 1 (noon ET, TNT). A pocket passer more than a runner, so his fantasy ceiling rides on where he lands, but in superflex a starting job makes him a top-five rookie pick.",
       "comp": "Brock Purdy",
       "compBy": "Mel Kiper Jr."
     },
     {
+      "name": "Darian Mensah",
+      "tag": "Heisman finalist, maybe back at Miami",
+      "text": "Went from outside the top 35 in September to Heisman finalist, with 4,330 yards, 38 touchdowns and four interceptions through 14 games. He led Miami past Texas Tech 35-33 in double overtime in the playoff's first round, and the Hurricanes play Utah in the Fiesta Bowl on Dec. 30 (7:30 p.m. ET, TNT). He says he has first-round grades but hasn't decided, and Miami is expected to offer him a lot to stay. The question scouts ask: how much of it is a short, quick-throw offense.",
+      "comp": "Teddy Bridgewater",
+      "compBy": "A to Z Sports"
+    },
+    {
+      "name": "Jadan Baugh",
+      "tag": "Still RB1, and the only one",
+      "text": "The best back in the class ran for 1,058 yards and 17 touchdowns and became the first Florida back with back-to-back 1,000-yard seasons. He hasn't declared yet. Patient behind the line, and the receiving role is growing. With Hardy sliding, the gap between him and the next back is bigger than it was in November.",
+      "comp": "Le'Veon Bell",
+      "compBy": "A to Z Sports"
+    },
+    {
+      "name": "Austin Simmons",
+      "tag": "Declared, the late riser",
+      "text": "Missouri's quarterback declared in December and has climbed with every board since. He's No. 7 overall on the NFL Mock Draft Database consensus big board, the third quarterback behind Mestemaker and Carr, and he's inside the top 10 on the December superflex rookie boards. If Mensah or Manning stays in school, he could be the third QB off our board."
+    },
+    {
+      "name": "Reed Harris",
+      "tag": "6-5 and declared",
+      "text": "Arizona State's 6-5 receiver caught 82 passes for 1,332 yards and 13 touchdowns, averaging 16 yards a catch. He's declared, and Footballguys' Mike Kashuba sees the same outside-receiver upside as KJ Duff. He's moved into the back half of the first round on December superflex boards."
+    },
+    {
       "name": "KJ Duff",
-      "tag": "6-6 red-zone weapon",
-      "text": "A 6-6, 225-pound receiver who moves like a smaller one, with 45 catches for 774 yards and nine touchdowns before high-ankle surgery ended his season in November. He's expected back to full football activities in January and expected to enter the draft. Built to win in the end zone.",
+      "tag": "6-6 red-zone weapon, still deciding",
+      "text": "A 6-6, 225-pound receiver who moves like a smaller one, with 45 catches for 774 yards and nine touchdowns before high-ankle surgery ended his season in November. He's expected back to full football activities in January, and he hasn't decided yet whether to come out or return to Rutgers. Built to win in the end zone.",
       "comp": "Mike Evans",
       "compBy": "Sports Illustrated"
     },
     {
       "name": "Cam Coleman",
-      "tag": "First-round traits, low volume",
-      "text": "The talent is obvious: a deep threat with first-round tools. The production hasn't matched it at Texas, and a shoulder injury against Mississippi State has limited him since; his 3-yard touchdown at Texas A&M, a career-high eighth of the year, was his first score since Halloween. That's why he slid from third on some boards in September.",
+      "tag": "First-round traits, falling stock",
+      "text": "The talent is obvious: a deep threat with first-round tools. The production never matched it at Texas, and a shoulder injury limited him for much of the fall. He was a top-three rookie pick on some boards in September; most December boards have him outside the first round. Texas plays Wake Forest in the Rose Bowl quarterfinal on Jan. 1.",
       "comp": "Julio Jones",
       "compBy": "Steve Sarkisian"
     }
   ],
   "sources": [
     {
-      "name": "Dynasty Nerds, 2027 Rookie Big Board 6.0 (Nov. 3, 2026)",
-      "url": "https://www.dynastynerds.com/nfl-prospect/2027-rookie-big-board-6-0/"
+      "name": "NFL Mock Draft Database, 2027 consensus big board (Dec. 30, 2026)",
+      "url": "https://www.nflmockdraftdatabase.com/big-boards/2027/consensus-big-board-2027"
     },
     {
-      "name": "ESPN, NFL scouts favor Drew Mestemaker as first QB taken (Oct. 31, 2026)",
-      "url": "https://abc7chicago.com/post/nfl-scouts-favor-drew-mestemaker-first-qb-taken-draft/20003269/"
+      "name": "DraftSharks, 2027 superflex rookie rankings (Dec. 23, 2026)",
+      "url": "https://www.draftsharks.com/article/2027-superflex-rookie-rankings"
+    },
+    {
+      "name": "DLF, 2027 dynasty superflex rookie mock draft (Dec. 11, 2026)",
+      "url": "https://dynastyleaguefootball.com/2026/12/11/2027-dynasty-superflex-rookie-mock-draft-3/"
+    },
+    {
+      "name": "RotoBaller, 2027 superflex rookie mock draft",
+      "url": "https://www.rotoballer.com/2027-fantasy-football-rookie-mock-draft-12-teams-single-qb/2021037"
+    },
+    {
+      "name": "Footballguys, Mike Kashuba, 2027 Dynasty Rookie Big Board v7 (Dec. 2, 2026)",
+      "url": "https://www.footballguys.com/article/2027-dynasty-rookie-rankings-big-board-v7"
+    },
+    {
+      "name": "Footballguys, 2027 dynasty rookie mock draft (Dec. 15, 2026)",
+      "url": "https://www.footballguys.com/article/2027-dynasty-rookie-mock-draft1"
+    },
+    {
+      "name": "NBC Sports, Jeremiah Smith has not decided whether to enter the 2027 draft",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jeremiah-smith-claims-he-has-not-decided-whether-to-enter-the-2027-nfl-draft"
+    },
+    {
+      "name": "Particle, Jeremiah Smith remains undecided (Dec. 27, 2026)",
+      "url": "https://particle.news/story/jeremiah-smith-remains-undecided-on-2027-nfl-draft"
+    },
+    {
+      "name": "NFL Mocks, Dante Moore and LaNorris Sellers return to school (Dec. 14, 2026)",
+      "url": "https://nflmocks.com/dante-moore-lanorris-sellers-2027-nfl-draft-qb-landscape-01m9x92rnzzt"
+    },
+    {
+      "name": "Yardbarker, Schefter: Mensah and Manning could stay in school (Dec. 27, 2026)",
+      "url": "https://www.yardbarker.com/nfl/articles/steelers_get_ominous_news_about_2027_nfl_draft_qb_class/s1_17101_44765430"
+    },
+    {
+      "name": "Yardbarker, Darian Mensah on why he may return to Miami (Dec. 30, 2026)",
+      "url": "https://www.yardbarker.com/college_football/articles/darian_mensah_explains_why_he_may_not_declare_for_nfl_draft_return_to_miami/s1_13132_44775866"
+    },
+    {
+      "name": "CBS Sports, 2026-27 College Football Playoff schedule and scores",
+      "url": "https://www.cbssports.com/college-football/news/college-football-playoff-schedule-scores-2026-27/"
+    },
+    {
+      "name": "Wikipedia, 2026–27 College Football Playoff",
+      "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_College_Football_Playoff"
+    },
+    {
+      "name": "Ring Chase, 2027 rookie rankings (Reed Harris, Jadan Baugh stats)",
+      "url": "https://www.ringchase.com/prospects/2027?qbs=2&tep=0.5"
+    },
+    {
+      "name": "Dynasty Wolf, 2027 dynasty rookie rankings (season stats)",
+      "url": "https://dynastywolf.com/2027-dynasty-rookie-rankings"
     },
     {
       "name": "Jeremiah Smith, Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Jeremiah_Smith_(American_football)"
-    },
-    {
-      "name": "AP, Ohio State routs Michigan 45-0 as Jeremiah Smith sets Big Ten touchdown record (Nov. 28, 2026)",
-      "url": "https://www.local10.com/sports/2026/11/28/no-25-ohio-state-routs-michigan-45-0-as-jeremiah-smith-sets-big-ten-touchdown-record/"
-    },
-    {
-      "name": "ESPN (AP), Jadan Baugh helps No. 20 Florida beat Florida State 26-10 (Nov. 27, 2026)",
-      "url": "https://africa.espn.com/college-football/game/_/gameId/401856759"
-    },
-    {
-      "name": "ESPN (AP), Oklahoma State caps historic turnaround with 2OT win over Kansas (Nov. 28, 2026)",
-      "url": "https://www.espn.com/college-football/recap?gameId=401856877"
-    },
-    {
-      "name": "ABC News (AP), Mensah throws for 431 yards and 5 TDs as Miami rolls past Boston College (Nov. 28, 2026)",
-      "url": "https://abcnews.com/Sports/wireStory/darian-mensah-throws-431-yards-5-tds-4-138503633"
-    },
-    {
-      "name": "CBS Sports (AP), Notre Dame routs Syracuse 52-17 behind CJ Carr (Nov. 28, 2026)",
-      "url": "https://www.cbssports.com/college-football/news/notre-dame-routs-syracuse-52-17-behind-cj-carrs-four-touchdowns/"
-    },
-    {
-      "name": "WNDU (AP), Indiana to face UCLA in Big Ten championship after 41-14 win over Purdue (Nov. 29, 2026)",
-      "url": "https://www.wndu.com/2026/11/29/indiana-face-ucla-big-ten-championship-after-41-14-win-over-purdue/"
-    },
-    {
-      "name": "Texas Athletics, Texas clinches SEC Championship berth with 16-6 win at Texas A&M (Nov. 27, 2026)",
-      "url": "https://texaslonghorns.com/news/2026/11/27/football-no-5-6-3-clinches-sec-championship-berth-with-16-6-win-at-texas-am"
     },
     {
       "name": "AJC (AP), No. 20 Ohio State opts out of bowl (Dec. 4, 2026)",
@@ -135,14 +155,6 @@
     {
       "name": "Indiana Daily Student, Indiana football wins final Big Ten Championship Game (Dec. 5, 2026)",
       "url": "https://www.idsnews.com/article/2026/12/indiana-football-win-ucla-big-ten-championship-iu-cignetti"
-    },
-    {
-      "name": "Miami Hurricanes, Miami comes up short in ACC Championship Game loss to Wake Forest (Dec. 5, 2026)",
-      "url": "https://miamihurricanes.com/news/2026/12/05/miami-comes-up-short-in-acc-championship-game-loss-to-wake-forest"
-    },
-    {
-      "name": "NBC Sports, 2026-27 College Football Playoff bracket and schedule",
-      "url": "https://www.nbcsports.com/college-football/news/2026-27-college-football-playoff-full-bracket-and-scores-schedule-matchups-how-to-watch"
     }
   ]
 }

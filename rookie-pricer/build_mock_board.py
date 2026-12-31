@@ -11,32 +11,29 @@ To switch boards: replace SOURCE and BOARD and rerun.
 import json, os
 from datetime import date
 
-SOURCE = {'name': "Mike Kashuba's 2027 Rookie Draft Superflex Big Board 4.0 (Footballguys)",
-          'url': 'https://www.footballguys.com/article/2027-dynasty-rookie-rankings-big-board-v4',
-          'date': '2026-10-21'}
+SOURCE = {'name': 'DraftSharks 2027 superflex rookie rankings (top 100)',
+          'url': 'https://www.draftsharks.com/article/2027-superflex-rookie-rankings',
+          'date': '2026-12-23'}
 # rank order: name, position, school
 BOARD = [
-    ('Jeremiah Smith', 'WR', 'Ohio State'), ('Jadan Baugh', 'RB', 'Florida'), ('Charlie Becker', 'WR', 'Indiana'),
-    ('Drew Mestemaker', 'QB', 'Oklahoma State'), ('Ahmad Hardy', 'RB', 'Missouri'), ('Darian Mensah', 'QB', 'Miami'),
-    ('Kewan Lacy', 'RB', 'Ole Miss'), ('CJ Carr', 'QB', 'Notre Dame'), ('KJ Duff', 'WR', 'Rutgers'),
-    ('Cam Coleman', 'WR', 'Texas'), ('Nick Marsh', 'WR', 'Indiana'), ('Nate Frazier', 'RB', 'Georgia'),
-    ('Dante Moore', 'QB', 'Oregon'), ('Arch Manning', 'QB', 'Texas'), ("Trey'Dez Green", 'TE', 'LSU'),
-    ('Ryan Wingo', 'WR', 'Texas'), ('Hollywood Smothers', 'RB', 'Texas'), ('Jamari Johnson', 'TE', 'Oregon'),
-    ('Deuce Alexander', 'WR', 'Ole Miss'), ('Luke Reynolds', 'TE', 'Virginia Tech'), ('Ryan Coleman-Williams', 'WR', 'Alabama'),
-    ('Mark Fletcher Jr.', 'RB', 'Miami'), ('Trinidad Chambliss', 'QB', 'Ole Miss'), ('Wyatt Young', 'WR', 'Oklahoma State'),
-    ('Bryant Wesco Jr.', 'WR', 'Clemson'), ('Anthony Evans', 'WR', 'Mississippi State'), ('T.J. Moore', 'WR', 'Clemson'),
-    ('Reed Harris', 'WR', 'Arizona State'), ('Raleek Brown', 'RB', 'Texas'), ('Austin Simmons', 'QB', 'Missouri'),
-    ('Isaac Brown', 'RB', 'Louisville'), ('DJ Vonnahme', 'TE', 'Iowa'), ('Mario Craver', 'WR', 'Texas A&M'),
-    ('LJ Martin', 'RB', 'BYU'), ('Duce Robinson', 'WR', 'Florida State'), ('Cam Cook', 'RB', 'West Virginia'),
-    ('Drake Lindsey', 'QB', 'Minnesota'), ('LaNorris Sellers', 'QB', 'South Carolina'), ('Carlos Hernandez', 'WR', 'Wake Forest'),
-    ('Deshaun Bishop', 'RB', 'Tennessee'), ("Que'Sean Brown", 'WR', 'Virginia Tech'), ('Antwan Raymond', 'RB', 'Rutgers'),
-    ('Jayden Maiava', 'QB', 'USC'), ('Colin Dixon', 'WR', 'Illinois'), ('Julian Sayin', 'QB', 'Ohio State'),
-    ('Terrance Carter Jr.', 'TE', 'Texas Tech'), ('Justice Haynes', 'RB', 'Georgia Tech'), ('Nyck Harbor', 'WR', 'South Carolina'),
-    ('Byrum Brown', 'QB', 'Auburn'), ('Wayshawn Parker', 'RB', 'Utah'), ('Omarion Miller', 'WR', 'Arizona State'),
-    ('Devin McCuin', 'WR', 'Ohio State'), ('Sam Leavitt', 'QB', 'LSU'), ('Brendan Sorsby', 'QB', ''),
+    ('Jeremiah Smith', 'WR', 'Ohio State'), ('Drew Mestemaker', 'QB', 'Oklahoma State'), ('Charlie Becker', 'WR', 'Indiana'),
+    ('CJ Carr', 'QB', 'Notre Dame'), ('Darian Mensah', 'QB', 'Miami'), ('Nick Marsh', 'WR', 'Indiana'),
+    ('Jadan Baugh', 'RB', 'Florida'), ('Austin Simmons', 'QB', 'Missouri'), ('Ryan Coleman-Williams', 'WR', 'Alabama'),
+    ('Reed Harris', 'WR', 'Arizona State'), ('KJ Duff', 'WR', 'Rutgers'), ("Trey'Dez Green", 'TE', 'LSU'),
+    ('Kewan Lacy', 'RB', 'Ole Miss'), ('Trinidad Chambliss', 'QB', 'Ole Miss'), ('Jamari Johnson', 'TE', 'Oregon'),
+    ('Bryant Wesco Jr.', 'WR', 'Clemson'), ('Arch Manning', 'QB', 'Texas'), ('Dylan Riley', 'RB', 'Boise State'),
+    ('DeSean Bishop', 'RB', 'Tennessee'), ('LJ Martin', 'RB', 'BYU'), ('Wyatt Young', 'WR', 'Oklahoma State'),
+    ('Isaac Brown', 'RB', 'Louisville'), ('Wayshawn Parker', 'RB', 'Utah'), ('Jamal Roberts', 'RB', 'Missouri'),
+    ('Jackson Harris', 'WR', 'LSU'), ('Cam Coleman', 'WR', 'Texas'), ('Ryan Wingo', 'WR', 'Texas'),
+    ('Luke Reynolds', 'TE', 'Virginia Tech'), ('Deuce Alexander', 'WR', 'Ole Miss'), ('Duce Robinson', 'WR', 'Florida State'),
+    ('Eli Gillman', 'RB', 'Montana'), ('Jayden Maiava', 'QB', 'USC'), ('Collin Dixon', 'WR', 'Illinois'),
+    ('Carlos Hernandez', 'WR', 'Wake Forest'), ('Mark Fletcher Jr.', 'RB', 'Miami'), ('Antwan Raymond', 'RB', 'Rutgers'),
+    ('Wayne Knight', 'RB', 'UCLA'), ('Waymond Jordan', 'RB', 'USC'), ('Gio Lopez', 'QB', 'Wake Forest'),
+    ('Brendan Sorsby', 'QB', 'Texas Tech'), ('Lee Beebe Jr.', 'RB', 'Indiana'), ('Nate Frazier', 'RB', 'Georgia'),
+    ('Keyjuan Brown', 'RB', 'Louisville'), ('Easton Messer', 'WR', 'Florida Atlantic'), ('Mario Craver', 'WR', 'Texas A&M'),
 ]
 # board spelling -> spelling used in sources.json
-ALIAS = {'T.J. Moore': 'TJ Moore', 'Deshaun Bishop': 'DeSean Bishop'}
+ALIAS = {}
 
 here = os.path.dirname(os.path.abspath(__file__))
 src = json.load(open(os.path.join(here, 'sources.json')))
@@ -66,8 +63,8 @@ def nfl_pick(name):
     actual = src.get('actualNflPicks', {})
     if name in actual:
         return actual[name]
-    if name not in known:
-        return None
+    if name not in known and not boards:
+        return None  # with a current big board, anyone it leaves out counts as missingBigBoardRank, as in build_players.py
     board_vals = [(s['picks'].get(name, cfg['missingBigBoardRank']), w) for s, w in boards]
     board_est = wavg(board_vals) if board_vals else cfg['missingBigBoardRank']
     mock_vals = [(s['picks'].get(name, max(cfg['missingNflMockFloor'], board_est)), w) for s, w in mocks]

@@ -3,11 +3,11 @@
  "mode": "projected",
  "asOf": "2026-12-30",
  "board": {
-  "name": "Mike Kashuba's 2027 Rookie Draft Superflex Big Board 4.0 (Footballguys)",
-  "url": "https://www.footballguys.com/article/2027-dynasty-rookie-rankings-big-board-v4",
-  "date": "2026-10-21"
+  "name": "DraftSharks 2027 superflex rookie rankings (top 100)",
+  "url": "https://www.draftsharks.com/article/2027-superflex-rookie-rankings",
+  "date": "2026-12-23"
  },
- "note": "Rookie order: Mike Kashuba's 2027 Rookie Draft Superflex Big Board 4.0 (Footballguys). Projected NFL picks: the Rookie Pricer's sources (as of 2026-12-30); players no NFL source mentions price as undrafted.",
+ "note": "Rookie order: DraftSharks 2027 superflex rookie rankings (top 100). Projected NFL picks: the Rookie Pricer's sources (as of 2026-12-30); players no NFL source mentions price as undrafted.",
  "players": [
   {
    "rank": 1,
@@ -18,10 +18,10 @@
   },
   {
    "rank": 2,
-   "name": "Jadan Baugh",
-   "pos": "RB",
-   "school": "Florida",
-   "nflPick": 25
+   "name": "Drew Mestemaker",
+   "pos": "QB",
+   "school": "Oklahoma State",
+   "nflPick": 1
   },
   {
    "rank": 3,
@@ -32,360 +32,297 @@
   },
   {
    "rank": 4,
-   "name": "Drew Mestemaker",
-   "pos": "QB",
-   "school": "Oklahoma State",
-   "nflPick": 1
-  },
-  {
-   "rank": 5,
-   "name": "Ahmad Hardy",
-   "pos": "RB",
-   "school": "Missouri",
-   "nflPick": null
-  },
-  {
-   "rank": 6,
-   "name": "Darian Mensah",
-   "pos": "QB",
-   "school": "Miami",
-   "nflPick": 7
-  },
-  {
-   "rank": 7,
-   "name": "Kewan Lacy",
-   "pos": "RB",
-   "school": "Ole Miss",
-   "nflPick": null
-  },
-  {
-   "rank": 8,
    "name": "CJ Carr",
    "pos": "QB",
    "school": "Notre Dame",
    "nflPick": 4
   },
   {
-   "rank": 9,
-   "name": "KJ Duff",
-   "pos": "WR",
-   "school": "Rutgers",
-   "nflPick": 28
+   "rank": 5,
+   "name": "Darian Mensah",
+   "pos": "QB",
+   "school": "Miami",
+   "nflPick": 7
   },
   {
-   "rank": 10,
-   "name": "Cam Coleman",
-   "pos": "WR",
-   "school": "Texas",
-   "nflPick": 28
-  },
-  {
-   "rank": 11,
+   "rank": 6,
    "name": "Nick Marsh",
    "pos": "WR",
    "school": "Indiana",
    "nflPick": 20
   },
   {
-   "rank": 12,
-   "name": "Nate Frazier",
+   "rank": 7,
+   "name": "Jadan Baugh",
    "pos": "RB",
-   "school": "Georgia",
-   "nflPick": null
-  },
-  {
-   "rank": 13,
-   "name": "Dante Moore",
-   "pos": "QB",
-   "school": "Oregon",
-   "nflPick": null
-  },
-  {
-   "rank": 14,
-   "name": "Arch Manning",
-   "pos": "QB",
-   "school": "Texas",
-   "nflPick": 21
-  },
-  {
-   "rank": 15,
-   "name": "Trey'Dez Green",
-   "pos": "TE",
-   "school": "LSU",
+   "school": "Florida",
    "nflPick": 25
   },
   {
-   "rank": 16,
-   "name": "Ryan Wingo",
-   "pos": "WR",
-   "school": "Texas",
-   "nflPick": null
-  },
-  {
-   "rank": 17,
-   "name": "Hollywood Smothers",
-   "pos": "RB",
-   "school": "Texas",
-   "nflPick": null
-  },
-  {
-   "rank": 18,
-   "name": "Jamari Johnson",
-   "pos": "TE",
-   "school": "Oregon",
-   "nflPick": 29
-  },
-  {
-   "rank": 19,
-   "name": "Deuce Alexander",
-   "pos": "WR",
-   "school": "Ole Miss",
-   "nflPick": null
-  },
-  {
-   "rank": 20,
-   "name": "Luke Reynolds",
-   "pos": "TE",
-   "school": "Virginia Tech",
-   "nflPick": null
-  },
-  {
-   "rank": 21,
-   "name": "Ryan Coleman-Williams",
-   "pos": "WR",
-   "school": "Alabama",
-   "nflPick": 30
-  },
-  {
-   "rank": 22,
-   "name": "Mark Fletcher Jr.",
-   "pos": "RB",
-   "school": "Miami",
-   "nflPick": null
-  },
-  {
-   "rank": 23,
-   "name": "Trinidad Chambliss",
-   "pos": "QB",
-   "school": "Ole Miss",
-   "nflPick": 26
-  },
-  {
-   "rank": 24,
-   "name": "Wyatt Young",
-   "pos": "WR",
-   "school": "Oklahoma State",
-   "nflPick": null
-  },
-  {
-   "rank": 25,
-   "name": "Bryant Wesco Jr.",
-   "pos": "WR",
-   "school": "Clemson",
-   "nflPick": null
-  },
-  {
-   "rank": 26,
-   "name": "Anthony Evans",
-   "pos": "WR",
-   "school": "Mississippi State",
-   "nflPick": null
-  },
-  {
-   "rank": 27,
-   "name": "T.J. Moore",
-   "pos": "WR",
-   "school": "Clemson",
-   "nflPick": null
-  },
-  {
-   "rank": 28,
-   "name": "Reed Harris",
-   "pos": "WR",
-   "school": "Arizona State",
-   "nflPick": 23
-  },
-  {
-   "rank": 29,
-   "name": "Raleek Brown",
-   "pos": "RB",
-   "school": "Texas",
-   "nflPick": null
-  },
-  {
-   "rank": 30,
+   "rank": 8,
    "name": "Austin Simmons",
    "pos": "QB",
    "school": "Missouri",
    "nflPick": 6
   },
   {
-   "rank": 31,
-   "name": "Isaac Brown",
-   "pos": "RB",
-   "school": "Louisville",
-   "nflPick": null
-  },
-  {
-   "rank": 32,
-   "name": "DJ Vonnahme",
-   "pos": "TE",
-   "school": "Iowa",
-   "nflPick": null
-  },
-  {
-   "rank": 33,
-   "name": "Mario Craver",
+   "rank": 9,
+   "name": "Ryan Coleman-Williams",
    "pos": "WR",
-   "school": "Texas A&M",
-   "nflPick": null
+   "school": "Alabama",
+   "nflPick": 30
   },
   {
-   "rank": 34,
+   "rank": 10,
+   "name": "Reed Harris",
+   "pos": "WR",
+   "school": "Arizona State",
+   "nflPick": 23
+  },
+  {
+   "rank": 11,
+   "name": "KJ Duff",
+   "pos": "WR",
+   "school": "Rutgers",
+   "nflPick": 28
+  },
+  {
+   "rank": 12,
+   "name": "Trey'Dez Green",
+   "pos": "TE",
+   "school": "LSU",
+   "nflPick": 25
+  },
+  {
+   "rank": 13,
+   "name": "Kewan Lacy",
+   "pos": "RB",
+   "school": "Ole Miss",
+   "nflPick": 78
+  },
+  {
+   "rank": 14,
+   "name": "Trinidad Chambliss",
+   "pos": "QB",
+   "school": "Ole Miss",
+   "nflPick": 26
+  },
+  {
+   "rank": 15,
+   "name": "Jamari Johnson",
+   "pos": "TE",
+   "school": "Oregon",
+   "nflPick": 29
+  },
+  {
+   "rank": 16,
+   "name": "Bryant Wesco Jr.",
+   "pos": "WR",
+   "school": "Clemson",
+   "nflPick": 120
+  },
+  {
+   "rank": 17,
+   "name": "Arch Manning",
+   "pos": "QB",
+   "school": "Texas",
+   "nflPick": 21
+  },
+  {
+   "rank": 18,
+   "name": "Dylan Riley",
+   "pos": "RB",
+   "school": "Boise State",
+   "nflPick": 91
+  },
+  {
+   "rank": 19,
+   "name": "DeSean Bishop",
+   "pos": "RB",
+   "school": "Tennessee",
+   "nflPick": 120
+  },
+  {
+   "rank": 20,
    "name": "LJ Martin",
    "pos": "RB",
    "school": "BYU",
-   "nflPick": null
+   "nflPick": 87
   },
   {
-   "rank": 35,
-   "name": "Duce Robinson",
+   "rank": 21,
+   "name": "Wyatt Young",
    "pos": "WR",
-   "school": "Florida State",
-   "nflPick": null
+   "school": "Oklahoma State",
+   "nflPick": 67
   },
   {
-   "rank": 36,
-   "name": "Cam Cook",
+   "rank": 22,
+   "name": "Isaac Brown",
    "pos": "RB",
-   "school": "West Virginia",
-   "nflPick": null
+   "school": "Louisville",
+   "nflPick": 120
   },
   {
-   "rank": 37,
-   "name": "Drake Lindsey",
-   "pos": "QB",
-   "school": "Minnesota",
-   "nflPick": null
-  },
-  {
-   "rank": 38,
-   "name": "LaNorris Sellers",
-   "pos": "QB",
-   "school": "South Carolina",
-   "nflPick": null
-  },
-  {
-   "rank": 39,
-   "name": "Carlos Hernandez",
-   "pos": "WR",
-   "school": "Wake Forest",
-   "nflPick": null
-  },
-  {
-   "rank": 40,
-   "name": "Deshaun Bishop",
-   "pos": "RB",
-   "school": "Tennessee",
-   "nflPick": null
-  },
-  {
-   "rank": 41,
-   "name": "Que'Sean Brown",
-   "pos": "WR",
-   "school": "Virginia Tech",
-   "nflPick": null
-  },
-  {
-   "rank": 42,
-   "name": "Antwan Raymond",
-   "pos": "RB",
-   "school": "Rutgers",
-   "nflPick": null
-  },
-  {
-   "rank": 43,
-   "name": "Jayden Maiava",
-   "pos": "QB",
-   "school": "USC",
-   "nflPick": null
-  },
-  {
-   "rank": 44,
-   "name": "Colin Dixon",
-   "pos": "WR",
-   "school": "Illinois",
-   "nflPick": null
-  },
-  {
-   "rank": 45,
-   "name": "Julian Sayin",
-   "pos": "QB",
-   "school": "Ohio State",
-   "nflPick": null
-  },
-  {
-   "rank": 46,
-   "name": "Terrance Carter Jr.",
-   "pos": "TE",
-   "school": "Texas Tech",
-   "nflPick": null
-  },
-  {
-   "rank": 47,
-   "name": "Justice Haynes",
-   "pos": "RB",
-   "school": "Georgia Tech",
-   "nflPick": null
-  },
-  {
-   "rank": 48,
-   "name": "Nyck Harbor",
-   "pos": "WR",
-   "school": "South Carolina",
-   "nflPick": null
-  },
-  {
-   "rank": 49,
-   "name": "Byrum Brown",
-   "pos": "QB",
-   "school": "Auburn",
-   "nflPick": null
-  },
-  {
-   "rank": 50,
+   "rank": 23,
    "name": "Wayshawn Parker",
    "pos": "RB",
    "school": "Utah",
-   "nflPick": null
+   "nflPick": 80
   },
   {
-   "rank": 51,
-   "name": "Omarion Miller",
+   "rank": 24,
+   "name": "Jamal Roberts",
+   "pos": "RB",
+   "school": "Missouri",
+   "nflPick": 120
+  },
+  {
+   "rank": 25,
+   "name": "Jackson Harris",
    "pos": "WR",
-   "school": "Arizona State",
-   "nflPick": null
-  },
-  {
-   "rank": 52,
-   "name": "Devin McCuin",
-   "pos": "WR",
-   "school": "Ohio State",
-   "nflPick": null
-  },
-  {
-   "rank": 53,
-   "name": "Sam Leavitt",
-   "pos": "QB",
    "school": "LSU",
-   "nflPick": null
+   "nflPick": 28
   },
   {
-   "rank": 54,
+   "rank": 26,
+   "name": "Cam Coleman",
+   "pos": "WR",
+   "school": "Texas",
+   "nflPick": 28
+  },
+  {
+   "rank": 27,
+   "name": "Ryan Wingo",
+   "pos": "WR",
+   "school": "Texas",
+   "nflPick": 64
+  },
+  {
+   "rank": 28,
+   "name": "Luke Reynolds",
+   "pos": "TE",
+   "school": "Virginia Tech",
+   "nflPick": 50
+  },
+  {
+   "rank": 29,
+   "name": "Deuce Alexander",
+   "pos": "WR",
+   "school": "Ole Miss",
+   "nflPick": 65
+  },
+  {
+   "rank": 30,
+   "name": "Duce Robinson",
+   "pos": "WR",
+   "school": "Florida State",
+   "nflPick": 120
+  },
+  {
+   "rank": 31,
+   "name": "Eli Gillman",
+   "pos": "RB",
+   "school": "Montana",
+   "nflPick": 120
+  },
+  {
+   "rank": 32,
+   "name": "Jayden Maiava",
+   "pos": "QB",
+   "school": "USC",
+   "nflPick": 120
+  },
+  {
+   "rank": 33,
+   "name": "Collin Dixon",
+   "pos": "WR",
+   "school": "Illinois",
+   "nflPick": 120
+  },
+  {
+   "rank": 34,
+   "name": "Carlos Hernandez",
+   "pos": "WR",
+   "school": "Wake Forest",
+   "nflPick": 120
+  },
+  {
+   "rank": 35,
+   "name": "Mark Fletcher Jr.",
+   "pos": "RB",
+   "school": "Miami",
+   "nflPick": 120
+  },
+  {
+   "rank": 36,
+   "name": "Antwan Raymond",
+   "pos": "RB",
+   "school": "Rutgers",
+   "nflPick": 120
+  },
+  {
+   "rank": 37,
+   "name": "Wayne Knight",
+   "pos": "RB",
+   "school": "UCLA",
+   "nflPick": 120
+  },
+  {
+   "rank": 38,
+   "name": "Waymond Jordan",
+   "pos": "RB",
+   "school": "USC",
+   "nflPick": 120
+  },
+  {
+   "rank": 39,
+   "name": "Gio Lopez",
+   "pos": "QB",
+   "school": "Wake Forest",
+   "nflPick": 120
+  },
+  {
+   "rank": 40,
    "name": "Brendan Sorsby",
    "pos": "QB",
-   "school": "",
-   "nflPick": null
+   "school": "Texas Tech",
+   "nflPick": 96
+  },
+  {
+   "rank": 41,
+   "name": "Lee Beebe Jr.",
+   "pos": "RB",
+   "school": "Indiana",
+   "nflPick": 120
+  },
+  {
+   "rank": 42,
+   "name": "Nate Frazier",
+   "pos": "RB",
+   "school": "Georgia",
+   "nflPick": 120
+  },
+  {
+   "rank": 43,
+   "name": "Keyjuan Brown",
+   "pos": "RB",
+   "school": "Louisville",
+   "nflPick": 120
+  },
+  {
+   "rank": 44,
+   "name": "Easton Messer",
+   "pos": "WR",
+   "school": "Florida Atlantic",
+   "nflPick": 120
+  },
+  {
+   "rank": 45,
+   "name": "Mario Craver",
+   "pos": "WR",
+   "school": "Texas A&M",
+   "nflPick": 120
   }
  ]
 }
