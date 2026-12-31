@@ -1,7 +1,7 @@
 {
  "season": 2027,
  "mode": "projected",
- "asOf": "2026-12-30",
+ "asOf": "2026-12-31",
  "note": "NFL picks are projections from NFL Mock Draft Database consensus mock (1 week) and recent mocks; NFL Mock Draft Database consensus big board (top 100). Rookie-draft order (adp) is averaged from DraftSharks superflex rookie rankings (top 100); RotoBaller superflex rookie mock 2.0 (mid-December); DLF superflex rookie mock (round 1 only). Newer sources count more.",
  "players": [
   {
@@ -44,14 +44,14 @@
    "pos": "WR",
    "school": "Indiana",
    "adp": 7.9,
-   "nflPick": 20
+   "nflPick": 13
   },
   {
    "name": "Darian Mensah",
    "pos": "QB",
    "school": "Miami",
    "adp": 8.3,
-   "nflPick": 7
+   "nflPick": 16
   },
   {
    "name": "Austin Simmons",
@@ -72,7 +72,7 @@
    "pos": "QB",
    "school": "Texas",
    "adp": 11.7,
-   "nflPick": 21
+   "nflPick": 20
   },
   {
    "name": "Reed Harris",
@@ -86,21 +86,21 @@
    "pos": "WR",
    "school": "Alabama",
    "adp": 12.9,
-   "nflPick": 30
+   "nflPick": 26
   },
   {
    "name": "Trey'Dez Green",
    "pos": "TE",
    "school": "LSU",
    "adp": 13.7,
-   "nflPick": 25
+   "nflPick": 22
   },
   {
    "name": "Jackson Harris",
    "pos": "WR",
    "school": "LSU",
    "adp": 13.8,
-   "nflPick": 28
+   "nflPick": 15
   },
   {
    "name": "Jamari Johnson",
@@ -114,7 +114,7 @@
    "pos": "WR",
    "school": "Texas",
    "adp": 17.9,
-   "nflPick": 28
+   "nflPick": 31
   },
   {
    "name": "Bryant Wesco Jr.",
@@ -142,7 +142,7 @@
    "pos": "QB",
    "school": "Ole Miss",
    "adp": 20.4,
-   "nflPick": 26
+   "nflPick": 21
   },
   {
    "name": "Dylan Riley",

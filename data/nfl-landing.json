@@ -1,7 +1,7 @@
 {
  "source": "NFL Mock Draft Database",
  "url": "https://www.nflmockdraftdatabase.com/mock-drafts/2027/consensus-mock-draft-2027",
- "asOf": "2026-12-30",
+ "asOf": "2026-12-31",
  "note": "Projected NFL landing spot per rookie. consensus = the team at his pick in the 1-week consensus mock (round 1); recent = the team holding his median pick in mocks from the last two weeks (Tankathon order); most = the team he is most often mocked to.",
  "players": {
   "Jeremiah Smith": {
@@ -11,12 +11,12 @@
    "mocks": 25,
    "mostMocked": "LAC"
   },
-  "Jadan Baugh": {
-   "team": "CIN",
-   "pick": 25,
+  "Drew Mestemaker": {
+   "team": "MIA",
+   "pick": 1,
    "basis": "consensus",
-   "mocks": 24,
-   "mostMocked": "MIN"
+   "mocks": 25,
+   "mostMocked": "MIA"
   },
   "Charlie Becker": {
    "team": "TB",
@@ -25,40 +25,54 @@
    "mocks": 25,
    "mostMocked": "TB"
   },
-  "Drew Mestemaker": {
-   "team": "MIA",
-   "pick": 1,
-   "basis": "consensus",
-   "mocks": 25,
-   "mostMocked": "MIA"
-  },
-  "Ahmad Hardy": {
-   "team": "HOU",
-   "pick": null,
-   "basis": "most",
-   "mocks": 0,
-   "mostMocked": "HOU"
-  },
-  "Darian Mensah": {
-   "team": "ATL",
-   "pick": 7,
-   "basis": "consensus",
-   "mocks": 25,
-   "mostMocked": "CLE"
-  },
-  "Kewan Lacy": {
-   "team": "HOU",
-   "pick": null,
-   "basis": "most",
-   "mocks": 0,
-   "mostMocked": "HOU"
-  },
   "CJ Carr": {
    "team": "NYJ",
    "pick": 4,
    "basis": "consensus",
    "mocks": 25,
    "mostMocked": "NYJ"
+  },
+  "Darian Mensah": {
+   "team": "CLE",
+   "pick": 16,
+   "basis": "recent",
+   "mocks": 24,
+   "mostMocked": "CLE"
+  },
+  "Nick Marsh": {
+   "team": "LV",
+   "pick": 13,
+   "basis": "consensus",
+   "mocks": 25,
+   "mostMocked": "LV"
+  },
+  "Jadan Baugh": {
+   "team": "CIN",
+   "pick": 25,
+   "basis": "consensus",
+   "mocks": 25,
+   "mostMocked": "MIN"
+  },
+  "Austin Simmons": {
+   "team": "ARI",
+   "pick": 6,
+   "basis": "consensus",
+   "mocks": 25,
+   "mostMocked": "NYJ"
+  },
+  "Ryan Coleman-Williams": {
+   "team": "MIN",
+   "pick": 26,
+   "basis": "recent",
+   "mocks": 6,
+   "mostMocked": "KC"
+  },
+  "Reed Harris": {
+   "team": "KC",
+   "pick": 23,
+   "basis": "consensus",
+   "mocks": 25,
+   "mostMocked": "KC"
   },
   "KJ Duff": {
    "team": "DET",
@@ -67,47 +81,103 @@
    "mocks": 6,
    "mostMocked": "LV"
   },
-  "Cam Coleman": {
-   "team": "DET",
-   "pick": 28,
-   "basis": "recent",
-   "mocks": 6,
-   "mostMocked": "LV"
-  },
-  "Nick Marsh": {
-   "team": "NYG",
-   "pick": 20,
+  "Trey'Dez Green": {
+   "team": "CAR",
+   "pick": 22,
    "basis": "consensus",
    "mocks": 25,
-   "mostMocked": "SEA"
+   "mostMocked": "DEN"
   },
-  "Nate Frazier": {
+  "Kewan Lacy": {
+   "team": "HOU",
+   "pick": null,
+   "basis": "most",
+   "mocks": 0,
+   "mostMocked": "HOU"
+  },
+  "Trinidad Chambliss": {
+   "team": "PIT",
+   "pick": 21,
+   "basis": "consensus",
+   "mocks": 12,
+   "mostMocked": "PIT"
+  },
+  "Jamari Johnson": {
+   "team": "DEN",
+   "pick": 29,
+   "basis": "consensus",
+   "mocks": 16,
+   "mostMocked": "DEN"
+  },
+  "Arch Manning": {
+   "team": "NYG",
+   "pick": 20,
+   "basis": "recent",
+   "mocks": 21,
+   "mostMocked": "ARI"
+  },
+  "Dylan Riley": {
    "team": "PHI",
    "pick": null,
    "basis": "most",
    "mocks": 0,
    "mostMocked": "PHI"
   },
-  "Dante Moore": {
+  "DeSean Bishop": {
    "team": "CLE",
    "pick": null,
    "basis": "most",
    "mocks": 0,
    "mostMocked": "CLE"
   },
-  "Arch Manning": {
-   "team": "PIT",
-   "pick": 21,
-   "basis": "consensus",
-   "mocks": 21,
-   "mostMocked": "ARI"
+  "LJ Martin": {
+   "team": "TEN",
+   "pick": null,
+   "basis": "most",
+   "mocks": 0,
+   "mostMocked": "TEN"
   },
-  "Trey'Dez Green": {
-   "team": "CIN",
-   "pick": 25,
-   "basis": "recent",
-   "mocks": 24,
-   "mostMocked": "DEN"
+  "Wyatt Young": {
+   "team": "SF",
+   "pick": null,
+   "basis": "most",
+   "mocks": 0,
+   "mostMocked": "SF"
+  },
+  "Isaac Brown": {
+   "team": "HOU",
+   "pick": null,
+   "basis": "most",
+   "mocks": 0,
+   "mostMocked": "HOU"
+  },
+  "Wayshawn Parker": {
+   "team": "PHI",
+   "pick": null,
+   "basis": "most",
+   "mocks": 0,
+   "mostMocked": "PHI"
+  },
+  "Jamal Roberts": {
+   "team": "DET",
+   "pick": null,
+   "basis": "most",
+   "mocks": 0,
+   "mostMocked": "DET"
+  },
+  "Jackson Harris": {
+   "team": "WSH",
+   "pick": 15,
+   "basis": "consensus",
+   "mocks": 25,
+   "mostMocked": "KC"
+  },
+  "Cam Coleman": {
+   "team": "SF",
+   "pick": 31,
+   "basis": "consensus",
+   "mocks": 6,
+   "mostMocked": "LV"
   },
   "Ryan Wingo": {
    "team": "LAR",
@@ -116,18 +186,11 @@
    "mocks": 0,
    "mostMocked": "LAR"
   },
-  "Hollywood Smothers": {
-   "team": "MIN",
+  "Luke Reynolds": {
+   "team": "DEN",
    "pick": null,
    "basis": "most",
-   "mocks": 0,
-   "mostMocked": "MIN"
-  },
-  "Jamari Johnson": {
-   "team": "DEN",
-   "pick": 29,
-   "basis": "consensus",
-   "mocks": 16,
+   "mocks": 2,
    "mostMocked": "DEN"
   },
   "Deuce Alexander": {
@@ -137,90 +200,6 @@
    "mocks": 0,
    "mostMocked": "BUF"
   },
-  "Luke Reynolds": {
-   "team": "DEN",
-   "pick": null,
-   "basis": "most",
-   "mocks": 2,
-   "mostMocked": "DEN"
-  },
-  "Ryan Coleman-Williams": {
-   "team": "TEN",
-   "pick": 30,
-   "basis": "recent",
-   "mocks": 6,
-   "mostMocked": "KC"
-  },
-  "Trinidad Chambliss": {
-   "team": "MIN",
-   "pick": 26,
-   "basis": "consensus",
-   "mocks": 10,
-   "mostMocked": "CLE"
-  },
-  "Wyatt Young": {
-   "team": "SF",
-   "pick": null,
-   "basis": "most",
-   "mocks": 0,
-   "mostMocked": "SF"
-  },
-  "T.J. Moore": {
-   "team": "LAR",
-   "pick": null,
-   "basis": "most",
-   "mocks": 0,
-   "mostMocked": "LAR"
-  },
-  "Reed Harris": {
-   "team": "KC",
-   "pick": 23,
-   "basis": "consensus",
-   "mocks": 25,
-   "mostMocked": "KC"
-  },
-  "Raleek Brown": {
-   "team": "JAX",
-   "pick": null,
-   "basis": "most",
-   "mocks": 0,
-   "mostMocked": "JAX"
-  },
-  "Austin Simmons": {
-   "team": "ARI",
-   "pick": 6,
-   "basis": "consensus",
-   "mocks": 25,
-   "mostMocked": "NYJ"
-  },
-  "Isaac Brown": {
-   "team": "HOU",
-   "pick": null,
-   "basis": "most",
-   "mocks": 0,
-   "mostMocked": "HOU"
-  },
-  "DJ Vonnahme": {
-   "team": "KC",
-   "pick": null,
-   "basis": "most",
-   "mocks": 0,
-   "mostMocked": "KC"
-  },
-  "Mario Craver": {
-   "team": "KC",
-   "pick": null,
-   "basis": "most",
-   "mocks": 0,
-   "mostMocked": "KC"
-  },
-  "LJ Martin": {
-   "team": "TEN",
-   "pick": null,
-   "basis": "most",
-   "mocks": 0,
-   "mostMocked": "TEN"
-  },
   "Duce Robinson": {
    "team": "LAR",
    "pick": null,
@@ -228,47 +207,12 @@
    "mocks": 0,
    "mostMocked": "LAR"
   },
-  "Cam Cook": {
-   "team": "NYG",
+  "Eli Gillman": {
+   "team": "TB",
    "pick": null,
    "basis": "most",
    "mocks": 0,
-   "mostMocked": "NYG"
-  },
-  "Drake Lindsey": {
-   "team": "CLE",
-   "pick": null,
-   "basis": "most",
-   "mocks": 0,
-   "mostMocked": "CLE"
-  },
-  "LaNorris Sellers": {
-   "team": "CLE",
-   "pick": null,
-   "basis": "most",
-   "mocks": 0,
-   "mostMocked": "CLE"
-  },
-  "Carlos Hernandez": {
-   "team": "PHI",
-   "pick": null,
-   "basis": "most",
-   "mocks": 0,
-   "mostMocked": "PHI"
-  },
-  "Que'Sean Brown": {
-   "team": "CHI",
-   "pick": null,
-   "basis": "most",
-   "mocks": 0,
-   "mostMocked": "CHI"
-  },
-  "Antwan Raymond": {
-   "team": "SEA",
-   "pick": null,
-   "basis": "most",
-   "mocks": 0,
-   "mostMocked": "SEA"
+   "mostMocked": "TB"
   },
   "Jayden Maiava": {
    "team": "MIN",
@@ -277,68 +221,82 @@
    "mocks": 0,
    "mostMocked": "MIN"
   },
-  "Julian Sayin": {
-   "team": "CLE",
+  "Collin Dixon": {
+   "team": "NYG",
    "pick": null,
    "basis": "most",
    "mocks": 0,
-   "mostMocked": "CLE"
+   "mostMocked": "NYG"
   },
-  "Justice Haynes": {
+  "Carlos Hernandez": {
    "team": "PHI",
    "pick": null,
    "basis": "most",
    "mocks": 0,
    "mostMocked": "PHI"
   },
-  "Nyck Harbor": {
-   "team": "BUF",
+  "Antwan Raymond": {
+   "team": "SEA",
    "pick": null,
    "basis": "most",
    "mocks": 0,
-   "mostMocked": "BUF"
+   "mostMocked": "SEA"
   },
-  "Byrum Brown": {
-   "team": "PHI",
+  "Wayne Knight": {
+   "team": "NYG",
    "pick": null,
    "basis": "most",
    "mocks": 0,
-   "mostMocked": "PHI"
+   "mostMocked": "NYG"
   },
-  "Wayshawn Parker": {
-   "team": "PHI",
+  "Waymond Jordan": {
+   "team": "DET",
    "pick": null,
    "basis": "most",
    "mocks": 0,
-   "mostMocked": "PHI"
+   "mostMocked": "DET"
   },
-  "Omarion Miller": {
-   "team": "LV",
+  "Gio Lopez": {
+   "team": "KC",
    "pick": null,
    "basis": "most",
    "mocks": 0,
-   "mostMocked": "LV"
-  },
-  "Devin McCuin": {
-   "team": "JAX",
-   "pick": null,
-   "basis": "most",
-   "mocks": 0,
-   "mostMocked": "JAX"
-  },
-  "Sam Leavitt": {
-   "team": "PIT",
-   "pick": null,
-   "basis": "most",
-   "mocks": 0,
-   "mostMocked": "PIT"
+   "mostMocked": "KC"
   },
   "Brendan Sorsby": {
    "team": "IND",
    "pick": null,
    "basis": "most",
-   "mocks": 0,
+   "mocks": 1,
    "mostMocked": "IND"
+  },
+  "Nate Frazier": {
+   "team": "PHI",
+   "pick": null,
+   "basis": "most",
+   "mocks": 0,
+   "mostMocked": "PHI"
+  },
+  "Keyjuan Brown": {
+   "team": "DAL",
+   "pick": null,
+   "basis": "most",
+   "mocks": 0,
+   "mostMocked": "DAL"
+  },
+  "Easton Messer": {
+   "team": "NE",
+   "pick": null,
+   "basis": "most",
+   "mocks": 0,
+   "mostMocked": "NE"
+  },
+  "Mario Craver": {
+   "team": "KC",
+   "pick": null,
+   "basis": "most",
+   "mocks": 0,
+   "mostMocked": "KC"
   }
  }
 }
