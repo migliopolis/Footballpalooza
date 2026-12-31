@@ -40,9 +40,13 @@ WEEK_POS = ['QB', 'RB', 'WR', 'TE', 'DST', 'FLX', 'OP']
 
 
 def upcoming_week():
-    """The week coming up: one past the last week MFL closed (data/league-now.json), or None to let FantasyPros pick."""
+    """The week coming up: league-now's currentWeek (it moves through the playoffs, while weeksPlayed stops at the
+    last regular-season week), else one past weeksPlayed, or None to let FantasyPros pick."""
     try:
-        n = json.load(open(os.path.join(ROOT, 'data', 'league-now.json'))).get('weeksPlayed')
+        now = json.load(open(os.path.join(ROOT, 'data', 'league-now.json')))
+        if now.get('currentWeek'):
+            return min(int(now['currentWeek']), 18)
+        n = now.get('weeksPlayed')
         return min(int(n) + 1, 18) if n else None
     except Exception:
         return None
