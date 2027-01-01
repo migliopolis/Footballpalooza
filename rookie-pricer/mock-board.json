@@ -1,13 +1,13 @@
 {
  "season": 2027,
  "mode": "projected",
- "asOf": "2026-12-31",
+ "asOf": "2027-01-01",
  "board": {
   "name": "DraftSharks 2027 superflex rookie rankings (top 100)",
   "url": "https://www.draftsharks.com/article/2027-superflex-rookie-rankings",
   "date": "2026-12-23"
  },
- "note": "Rookie order: DraftSharks 2027 superflex rookie rankings (top 100). Projected NFL picks: the Rookie Pricer's sources (as of 2026-12-31); players no NFL source mentions price as undrafted.",
+ "note": "Rookie order: DraftSharks 2027 superflex rookie rankings (top 100). Projected NFL picks: the Rookie Pricer's sources (as of 2027-01-01); players no NFL source mentions price as undrafted.",
  "players": [
   {
    "rank": 1,
@@ -56,7 +56,7 @@
    "name": "Jadan Baugh",
    "pos": "RB",
    "school": "Florida",
-   "nflPick": 25
+   "nflPick": 26
   },
   {
    "rank": 8,
@@ -105,7 +105,7 @@
    "name": "Trinidad Chambliss",
    "pos": "QB",
    "school": "Ole Miss",
-   "nflPick": 21
+   "nflPick": 25
   },
   {
    "rank": 15,
@@ -126,7 +126,7 @@
    "name": "Arch Manning",
    "pos": "QB",
    "school": "Texas",
-   "nflPick": 20
+   "nflPick": 17
   },
   {
    "rank": 18,
@@ -182,7 +182,7 @@
    "name": "Jackson Harris",
    "pos": "WR",
    "school": "LSU",
-   "nflPick": 15
+   "nflPick": 21
   },
   {
    "rank": 26,

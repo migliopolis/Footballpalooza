@@ -1,9 +1,9 @@
 {
  "summary": {
   "linked": 956,
-  "mfl": 944,
-  "spellingFixed": 52,
-  "name": 12,
+  "mfl": 945,
+  "spellingFixed": 53,
+  "name": 11,
   "unmatched": 3,
   "rosteredLinked": 264,
   "rosteredTotal": 264
@@ -48,16 +48,6 @@
    "fbp": "0001",
    "espn": "4428718",
    "espnName": "Tre Tucker",
-   "how": "name"
-  },
-  {
-   "mfl": "16153",
-   "mflName": "Stetson Bennett",
-   "pos": "QB",
-   "team": "LAR",
-   "fbp": null,
-   "espn": "4259553",
-   "espnName": "Stetson Bennett IV",
    "how": "name"
   },
   {
@@ -1187,15 +1177,6 @@
    "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
   },
   {
-   "mfl": "16249",
-   "mflName": "Zack Kuntz",
-   "pos": "TE",
-   "team": "FA",
-   "fbp": null,
-   "espn": "4361417",
-   "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
-  },
-  {
    "mfl": "16196",
    "mflName": "A.T. Perry",
    "pos": "WR",
@@ -1475,15 +1456,6 @@
    "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
   },
   {
-   "mfl": "17313",
-   "mflName": "Eli Pancol",
-   "pos": "WR",
-   "team": "DEN",
-   "fbp": null,
-   "espn": "4430288",
-   "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
-  },
-  {
    "mfl": "16453",
    "mflName": "Elijah Cooks",
    "pos": "WR",
@@ -1562,15 +1534,6 @@
    "team": "FA",
    "fbp": null,
    "espn": "4430637",
-   "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
-  },
-  {
-   "mfl": "17833",
-   "mflName": "Jacob De Jesus",
-   "pos": "WR",
-   "team": "SEA",
-   "fbp": null,
-   "espn": "5155179",
    "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
   },
   {

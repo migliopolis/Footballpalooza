@@ -1,7 +1,7 @@
 {
  "source": "NFL Mock Draft Database",
  "url": "https://www.nflmockdraftdatabase.com/mock-drafts/2027/consensus-mock-draft-2027",
- "asOf": "2026-12-31",
+ "asOf": "2027-01-01",
  "note": "Projected NFL landing spot per rookie. consensus = the team at his pick in the 1-week consensus mock (round 1); recent = the team holding his median pick in mocks from the last two weeks (Tankathon order); most = the team he is most often mocked to.",
  "players": {
   "Jeremiah Smith": {
@@ -44,11 +44,11 @@
    "pick": 13,
    "basis": "consensus",
    "mocks": 25,
-   "mostMocked": "LV"
+   "mostMocked": "SEA"
   },
   "Jadan Baugh": {
    "team": "CIN",
-   "pick": 25,
+   "pick": 26,
    "basis": "consensus",
    "mocks": 25,
    "mostMocked": "MIN"
@@ -61,7 +61,7 @@
    "mostMocked": "NYJ"
   },
   "Ryan Coleman-Williams": {
-   "team": "MIN",
+   "team": "CIN",
    "pick": 26,
    "basis": "recent",
    "mocks": 6,
@@ -96,24 +96,24 @@
    "mostMocked": "HOU"
   },
   "Trinidad Chambliss": {
-   "team": "PIT",
-   "pick": 21,
+   "team": "MIN",
+   "pick": 25,
    "basis": "consensus",
-   "mocks": 12,
+   "mocks": 10,
    "mostMocked": "PIT"
   },
   "Jamari Johnson": {
    "team": "DEN",
    "pick": 29,
    "basis": "consensus",
-   "mocks": 16,
+   "mocks": 15,
    "mostMocked": "DEN"
   },
   "Arch Manning": {
-   "team": "NYG",
-   "pick": 20,
+   "team": "CLE",
+   "pick": 17,
    "basis": "recent",
-   "mocks": 21,
+   "mocks": 19,
    "mostMocked": "ARI"
   },
   "Dylan Riley": {
@@ -166,8 +166,8 @@
    "mostMocked": "DET"
   },
   "Jackson Harris": {
-   "team": "WSH",
-   "pick": 15,
+   "team": "PIT",
+   "pick": 21,
    "basis": "consensus",
    "mocks": 25,
    "mostMocked": "KC"

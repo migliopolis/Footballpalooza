@@ -1,7 +1,7 @@
 {
  "season": 2027,
  "mode": "projected",
- "asOf": "2026-12-31",
+ "asOf": "2027-01-01",
  "note": "NFL picks are projections from NFL Mock Draft Database consensus mock (1 week) and recent mocks; NFL Mock Draft Database consensus big board (top 100). Rookie-draft order (adp) is averaged from DraftSharks superflex rookie rankings (top 100); RotoBaller superflex rookie mock 2.0 (mid-December); DLF superflex rookie mock (round 1 only). Newer sources count more.",
  "players": [
   {
@@ -37,7 +37,7 @@
    "pos": "RB",
    "school": "Florida",
    "adp": 7.1,
-   "nflPick": 25
+   "nflPick": 26
   },
   {
    "name": "Nick Marsh",
@@ -72,7 +72,7 @@
    "pos": "QB",
    "school": "Texas",
    "adp": 11.7,
-   "nflPick": 20
+   "nflPick": 17
   },
   {
    "name": "Reed Harris",
@@ -100,7 +100,7 @@
    "pos": "WR",
    "school": "LSU",
    "adp": 13.8,
-   "nflPick": 15
+   "nflPick": 21
   },
   {
    "name": "Jamari Johnson",
@@ -142,7 +142,7 @@
    "pos": "QB",
    "school": "Ole Miss",
    "adp": 20.4,
-   "nflPick": 21
+   "nflPick": 25
   },
   {
    "name": "Dylan Riley",

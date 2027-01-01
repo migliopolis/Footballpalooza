@@ -3,7 +3,7 @@
  "week": 17,
  "through": 14,
  "since": 2019,
- "generated": "2026-12-31T22:50:26+00:00",
+ "generated": "2027-01-01T17:50:10+00:00",
  "games": [
   {
    "away": "0002",
@@ -298,7 +298,7 @@
      "low": 89.5,
      "allPlay": "106-48",
      "winProb": null,
-     "proj": 129.7,
+     "proj": 123.9,
      "projZero": 0,
      "lineup": [
       "0524",
@@ -312,15 +312,15 @@
      ],
      "guess": [
       "13589",
-      "13130",
       "14802",
+      "13130",
       "16190",
       "17075",
       "16723",
       "0524",
       "17071"
      ],
-     "guessProj": 128.8,
+     "guessProj": 123.0,
      "playoff": null,
      "bye": null,
      "ifWin": null,

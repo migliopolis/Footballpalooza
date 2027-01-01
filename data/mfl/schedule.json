@@ -1514,13 +1514,13 @@
         "id": "0001",
         "isHome": "0",
         "result": "T",
-        "spread": "3.9"
+        "spread": "17.8"
        },
        {
         "id": "0004",
         "isHome": "1",
         "result": "T",
-        "spread": "-3.9"
+        "spread": "-17.8"
        }
       ]
      }
