@@ -8,56 +8,56 @@
    "team": "TEN",
    "pick": 2,
    "basis": "consensus",
-   "mocks": 25,
+   "mocks": 23,
    "mostMocked": "LAC"
   },
   "Drew Mestemaker": {
    "team": "MIA",
    "pick": 1,
    "basis": "consensus",
-   "mocks": 25,
+   "mocks": 23,
    "mostMocked": "MIA"
   },
   "Charlie Becker": {
    "team": "TB",
    "pick": 12,
    "basis": "consensus",
-   "mocks": 25,
+   "mocks": 23,
    "mostMocked": "TB"
   },
   "CJ Carr": {
    "team": "NYJ",
    "pick": 4,
    "basis": "consensus",
-   "mocks": 25,
+   "mocks": 23,
    "mostMocked": "NYJ"
   },
   "Darian Mensah": {
    "team": "CLE",
    "pick": 16,
    "basis": "recent",
-   "mocks": 24,
+   "mocks": 23,
    "mostMocked": "CLE"
   },
   "Nick Marsh": {
    "team": "LV",
    "pick": 13,
    "basis": "consensus",
-   "mocks": 25,
+   "mocks": 24,
    "mostMocked": "SEA"
   },
   "Jadan Baugh": {
    "team": "CIN",
    "pick": 26,
    "basis": "consensus",
-   "mocks": 25,
+   "mocks": 24,
    "mostMocked": "MIN"
   },
   "Austin Simmons": {
    "team": "ARI",
    "pick": 6,
    "basis": "consensus",
-   "mocks": 25,
+   "mocks": 23,
    "mostMocked": "NYJ"
   },
   "Ryan Coleman-Williams": {
@@ -71,7 +71,7 @@
    "team": "KC",
    "pick": 23,
    "basis": "consensus",
-   "mocks": 25,
+   "mocks": 24,
    "mostMocked": "KC"
   },
   "KJ Duff": {
@@ -85,7 +85,7 @@
    "team": "CAR",
    "pick": 22,
    "basis": "consensus",
-   "mocks": 25,
+   "mocks": 24,
    "mostMocked": "DEN"
   },
   "Kewan Lacy": {
@@ -169,7 +169,7 @@
    "team": "PIT",
    "pick": 21,
    "basis": "consensus",
-   "mocks": 25,
+   "mocks": 24,
    "mostMocked": "KC"
   },
   "Cam Coleman": {

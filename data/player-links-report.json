@@ -151,15 +151,6 @@
    "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
   },
   {
-   "mfl": "12610",
-   "mflName": "Carson Wentz",
-   "pos": "QB",
-   "team": "MIN",
-   "fbp": null,
-   "espn": "2573079",
-   "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
-  },
-  {
    "mfl": "15948",
    "mflName": "Chris Oladokun",
    "pos": "QB",
@@ -1762,15 +1753,6 @@
    "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
   },
   {
-   "mfl": "16403",
-   "mflName": "Mitchell Tinsley",
-   "pos": "WR",
-   "team": "FA",
-   "fbp": null,
-   "espn": "4690070",
-   "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
-  },
-  {
    "mfl": "12181",
    "mflName": "Nelson Agholor",
    "pos": "WR",
@@ -1894,15 +1876,6 @@
    "team": "NOS",
    "fbp": null,
    "espn": "4775196",
-   "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
-  },
-  {
-   "mfl": "17535",
-   "mflName": "Trebor Pena",
-   "pos": "WR",
-   "team": "JAC",
-   "fbp": null,
-   "espn": "4575862",
    "note": "ESPN id not on a current NFL roster (free agent, retired or practice squad elsewhere)"
   },
   {
