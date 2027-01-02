@@ -1,13 +1,13 @@
 {
  "season": 2027,
  "mode": "projected",
- "asOf": "2027-01-01",
+ "asOf": "2027-01-02",
  "board": {
   "name": "DraftSharks 2027 superflex rookie rankings (top 100)",
   "url": "https://www.draftsharks.com/article/2027-superflex-rookie-rankings",
   "date": "2026-12-23"
  },
- "note": "Rookie order: DraftSharks 2027 superflex rookie rankings (top 100). Projected NFL picks: the Rookie Pricer's sources (as of 2027-01-01); players no NFL source mentions price as undrafted.",
+ "note": "Rookie order: DraftSharks 2027 superflex rookie rankings (top 100). Projected NFL picks: the Rookie Pricer's sources (as of 2027-01-02); players no NFL source mentions price as undrafted.",
  "players": [
   {
    "rank": 1,
@@ -70,28 +70,28 @@
    "name": "Ryan Coleman-Williams",
    "pos": "WR",
    "school": "Alabama",
-   "nflPick": 26
+   "nflPick": 30
   },
   {
    "rank": 10,
    "name": "Reed Harris",
    "pos": "WR",
    "school": "Arizona State",
-   "nflPick": 23
+   "nflPick": 24
   },
   {
    "rank": 11,
    "name": "KJ Duff",
    "pos": "WR",
    "school": "Rutgers",
-   "nflPick": 28
+   "nflPick": 31
   },
   {
    "rank": 12,
    "name": "Trey'Dez Green",
    "pos": "TE",
    "school": "LSU",
-   "nflPick": 22
+   "nflPick": 25
   },
   {
    "rank": 13,
@@ -105,7 +105,7 @@
    "name": "Trinidad Chambliss",
    "pos": "QB",
    "school": "Ole Miss",
-   "nflPick": 25
+   "nflPick": 21
   },
   {
    "rank": 15,
@@ -126,7 +126,7 @@
    "name": "Arch Manning",
    "pos": "QB",
    "school": "Texas",
-   "nflPick": 17
+   "nflPick": 7
   },
   {
    "rank": 18,
@@ -182,7 +182,7 @@
    "name": "Jackson Harris",
    "pos": "WR",
    "school": "LSU",
-   "nflPick": 21
+   "nflPick": 23
   },
   {
    "rank": 26,

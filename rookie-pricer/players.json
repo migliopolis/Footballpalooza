@@ -1,7 +1,7 @@
 {
  "season": 2027,
  "mode": "projected",
- "asOf": "2027-01-01",
+ "asOf": "2027-01-02",
  "note": "NFL picks are projections from NFL Mock Draft Database consensus mock (1 week) and recent mocks; NFL Mock Draft Database consensus big board (top 100). Rookie-draft order (adp) is averaged from DraftSharks superflex rookie rankings (top 100); RotoBaller superflex rookie mock 2.0 (mid-December); DLF superflex rookie mock (round 1 only). Newer sources count more.",
  "players": [
   {
@@ -65,42 +65,42 @@
    "pos": "WR",
    "school": "Rutgers",
    "adp": 11.7,
-   "nflPick": 28
+   "nflPick": 31
   },
   {
    "name": "Arch Manning",
    "pos": "QB",
    "school": "Texas",
    "adp": 11.7,
-   "nflPick": 17
+   "nflPick": 7
   },
   {
    "name": "Reed Harris",
    "pos": "WR",
    "school": "Arizona State",
    "adp": 12.0,
-   "nflPick": 23
+   "nflPick": 24
   },
   {
    "name": "Ryan Coleman-Williams",
    "pos": "WR",
    "school": "Alabama",
    "adp": 12.9,
-   "nflPick": 26
+   "nflPick": 30
   },
   {
    "name": "Trey'Dez Green",
    "pos": "TE",
    "school": "LSU",
    "adp": 13.7,
-   "nflPick": 22
+   "nflPick": 25
   },
   {
    "name": "Jackson Harris",
    "pos": "WR",
    "school": "LSU",
    "adp": 13.8,
-   "nflPick": 21
+   "nflPick": 23
   },
   {
    "name": "Jamari Johnson",
@@ -142,7 +142,7 @@
    "pos": "QB",
    "school": "Ole Miss",
    "adp": 20.4,
-   "nflPick": 25
+   "nflPick": 21
   },
   {
    "name": "Dylan Riley",
